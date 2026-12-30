@@ -1,6 +1,15 @@
 package aimod;
 
+import aimod.common.relics.AscendCloudMatrixRelic;
+import aimod.common.relics.CppCoreRelic;
+import aimod.common.relics.LinuxKernelRelic;
+import aimod.common.relics.MooncakeCacheRelic;
+import aimod.common.relics.PythonGlueRelic;
+import aimod.common.relics.RustBorrowCheckerRelic;
+import aimod.common.relics.UvFastStartRelic;
+import aimod.common.relics.VllmPagedAttentionRelic;
 import basemod.BaseMod;
+import basemod.helpers.RelicType;
 import basemod.interfaces.EditCardsSubscriber;
 import basemod.interfaces.EditCharactersSubscriber;
 import basemod.interfaces.EditKeywordsSubscriber;
@@ -128,7 +137,15 @@ public class AIMod implements
 
     @Override
     public void receiveEditRelics() {
-        // TODO: 注册 common AI Native 遗物与各公司专属遗物
+        // 首批共用纯血 AI 遗物（全部注册进 SHARED 池）
+        BaseMod.addRelic(new AscendCloudMatrixRelic(), RelicType.SHARED);
+        BaseMod.addRelic(new VllmPagedAttentionRelic(), RelicType.SHARED);
+        BaseMod.addRelic(new MooncakeCacheRelic(), RelicType.SHARED);
+        BaseMod.addRelic(new RustBorrowCheckerRelic(), RelicType.SHARED);
+        BaseMod.addRelic(new PythonGlueRelic(), RelicType.SHARED);
+        BaseMod.addRelic(new CppCoreRelic(), RelicType.SHARED);
+        BaseMod.addRelic(new UvFastStartRelic(), RelicType.SHARED);
+        BaseMod.addRelic(new LinuxKernelRelic(), RelicType.SHARED);
     }
 
     @Override

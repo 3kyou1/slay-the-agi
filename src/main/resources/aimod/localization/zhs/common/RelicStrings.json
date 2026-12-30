@@ -1,1 +1,58 @@
-{}
+{
+  "aimod:AscendCloudMatrix": {
+    "NAME": "华为昇腾 CloudMatrix 384",
+    "FLAVOR": "自主可控的超节点算力脊梁，无惧任何芯片出口管制。",
+    "DESCRIPTIONS": [
+      "在每回合开始时获得 [E] 。免疫所有 #y能量上限降低 与 #y强制加费 封锁效果。无法在商店中购买遗物。"
+    ]
+  },
+  "aimod:VllmPagedAttention": {
+    "NAME": "vLLM 分页核心",
+    "FLAVOR": "PagedAttention 彻底消灭每一比特的显存与算力碎片。",
+    "DESCRIPTIONS": [
+      "每回合未用完的能量不会清空，将缓存至下回合返还。若本回合打出的第 1 张牌与上回合最后打出的牌同类型，额外获得 [E] 。"
+    ]
+  },
+  "aimod:MooncakeCache": {
+    "NAME": "Mooncake 缓存池",
+    "FLAVOR": "以 KV-Cache 为中心的 Prefill/Decode 分离架构，让首字延迟归零。",
+    "DESCRIPTIONS": [
+      "每回合首次打出耗能不小于 #b1 的非基础牌时，立刻返还 [E] 。"
+    ]
+  },
+  "aimod:RustBorrowChecker": {
+    "NAME": "Rust（Borrow Checker）",
+    "FLAVOR": "编译期就拦截掉一切非法越界访问，绝对内存安全。",
+    "DESCRIPTIONS": [
+      "每场战斗免疫你受到的第一次生命值损失。"
+    ]
+  },
+  "aimod:PythonGlue": {
+    "NAME": "Python",
+    "FLAVOR": "import antigravity —— 粘合整个 AI 世界的终极胶水语言。",
+    "DESCRIPTIONS": [
+      "每回合首次累计打出 #b3 种不同类型的牌时，获得 #b4 点 #y格挡 并抽 #b1 张牌。"
+    ]
+  },
+  "aimod:CppCore": {
+    "NAME": "C++",
+    "FLAVOR": "所有优雅高层框架的底层，最终都跑在滚烫的 C++ 内核之上。",
+    "DESCRIPTIONS": [
+      "在每场战斗开始时，获得 #b1 点 #y力量 。"
+    ]
+  },
+  "aimod:UvFastStart": {
+    "NAME": "uv",
+    "FLAVOR": "还在用 pip 慢慢解析依赖？Rust 驱动的 uv 已经装完并起飞了。",
+    "DESCRIPTIONS": [
+      "在每场战斗的第 1 回合额外抽 #b2 张牌。"
+    ]
+  },
+  "aimod:LinuxKernel": {
+    "NAME": "Linux Kernel",
+    "FLAVOR": "从个人开发机到十万卡超算集群，沉默而永恒的开源基石。",
+    "DESCRIPTIONS": [
+      "在每场战斗结束时，回复 #b6 点生命。"
+    ]
+  }
+}

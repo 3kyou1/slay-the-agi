@@ -1,1 +1,58 @@
-{}
+{
+  "aimod:AscendCloudMatrix": {
+    "NAME": "Ascend CloudMatrix 384",
+    "FLAVOR": "Sovereign supernode compute backbone. Immune to chip export sanctions.",
+    "DESCRIPTIONS": [
+      "Gain [E] at the start of each turn. Immune to energy cap reductions and forced cost locks. You can no longer buy relics in shops."
+    ]
+  },
+  "aimod:VllmPagedAttention": {
+    "NAME": "vLLM PagedAttention Core",
+    "FLAVOR": "Zero wasted VRAM. Zero wasted energy.",
+    "DESCRIPTIONS": [
+      "Unused Energy is cached and refunded at the start of your next turn. If the first card you play matches the last card type of the previous turn, gain [E] ."
+    ]
+  },
+  "aimod:MooncakeCache": {
+    "NAME": "Mooncake KV Pool",
+    "FLAVOR": "KV-cache-centric disaggregated serving for near-zero TTFT.",
+    "DESCRIPTIONS": [
+      "The first time you play a non-Basic card costing #b1 or more each turn, gain [E] ."
+    ]
+  },
+  "aimod:RustBorrowChecker": {
+    "NAME": "Rust Borrow Checker",
+    "FLAVOR": "Fearless concurrency and absolute memory safety.",
+    "DESCRIPTIONS": [
+      "Prevent the first time you would lose HP each combat."
+    ]
+  },
+  "aimod:PythonGlue": {
+    "NAME": "Python",
+    "FLAVOR": "import antigravity — the glue language powering the AI era.",
+    "DESCRIPTIONS": [
+      "Once per turn, after playing #b3 different card types, gain #b4 #yBlock and draw #b1 card."
+    ]
+  },
+  "aimod:CppCore": {
+    "NAME": "C++",
+    "FLAVOR": "Beneath every elegant abstraction lies raw C++ performance.",
+    "DESCRIPTIONS": [
+      "At the start of each combat, gain #b1 #yStrength."
+    ]
+  },
+  "aimod:UvFastStart": {
+    "NAME": "uv",
+    "FLAVOR": "Resolved, installed, and running before pip even wakes up.",
+    "DESCRIPTIONS": [
+      "Draw #b2 additional cards on turn 1 of each combat."
+    ]
+  },
+  "aimod:LinuxKernel": {
+    "NAME": "Linux Kernel",
+    "FLAVOR": "The silent open-source bedrock from laptops to 100k-GPU clusters.",
+    "DESCRIPTIONS": [
+      "At the end of combat, heal #b6 HP."
+    ]
+  }
+}

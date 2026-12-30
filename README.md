@@ -22,6 +22,7 @@ ai mod/
 │   ├── 03-AI-Native生态全景.md            # 中外 AI Native 遗物/药水/事件/NPC 全图
 │   ├── 04-卡池与机制清单.md                # 共用卡池与机制数值工作表
 │   ├── 05-美术与资源规范.md                # 图片尺寸、命名规范与按公司路径指引
+│   ├── 06-共用遗物设计表.md                # 50 件纯血 AI 共用遗物全表（全替代原版通用遗物池）
 │   └── factions/                         # 八大阵营各自独立的详细设计文档与大事件清单
 │       └── {openai,deepseek,qwen,gemini,zhipu_kimi,doubao,hunyuan,grok}/
 ├── src/
