@@ -3,6 +3,9 @@
 > 阵营代号：`doubao`  
 > 正面核心性质：**国民级实时交互 · 极速响应新锐**
 
+## 核心设计文档
+- 里程碑与卡牌素材库：[大事件清单.md](大事件清单.md)
+
 ## 对应工程目录
 - 代码包：`src/main/java/aimod/factions/doubao/`
 - 美术素材：`src/main/resources/aimod/images/factions/doubao/`

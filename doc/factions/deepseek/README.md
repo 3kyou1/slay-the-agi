@@ -3,6 +3,9 @@
 > 阵营代号：`deepseek`  
 > 正面核心性质：**算法理想主义 · 极致效率奇迹**
 
+## 核心设计文档
+- 里程碑与卡牌素材库：[大事件清单.md](大事件清单.md)
+
 ## 对应工程目录
 - 代码包：`src/main/java/aimod/factions/deepseek/`
 - 美术素材：`src/main/resources/aimod/images/factions/deepseek/`
