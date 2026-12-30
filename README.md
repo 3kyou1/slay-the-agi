@@ -13,7 +13,8 @@ ai mod/
 │   ├── 01-核心玩法与架构演进设计.md       # 核心玩法与模型进化机制设计案（GDD）
 │   ├── 02-卡池与机制清单.md              # 卡牌、遗物、能力（Power）设计总表
 │   ├── 03-美术与资源规范.md              # 图片尺寸、命名规范与素材清单
-│   └── 04-Boss设计-Anthropic吐槽三层.md  # 一/二/三层反派 Boss 吐槽设计定稿
+│   ├── 04-Boss设计-Anthropic吐槽三层.md  # 一/二/三层反派 Boss 吐槽设计定稿
+│   └── 05-角色总纲-八大AI阵营.md         # 八大可玩公司角色正面定位与生态 NPC 总纲
 ├── src/
 │   ├── main/java/aimod/                # Java 源代码（Java 8 + BaseMod + StSLib）
 │   │   ├── AIMod.java                  # Mod 主入口与注册逻辑
