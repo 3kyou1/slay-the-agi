@@ -11,7 +11,7 @@
     <packaging>jar</packaging>
 
     <name>AI Evolution Mod</name>
-    <description>A Slay the Spire character mod themed around AI model evolution.</description>
+    <description>人类正立于奇点之上——谨以此塔，致敬每一位同行者。 Humanity stands upon the Singularity — To every fellow traveler along the way.</description>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

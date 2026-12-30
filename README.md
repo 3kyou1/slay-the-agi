@@ -1,5 +1,8 @@
 # AI Evolution Mod（杀戮尖塔 Mod）
 
+> **「人类正立于奇点之上——谨以此塔，致敬每一位同行者。」**  
+> *Humanity stands upon the Singularity — To every fellow traveler along the way.*
+
 一款以 **中外 AI 大模型阵营演进 + AI Native 生态宇宙** 为主题的《杀戮尖塔》（Slay the Spire 1）大型 Mod。
 
 工程采用 **按公司镜像分包架构（`factions/<company>` + `bosses/anthropic` + `common`）**，代码、素材、文案与策划文档全部隔离，方便多人并行开发、避免 Git 冲突。
