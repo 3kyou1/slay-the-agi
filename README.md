@@ -14,7 +14,8 @@ ai mod/
 │   ├── 02-卡池与机制清单.md              # 卡牌、遗物、能力（Power）设计总表
 │   ├── 03-美术与资源规范.md              # 图片尺寸、命名规范与素材清单
 │   ├── 04-Boss设计-Anthropic吐槽三层.md  # 一/二/三层反派 Boss 吐槽设计定稿
-│   └── 05-角色总纲-八大AI阵营.md         # 八大可玩公司角色正面定位与生态 NPC 总纲
+│   ├── 05-角色总纲-八大AI阵营.md         # 八大可玩公司角色正面定位与生态 NPC 总纲
+│   └── 06-世界观与AI-Native生态.md       # vLLM/VLM/Diffusion/RLVR/A2A 等纯血 AI Native 生态库
 ├── src/
 │   ├── main/java/aimod/                # Java 源代码（Java 8 + BaseMod + StSLib）
 │   │   ├── AIMod.java                  # Mod 主入口与注册逻辑
