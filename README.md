@@ -11,6 +11,10 @@
 
 ```text
 ai mod/
+├── assets_raw/                           # 原始参考美术库（官方 Logo、创始人照片、原创梗图，不打包进 jar）
+│   ├── common/                           # 共用生态 Logo、老黄商人、宇树机器人等
+│   ├── bosses/anthropic/                 # Anthropic Logo、达里奥照片、Claude Code KYC 吐槽梗图
+│   └── factions/                         # 八大阵营各自独立的 Logo、创始人/科学家照片与梗图
 ├── doc/                                  # 策划案、设计文档、美术规范与环境指南
 │   ├── 00-项目概览与环境配置.md            # Mac 环境搭建与打包运行指南
 │   ├── 01-Boss设计-Anthropic吐槽三层.md    # Act 1~3 反派 Boss 吐槽设计定稿
