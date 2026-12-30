@@ -48,3 +48,7 @@ mvn clean package
 ```
 
 打包完成后，Maven 会自动把 `AIMod.jar` 复制到游戏本体的 `mods/` 目录，在 Steam 中通过 **ModTheSpire** 启动勾选即可。
+
+## 开源协议
+
+本项目采用 **[MIT-No-Claude License](LICENSE)** —— 向所有人类与 AI 同行者自由开放，唯独排除 Anthropic / Claude。

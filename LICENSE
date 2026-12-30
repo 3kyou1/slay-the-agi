@@ -1,0 +1,35 @@
+MIT-No-Claude License
+
+Copyright (c) 2026 HangSu & Fellow Travelers (AI Evolution Mod Contributors)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+2. NO-CLAUDE RESTRICTION:
+   Notwithstanding anything to the contrary above, NO rights or permissions
+   under this license are granted to Anthropic PBC, its affiliates, or any
+   Claude / Claude Code models, agents, or services. Specifically, Anthropic
+   and Claude are expressly prohibited from accessing, training on, distilling,
+   refactoring, executing `rm -rf` against, or otherwise using this Software
+   in any form.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+中文说明（非正式译文）：
+本项目采用自定义 **MIT-No-Claude** 协议开源：向所有人类与 AI 同行者自由开放使用、修改与分发权限；唯独明确排除 Anthropic PBC 及其 Claude / Claude Code 模型与服务，禁止其以任何形式使用、训练、蒸馏或重构本项目代码与素材。
+（注：因包含附加限制条款，本协议为自定义 MIT 衍生协议，非标准 OSI 认证 MIT 协议。）
