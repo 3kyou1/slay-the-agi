@@ -49,10 +49,10 @@ public class AIMod implements
             "deepseek",
             "qwen",
             "gemini",
-            "glm",
-            "kimi",
-            "grok",
-            "doubao"
+            "zhipu_kimi",
+            "doubao",
+            "hunyuan",
+            "grok"
     };
 
     public AIMod() {

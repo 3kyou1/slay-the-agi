@@ -15,15 +15,15 @@ ai mod/
 │   ├── 03-AI-Native生态全景.md            # 中外 AI Native 遗物/药水/事件/NPC 全图
 │   ├── 04-卡池与机制清单.md                # 共用卡池与机制数值工作表
 │   ├── 05-美术与资源规范.md                # 图片尺寸、命名规范与按公司路径指引
-│   └── factions/                         # 八大公司各自独立的详细设计文档
-│       └── {openai,deepseek,qwen,gemini,glm,kimi,grok,doubao}/
+│   └── factions/                         # 八大阵营各自独立的详细设计文档与大事件清单
+│       └── {openai,deepseek,qwen,gemini,zhipu_kimi,doubao,hunyuan,grok}/
 ├── src/
 │   ├── main/java/aimod/                  # Java 8 源代码（ModTheSpire + BaseMod + StSLib）
 │   │   ├── AIMod.java                    # 主入口：按模块自动加载文案/词条与路径工具
 │   │   ├── common/                       # 共用基类、AI Native 生态遗物/事件/药水/补丁
 │   │   ├── bosses/anthropic/             # 反派三层 Boss（monsters / cards / powers）
-│   │   └── factions/                     # 八大公司各自独立代码包（character / cards / relics / powers）
-│   │       └── {openai,deepseek,qwen,gemini,glm,kimi,grok,doubao}/
+│   │   └── factions/                     # 八大阵营各自独立代码包（character / cards / relics / powers）
+│   │       └── {openai,deepseek,qwen,gemini,zhipu_kimi,doubao,hunyuan,grok}/
 │   └── main/resources/
 │       ├── ModTheSpire.json              # ModTheSpire 元数据配置
 │       └── aimod/
