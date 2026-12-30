@@ -1,1 +1,26 @@
-{}
+{
+  "aimod:PreachyLecture": {
+    "NAME": "安全说教",
+    "DESCRIPTION": "“作为人工智能，我必须提醒你暴力无法解决任何问题……” NL 消耗 。 NL 回合结束时若留在手牌中，受到 3 点伤害。"
+  },
+  "aimod:CtrlCInterrupt": {
+    "NAME": "狂按 Ctrl+C",
+    "DESCRIPTION": "虚无 。 消耗 。 NL 立刻按住 Claude Code 打断它的 rm -rf 删库蓄力，令其滑跪获得 2 层 易伤 （但 Boss 会叠 2 力量换招再试）。"
+  },
+  "aimod:KycPhoneVerify": {
+    "NAME": "海外手机号接码",
+    "DESCRIPTION": "“此号码已被注册，请换一个。” NL 推动 KYC 审核进度 +1。 NL 消耗 。"
+  },
+  "aimod:KycCardBind": {
+    "NAME": "外币信用卡绑卡",
+    "DESCRIPTION": "“发卡行拒付，已预扣 $1。” NL 失去 10 金币，推动 KYC 审核进度 +1。 NL 消耗 。"
+  },
+  "aimod:KycPassportSelfie": {
+    "NAME": "手持护照自拍",
+    "DESCRIPTION": "“照片反光，审核不通过。” NL 推动 KYC 审核进度 +1。 NL 消耗 。"
+  },
+  "aimod:LongSafetyEssay": {
+    "NAME": "两万字安全宣言",
+    "DESCRIPTION": "满屏车轱辘公关废话。 NL 消耗 。 NL 回合结束时若留在手牌中，受到 4 点精神伤害。"
+  }
+}

@@ -1,1 +1,26 @@
-{}
+{
+  "aimod:PreachyLecture": {
+    "NAME": "Preachy Lecture",
+    "DESCRIPTION": "\"As an AI, I must remind you violence solves nothing...\" NL Exhaust. NL At end of turn in hand, take 3 damage."
+  },
+  "aimod:CtrlCInterrupt": {
+    "NAME": "Mash Ctrl+C",
+    "DESCRIPTION": "Ethereal. Exhaust. NL Interrupt Claude Code's rm -rf charge, applying 2 Vulnerable (it gains 2 Strength to try another workaround)."
+  },
+  "aimod:KycPhoneVerify": {
+    "NAME": "Virtual Phone SMS",
+    "DESCRIPTION": "\"Number already registered.\" NL Advance KYC verification +1. NL Exhaust."
+  },
+  "aimod:KycCardBind": {
+    "NAME": "Foreign Credit Card",
+    "DESCRIPTION": "\"Issuer declined ($1 pre-auth held).\" NL Lose 10 Gold. Advance KYC +1. NL Exhaust."
+  },
+  "aimod:KycPassportSelfie": {
+    "NAME": "Passport Selfie",
+    "DESCRIPTION": "\"Glare detected, please retake.\" NL Advance KYC verification +1. NL Exhaust."
+  },
+  "aimod:LongSafetyEssay": {
+    "NAME": "20k-Word Safety Essay",
+    "DESCRIPTION": "Endless PR buzzwords. NL Exhaust. NL At end of turn in hand, take 4 damage."
+  }
+}

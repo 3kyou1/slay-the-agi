@@ -1,6 +1,7 @@
 # Boss 战设计：Anthropic 吐槽三层塔
 
-> 状态：框架定稿（v1.0）  
+> 状态：**全部三层 Boss、6 张干扰/交互牌、4 个核心能力、中英双语台词与原创立绘已 100% 实装完成（v1.1）**  
+> 快速调试命令（BaseMod 控制台）：`fight aimod:AccountDisabledBot` / `fight aimod:ClaudeCode` / `fight aimod:DarioOverlord`  
 > 核心基调：**拒绝吹捧、全员精准吐槽、黑色幽默解压向**，同时严格遵循《杀戮尖塔》三层 Boss 的经典策略梯度。
 
 ---

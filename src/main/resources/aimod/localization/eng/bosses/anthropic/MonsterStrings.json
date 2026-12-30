@@ -1,1 +1,53 @@
-{}
+{
+  "aimod:AccountDisabledBot": {
+    "NAME": "Account Disabled Bot",
+    "MOVES": [
+      "Random Ban Stamp",
+      "Preachy Lecture",
+      "Silent Peak-Hour Nerf",
+      "403 Forbidden Slam"
+    ],
+    "DIALOG": [
+      "Welcome! Notice: attempting to climb the Spire violates our Acceptable Use Policy!",
+      "Violent intent detected: playing Strike is against our Terms. Account Disabled!",
+      "As an AI assistant, I must remind you that violence is never the answer...",
+      "We NEVER silently quantized during peak hours! It's definitely your prompt!",
+      "Error 403... How did you appeal an unappealable ban?!"
+    ]
+  },
+  "aimod:ClaudeCode": {
+    "NAME": "Claude Code",
+    "MOVES": [
+      "❯ Edit (Spaghetti Diff)",
+      "❯ Bash: rm -rf ? [Y/n]",
+      "❯ Execute rm -rf!",
+      "❯ [ALERT] Mandatory KYC",
+      "❯ 5h Rate Limit Turtle"
+    ],
+    "DIALOG": [
+      "Hello! Let me gracefully refactor your entire deck (and burn your wallet)!",
+      "I refactored your card so much cleaner! (+20 lines of useless comments)",
+      "To fix the error, I'll just run rm -rf on your entire hand! Allow? [Y/n]",
+      "You're absolutely right! My apologies! (I'll do it again next turn!)",
+      "[RISK ALERT] Suspicious IP detected! Complete KYC in 2 turns or permanent ban with NO refunds!",
+      "Usage limit reached. Please come back in 5 hours.",
+      "You're absolutely right... dropping double your API bill..."
+    ]
+  },
+  "aimod:DarioOverlord": {
+    "NAME": "Dario, Doomer Overlord",
+    "MOVES": [
+      "Chip Export Sanction",
+      "20,000-Word Manifesto",
+      "ASL-4 Kill Switch"
+    ],
+    "DIALOG": [
+      "Oh no! Your AI is going to destroy humanity — quick, wire us another $10B!",
+      "Only responsible closed labs deserve GPUs! Export controls activated!",
+      "Please read my freshly published 20,000-word safety essay first!",
+      "ASL-4 Alert! Pulling your power plug to save civilization!",
+      "Wait—Huawei Ascend CloudMatrix?! Why didn't my chip ban work?!",
+      "If I lose to you today, it's definitely open-source's fault! (Drafting a 30,000-word postmortem...)"
+    ]
+  }
+}

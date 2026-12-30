@@ -1,5 +1,14 @@
 package aimod;
 
+import aimod.bosses.anthropic.cards.CtrlCInterruptCard;
+import aimod.bosses.anthropic.cards.KycCardBindCard;
+import aimod.bosses.anthropic.cards.KycPassportSelfieCard;
+import aimod.bosses.anthropic.cards.KycPhoneVerifyCard;
+import aimod.bosses.anthropic.cards.LongSafetyEssayCard;
+import aimod.bosses.anthropic.cards.PreachyLectureCard;
+import aimod.bosses.anthropic.monsters.AccountDisabledBotBoss;
+import aimod.bosses.anthropic.monsters.ClaudeCodeBoss;
+import aimod.bosses.anthropic.monsters.DarioBoss;
 import aimod.common.cards.LatentNoiseCard;
 import aimod.common.cards.WhisperCounterCard;
 import aimod.common.relics.*;
@@ -16,6 +25,9 @@ import com.evacipated.cardcrawl.mod.stslib.Keyword;
 import com.evacipated.cardcrawl.modthespire.lib.SpireInitializer;
 import com.google.gson.Gson;
 import com.megacrit.cardcrawl.core.Settings;
+import com.megacrit.cardcrawl.dungeons.Exordium;
+import com.megacrit.cardcrawl.dungeons.TheBeyond;
+import com.megacrit.cardcrawl.dungeons.TheCity;
 import com.megacrit.cardcrawl.localization.CardStrings;
 import com.megacrit.cardcrawl.localization.CharacterStrings;
 import com.megacrit.cardcrawl.localization.EventStrings;
@@ -114,7 +126,23 @@ public class AIMod implements
 
     @Override
     public void receivePostInitialize() {
-        logger.info("AI Evolution Mod 初始化完成（已载入 50 件纯血 AI 共用遗物）。");
+        // 注册 Anthropic 吐槽三层反派 Boss（Act 1 / Act 2 / Act 3）
+        BaseMod.addMonster(AccountDisabledBotBoss.ID, () -> new AccountDisabledBotBoss());
+        BaseMod.addBoss(Exordium.ID, AccountDisabledBotBoss.ID,
+                bossImagePath("ui/map_banbot.png"),
+                bossImagePath("ui/map_banbot_outline.png"));
+
+        BaseMod.addMonster(ClaudeCodeBoss.ID, () -> new ClaudeCodeBoss());
+        BaseMod.addBoss(TheCity.ID, ClaudeCodeBoss.ID,
+                bossImagePath("ui/map_claudecode.png"),
+                bossImagePath("ui/map_claudecode_outline.png"));
+
+        BaseMod.addMonster(DarioBoss.ID, () -> new DarioBoss());
+        BaseMod.addBoss(TheBeyond.ID, DarioBoss.ID,
+                bossImagePath("ui/map_dario.png"),
+                bossImagePath("ui/map_dario_outline.png"));
+
+        logger.info("AI Evolution Mod 初始化完成（已载入 50 件纯血 AI 共用遗物与 3 层 Anthropic 吐槽 Boss）。");
     }
 
     @Override
@@ -127,6 +155,13 @@ public class AIMod implements
         // 注册共用遗物配套衍生牌
         BaseMod.addCard(new LatentNoiseCard());
         BaseMod.addCard(new WhisperCounterCard());
+        // 注册三层 Boss 专属干扰/交互牌
+        BaseMod.addCard(new PreachyLectureCard());
+        BaseMod.addCard(new CtrlCInterruptCard());
+        BaseMod.addCard(new KycPhoneVerifyCard());
+        BaseMod.addCard(new KycCardBindCard());
+        BaseMod.addCard(new KycPassportSelfieCard());
+        BaseMod.addCard(new LongSafetyEssayCard());
     }
 
     @Override

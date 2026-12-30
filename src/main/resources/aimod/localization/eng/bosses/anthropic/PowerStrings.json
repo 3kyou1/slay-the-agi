@@ -1,1 +1,36 @@
-{}
+{
+  "aimod:ApiBilling": {
+    "NAME": "API Billing Black Hole",
+    "DESCRIPTIONS": [
+      "Stolen #b",
+      " Gold so far. Defeat Claude Code to recover DOUBLE! (Forfeited if KYC times out!)"
+    ]
+  },
+  "aimod:KycLockdown": {
+    "NAME": "Mandatory KYC Lockdown",
+    "DESCRIPTIONS": [
+      "#b",
+      " turns left (Progress: #b",
+      "/3). Play 3 KYC cards or shatter its Block to apply 2 Vulnerable. Timeout confiscates stolen Gold for a heavy slam!",
+      "Wait, your KYC actually passed?! Let me manually re-review...",
+      "How did you bypass our geo-block?! Account banned!",
+      "KYC Failed: Account permanently disabled (NO REFUNDS)!"
+    ]
+  },
+  "aimod:DoomerHype": {
+    "NAME": "Doomer Hype (ASL Alert)",
+    "DESCRIPTIONS": [
+      "Current alert: #yASL-",
+      ". Playing Rare cards raises panic and grants Dario massive Funding Block & Strength. Playing 3 zero-cost cards in one turn enrages him (2 Vulnerable)!",
+      "Humanity is doomed!! (Secured massive funding Block!)",
+      "Stop distilling our outputs with cheap open-source!! (Exposes weakness!)"
+    ]
+  },
+  "aimod:ExportSanction": {
+    "NAME": "Chip Export Sanction",
+    "DESCRIPTIONS": [
+      "Lose [E] at the start of the next #b",
+      " turn(s). (Negated completely by Huawei Ascend CloudMatrix 384!)"
+    ]
+  }
+}
