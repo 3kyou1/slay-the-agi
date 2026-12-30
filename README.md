@@ -1,38 +1,36 @@
 # AI Evolution Mod（杀戮尖塔 Mod）
 
-一款以 **AI 大模型演进历程** 为主题的《杀戮尖塔》（Slay the Spire 1）独立角色 Mod。
+一款以 **中外 AI 大模型阵营演进 + AI Native 生态宇宙** 为主题的《杀戮尖塔》（Slay the Spire 1）大型 Mod。
 
-从早期的不稳定模型起步，通过积累算力、演进架构、组合上下文窗口与知识蒸馏，一路迭代至多模态、深度思维链（CoT）、智能体（Agent）乃至终极形态。
+工程采用 **按公司镜像分包架构（`factions/<company>` + `bosses/anthropic` + `common`）**，代码、素材、文案与策划文档全部隔离，方便多人并行开发、避免 Git 冲突。
 
 ## 目录结构
 
 ```text
 ai mod/
-├── doc/                                # 策划案、设计文档、美术规范与环境指南
-│   ├── 00-项目概览与环境配置.md          # Mac 环境搭建与打包运行指南
-│   ├── 01-Boss设计-Anthropic吐槽三层.md  # 一/二/三层反派 Boss 吐槽设计定稿
-│   ├── 02-角色总纲-八大AI阵营.md         # 八大可玩公司正面定位与分工索引
-│   ├── 03-AI-Native生态全景.md          # 中外 AI Native 遗物/药水/事件/NPC 生态全图
-│   ├── 04-卡池与机制清单.md              # 后续填具体卡牌、遗物与能力数值的工作表
-│   └── 05-美术与资源规范.md              # 图片尺寸、命名规范与素材清单
+├── doc/                                  # 策划案、设计文档、美术规范与环境指南
+│   ├── 00-项目概览与环境配置.md            # Mac 环境搭建与打包运行指南
+│   ├── 01-Boss设计-Anthropic吐槽三层.md    # Act 1~3 反派 Boss 吐槽设计定稿
+│   ├── 02-角色总纲-八大AI阵营.md           # 八大正面主角名录与总体定位
+│   ├── 03-AI-Native生态全景.md            # 中外 AI Native 遗物/药水/事件/NPC 全图
+│   ├── 04-卡池与机制清单.md                # 共用卡池与机制数值工作表
+│   ├── 05-美术与资源规范.md                # 图片尺寸、命名规范与按公司路径指引
+│   └── factions/                         # 八大公司各自独立的详细设计文档
+│       └── {openai,deepseek,qwen,gemini,glm,kimi,grok,doubao}/
 ├── src/
-│   ├── main/java/aimod/                # Java 源代码（Java 8 + BaseMod + StSLib）
-│   │   ├── AIMod.java                  # Mod 主入口与注册逻辑
-│   │   ├── character/                  # 自定义角色类
-│   │   ├── cards/                      # 卡牌基类与具体卡牌
-│   │   ├── relics/                     # 遗物基类与模型核心遗物
-│   │   ├── powers/                     # Buff / Debuff（能力）
-│   │   ├── evolution/                  # 模型世代定义与架构跃迁系统
-│   │   ├── context/                    # 上下文窗口（Context Window）核心机制
-│   │   ├── patches/                    # ModTheSpire 字节码补丁（SpirePatch）
-│   │   └── util/                       # 通用工具类
+│   ├── main/java/aimod/                  # Java 8 源代码（ModTheSpire + BaseMod + StSLib）
+│   │   ├── AIMod.java                    # 主入口：按模块自动加载文案/词条与路径工具
+│   │   ├── common/                       # 共用基类、AI Native 生态遗物/事件/药水/补丁
+│   │   ├── bosses/anthropic/             # 反派三层 Boss（monsters / cards / powers）
+│   │   └── factions/                     # 八大公司各自独立代码包（character / cards / relics / powers）
+│   │       └── {openai,deepseek,qwen,gemini,glm,kimi,grok,doubao}/
 │   └── main/resources/
-│       ├── ModTheSpire.json            # ModTheSpire 元数据配置
+│       ├── ModTheSpire.json              # ModTheSpire 元数据配置
 │       └── aimod/
-│           ├── images/                 # 卡面、遗物、角色、UI 等美术资源
-│           ├── localization/           # 本地化文本（zhs 中文 / eng 英文）
-│           └── audio/                  # 自定义音效
-├── pom.xml                             # Maven 构建与依赖配置（支持 Mac / Win）
+│           ├── images/                   # 美术素材（严格按 common / bosses/anthropic / factions/<company> 隔离）
+│           ├── audio/                    # 音效素材（同上镜像隔离）
+│           └── localization/{zhs,eng}/   # 双语文案 JSON（按模块与公司独立拆分，杜绝多人合并冲突）
+├── pom.xml                               # Maven 构建与依赖配置（自动适配 Mac / Win）
 └── .gitignore
 ```
 

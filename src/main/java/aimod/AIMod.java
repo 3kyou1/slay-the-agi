@@ -14,6 +14,9 @@ import com.google.gson.Gson;
 import com.megacrit.cardcrawl.core.Settings;
 import com.megacrit.cardcrawl.localization.CardStrings;
 import com.megacrit.cardcrawl.localization.CharacterStrings;
+import com.megacrit.cardcrawl.localization.EventStrings;
+import com.megacrit.cardcrawl.localization.MonsterStrings;
+import com.megacrit.cardcrawl.localization.PotionStrings;
 import com.megacrit.cardcrawl.localization.PowerStrings;
 import com.megacrit.cardcrawl.localization.RelicStrings;
 import com.megacrit.cardcrawl.localization.UIStrings;
@@ -24,7 +27,7 @@ import java.nio.charset.StandardCharsets;
 
 /**
  * AI Evolution Mod 主入口。
- * 负责向 BaseMod 注册角色、卡牌、遗物、词条与本地化文本。
+ * 采用按模块拆分架构：common（共用生态）+ bosses/anthropic（反派三层）+ factions/<company>（八大主角公司）。
  */
 @SpireInitializer
 public class AIMod implements
@@ -38,35 +41,45 @@ public class AIMod implements
     public static final String MOD_ID = "aimod";
     public static final Logger logger = LogManager.getLogger(AIMod.class.getName());
 
+    /**
+     * 八大可玩公司阵营目录名（与 java 包、images、audio、localization、doc 镜像一致）。
+     */
+    public static final String[] FACTIONS = {
+            "openai",
+            "deepseek",
+            "qwen",
+            "gemini",
+            "glm",
+            "kimi",
+            "grok",
+            "doubao"
+    };
+
     public AIMod() {
         BaseMod.subscribe(this);
         logger.info("AI Evolution Mod 已订阅 BaseMod 事件。");
     }
 
-    /**
-     * ModTheSpire 启动时自动调用的初始化入口。
-     */
     public static void initialize() {
         new AIMod();
     }
 
-    /**
-     * 生成带 ModID 前缀的全局唯一 ID，避免与其他 Mod 冲突。
-     */
     public static String makeID(String id) {
         return MOD_ID + ":" + id;
     }
 
-    /**
-     * 获取图片资源路径（相对于 resources 根目录）。
-     */
-    public static String imagePath(String relativePath) {
-        return MOD_ID + "/images/" + relativePath;
+    public static String commonImagePath(String relativePath) {
+        return MOD_ID + "/images/common/" + relativePath;
     }
 
-    /**
-     * 获取本地化文本路径（优先匹配当前游戏语言，缺省回退至中文 zhs）。
-     */
+    public static String bossImagePath(String relativePath) {
+        return MOD_ID + "/images/bosses/anthropic/" + relativePath;
+    }
+
+    public static String factionImagePath(String faction, String relativePath) {
+        return MOD_ID + "/images/factions/" + faction + "/" + relativePath;
+    }
+
     private static String getLangFolder() {
         if (Settings.language == Settings.GameLanguage.ENG) {
             return "eng";
@@ -74,49 +87,88 @@ public class AIMod implements
         return "zhs";
     }
 
-    private static String localizationPath(String fileName) {
-        return MOD_ID + "/localization/" + getLangFolder() + "/" + fileName;
+    private static String localizationRoot() {
+        return MOD_ID + "/localization/" + getLangFolder() + "/";
     }
 
-    @Override
-    public void receivePostInitialize() {
-        logger.info("AI Evolution Mod 初始化完成。");
+    private static void loadStringsIfExists(Class<?> stringType, String path) {
+        if (Gdx.files.internal(path).exists()) {
+            BaseMod.loadCustomStringsFile(stringType, path);
+        }
     }
 
-    @Override
-    public void receiveEditCharacters() {
-        // TODO: 完成角色素材与基础卡池后，在此注册自定义角色 AIModelCharacter
-    }
-
-    @Override
-    public void receiveEditCards() {
-        // TODO: 注册卡牌（后续可结合 BaseMod AutoAdd 批量扫描 aimod.cards 包）
-    }
-
-    @Override
-    public void receiveEditRelics() {
-        // TODO: 注册专属遗物与初始模型核心遗物
-    }
-
-    @Override
-    public void receiveEditStrings() {
-        BaseMod.loadCustomStringsFile(CardStrings.class, localizationPath("CardStrings.json"));
-        BaseMod.loadCustomStringsFile(CharacterStrings.class, localizationPath("CharacterStrings.json"));
-        BaseMod.loadCustomStringsFile(PowerStrings.class, localizationPath("PowerStrings.json"));
-        BaseMod.loadCustomStringsFile(RelicStrings.class, localizationPath("RelicStrings.json"));
-        BaseMod.loadCustomStringsFile(UIStrings.class, localizationPath("UIStrings.json"));
-    }
-
-    @Override
-    public void receiveEditKeywords() {
-        Gson gson = new Gson();
-        String json = Gdx.files.internal(localizationPath("KeywordStrings.json"))
-                .readString(String.valueOf(StandardCharsets.UTF_8));
+    private static void loadKeywordsIfExists(Gson gson, String path) {
+        if (!Gdx.files.internal(path).exists()) {
+            return;
+        }
+        String json = Gdx.files.internal(path).readString(String.valueOf(StandardCharsets.UTF_8));
         Keyword[] keywords = gson.fromJson(json, Keyword[].class);
         if (keywords != null) {
             for (Keyword keyword : keywords) {
                 BaseMod.addKeyword(MOD_ID, keyword.PROPER_NAME, keyword.NAMES, keyword.DESCRIPTION);
             }
+        }
+    }
+
+    @Override
+    public void receivePostInitialize() {
+        // TODO: 注册三层 Anthropic Boss（BaseMod.addBoss）与共用 AI Native 事件/药水
+        logger.info("AI Evolution Mod 初始化完成。");
+    }
+
+    @Override
+    public void receiveEditCharacters() {
+        // TODO: 按开发进度逐个注册 factions/<company> 角色
+    }
+
+    @Override
+    public void receiveEditCards() {
+        // TODO: 扫描并注册 common / bosses.anthropic / factions.* 卡牌
+    }
+
+    @Override
+    public void receiveEditRelics() {
+        // TODO: 注册 common AI Native 遗物与各公司专属遗物
+    }
+
+    @Override
+    public void receiveEditStrings() {
+        String root = localizationRoot();
+
+        // 1. 共用 AI Native 生态文案
+        String commonDir = root + "common/";
+        loadStringsIfExists(CardStrings.class, commonDir + "CardStrings.json");
+        loadStringsIfExists(PowerStrings.class, commonDir + "PowerStrings.json");
+        loadStringsIfExists(RelicStrings.class, commonDir + "RelicStrings.json");
+        loadStringsIfExists(PotionStrings.class, commonDir + "PotionStrings.json");
+        loadStringsIfExists(EventStrings.class, commonDir + "EventStrings.json");
+        loadStringsIfExists(UIStrings.class, commonDir + "UIStrings.json");
+
+        // 2. 反派三层 Boss（Anthropic）文案
+        String bossDir = root + "bosses/anthropic/";
+        loadStringsIfExists(MonsterStrings.class, bossDir + "MonsterStrings.json");
+        loadStringsIfExists(CardStrings.class, bossDir + "CardStrings.json");
+        loadStringsIfExists(PowerStrings.class, bossDir + "PowerStrings.json");
+        loadStringsIfExists(UIStrings.class, bossDir + "UIStrings.json");
+
+        // 3. 八大公司阵营各自独立文案（避免多人协作冲突）
+        for (String faction : FACTIONS) {
+            String dir = root + "factions/" + faction + "/";
+            loadStringsIfExists(CardStrings.class, dir + "CardStrings.json");
+            loadStringsIfExists(CharacterStrings.class, dir + "CharacterStrings.json");
+            loadStringsIfExists(PowerStrings.class, dir + "PowerStrings.json");
+            loadStringsIfExists(RelicStrings.class, dir + "RelicStrings.json");
+            loadStringsIfExists(UIStrings.class, dir + "UIStrings.json");
+        }
+    }
+
+    @Override
+    public void receiveEditKeywords() {
+        Gson gson = new Gson();
+        String root = localizationRoot();
+        loadKeywordsIfExists(gson, root + "common/KeywordStrings.json");
+        for (String faction : FACTIONS) {
+            loadKeywordsIfExists(gson, root + "factions/" + faction + "/KeywordStrings.json");
         }
     }
 }
