@@ -1,1 +1,8 @@
-{}
+{
+  "aimod:VlmBoundingBox": {
+    "NAME": "Bounding Box",
+    "DESCRIPTIONS": [
+      "The next Attack from the player deals #b50% more damage and strips all #yBlock ."
+    ]
+  }
+}

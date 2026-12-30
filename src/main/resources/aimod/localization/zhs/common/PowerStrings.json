@@ -1,1 +1,8 @@
-{}
+{
+  "aimod:VlmBoundingBox": {
+    "NAME": "弱点红框",
+    "DESCRIPTIONS": [
+      "下一次受到来自玩家的攻击伤害提高 #b50% ，并在结算前移除全部 #y格挡 。"
+    ]
+  }
+}

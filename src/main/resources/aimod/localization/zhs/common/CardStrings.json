@@ -1,1 +1,10 @@
-{}
+{
+  "aimod:LatentNoise": {
+    "NAME": "潜空间噪点",
+    "DESCRIPTION": "保留 。 NL 对所有敌人造成 !D! 点伤害。 NL 保留在手牌中每经过 1 回合，去噪进度 +1（当前 !M! /3）并大幅提高伤害。 NL 消耗 。"
+  },
+  "aimod:WhisperCounter": {
+    "NAME": "即时反制",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 抽 1 张牌。 NL 消耗 。"
+  }
+}

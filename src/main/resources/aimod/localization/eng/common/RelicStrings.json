@@ -10,7 +10,98 @@
     "NAME": "vLLM PagedAttention Core",
     "FLAVOR": "Zero wasted VRAM. Zero wasted energy.",
     "DESCRIPTIONS": [
-      "Unused Energy is cached and refunded at the start of your next turn. If the first card you play matches the last card type of the previous turn, gain [E] ."
+      "Unused Energy is cached and refunded next turn. If your first card matches the previous turn's last card type, gain [E] ."
+    ]
+  },
+  "aimod:NvidiaB200": {
+    "NAME": "NVIDIA B200",
+    "FLAVOR": "Pinnacle compute power, accompanied by a terrifying electricity bill.",
+    "DESCRIPTIONS": [
+      "Gain [E] at the start of each turn and draw #b1 additional card on turn 1. Gold rewards from combat are reduced by #b35% ."
+    ]
+  },
+  "aimod:DeepEpBus": {
+    "NAME": "DeepEP Expert Bus",
+    "FLAVOR": "Ultra-low-latency all-to-all expert parallel routing.",
+    "DESCRIPTIONS": [
+      "Whenever you play at least #b2 card types in a turn, gain [E] next turn. Playing #b3 types reduces a random card in hand to #b0 cost this turn."
+    ]
+  },
+  "aimod:UnitreeG1": {
+    "NAME": "Unitree G1 Humanoid",
+    "FLAVOR": "Dances on stage, roundhouse-kicks boss shields off.",
+    "DESCRIPTIONS": [
+      "Start each combat with #b12 #yBlock . Every #b2 consecutive turns without losing HP, remove all #yBlock from a random enemy and deal #b10 damage."
+    ]
+  },
+  "aimod:FlashMla": {
+    "NAME": "FlashMLA Sparse Kernel",
+    "FLAVOR": "Multi-head Latent Attention tuned to peak hardware throughput.",
+    "DESCRIPTIONS": [
+      "Once per turn, on the #b5th card you play, gain [E] and draw #b1 card."
+    ]
+  },
+  "aimod:KTransformers": {
+    "NAME": "KTransformers Offload",
+    "FLAVOR": "Heterogeneous CPU/GPU co-design running frontier MoEs on consumer rigs.",
+    "DESCRIPTIONS": [
+      "Once per turn, when you hit #b0 Energy while holding a card costing #b2+ and at least #b2 other cards, discard #b2 random other cards to set the highest-cost card to #b0 this turn."
+    ]
+  },
+  "aimod:VerlRlvr": {
+    "NAME": "verl RLVR Verifier",
+    "FLAVOR": "Verifiable rewards spark genuine aha moments.",
+    "DESCRIPTIONS": [
+      "If you end your turn with exactly #b0 Energy, draw #b1 extra card and Upgrade a random card in hand next turn."
+    ]
+  },
+  "aimod:DeepSeek3fs": {
+    "NAME": "DeepSeek 3FS",
+    "FLAVOR": "High-throughput distributed storage feeding GPUs nonstop.",
+    "DESCRIPTIONS": [
+      "Draw #b1 additional card at the start of the first #b3 turns of each combat."
+    ]
+  },
+  "aimod:AttentionPaper": {
+    "NAME": "Attention Is All You Need",
+    "FLAVOR": "The eight-page manuscript that ignited the modern AI era.",
+    "DESCRIPTIONS": [
+      "Whenever you play a card matching the previous card's type, gain #b2 #yBlock and deal #b3 damage to a random enemy."
+    ]
+  },
+  "aimod:A2aProtocol": {
+    "NAME": "A2A Protocol Beacon",
+    "FLAVOR": "Open agent-to-agent collaboration across model boundaries.",
+    "DESCRIPTIONS": [
+      "At the start of each combat, choose #b1 of #b3 random cards to add to your hand; it costs #b0 this turn."
+    ]
+  },
+  "aimod:McpBus": {
+    "NAME": "MCP Universal Bus",
+    "FLAVOR": "The USB-C of the AI ecosystem.",
+    "DESCRIPTIONS": [
+      "At the start of combat, increment all other active relic counters by #b1 , gain #b2 #yBlock per relic (max #b16 ), and draw #b1 card."
+    ]
+  },
+  "aimod:GenieWorldModel": {
+    "NAME": "Genie World Sandbox",
+    "FLAVOR": "Simulate the environment once; replay perfection next turn.",
+    "DESCRIPTIONS": [
+      "Records the highest-cost card played on turn #b2 . At the start of turn #b3 , add a #b0 -cost #yExhaust copy to your hand."
+    ]
+  },
+  "aimod:KubernetesSelfHeal": {
+    "NAME": "Kubernetes Self-Healing",
+    "FLAVOR": "Pod crashed? Spawning a healthy replica immediately.",
+    "DESCRIPTIONS": [
+      "When you would die, heal to #b30% of your Max HP instead (works once per run)."
+    ]
+  },
+  "aimod:DeepSpeedZero": {
+    "NAME": "DeepSpeed ZeRO",
+    "FLAVOR": "Zero Redundancy Optimizer for gigantic ambitions.",
+    "DESCRIPTIONS": [
+      "Increase your max hand size by #b2 . At the start of combat, all Power cards in your deck cost #b1 less."
     ]
   },
   "aimod:MooncakeCache": {
@@ -27,6 +118,98 @@
       "Prevent the first time you would lose HP each combat."
     ]
   },
+  "aimod:LlamaFactory": {
+    "NAME": "LLaMA-Factory Bench",
+    "FLAVOR": "Unified fine-tuning factory for every open model.",
+    "DESCRIPTIONS": [
+      "Upgrading at a Rest Site automatically attaches a permanent #yRetain LoRA patch to #b1 upgraded card in your deck (up to #b3 times per run)."
+    ]
+  },
+  "aimod:DifyWorkflow": {
+    "NAME": "Dify Workflow Chain",
+    "FLAVOR": "Visual agentic pipelines firing in crisp sequence.",
+    "DESCRIPTIONS": [
+      "Once per turn, playing Skill -> Attack -> Skill grants [E] and draws #b1 card."
+    ]
+  },
+  "aimod:KlingPhysics": {
+    "NAME": "Kling Physics Lens",
+    "FLAVOR": "Cinema-grade physical simulation catching heavy blows mid-air.",
+    "DESCRIPTIONS": [
+      "Negate the first single enemy attack dealing over #b15 damage each combat and reflect half back."
+    ]
+  },
+  "aimod:CosyVoiceClone": {
+    "NAME": "CosyVoice Zero-Shot",
+    "FLAVOR": "Three seconds of audio is all it takes to clone the vibe.",
+    "DESCRIPTIONS": [
+      "Once per combat, when an enemy first gains a Buff, clone a matching Buff onto yourself."
+    ]
+  },
+  "aimod:SwanLab": {
+    "NAME": "SwanLab Tracker",
+    "FLAVOR": "Clean loss curves, steady gains.",
+    "DESCRIPTIONS": [
+      "Whenever you defeat an Elite, gain #b+5 Max HP and Upgrade a random card in your deck."
+    ]
+  },
+  "aimod:MilvusVectorDb": {
+    "NAME": "Milvus Vector DB",
+    "FLAVOR": "Millisecond billion-scale semantic recall.",
+    "DESCRIPTIONS": [
+      "At the start of turn #b1 each combat, choose #b1 card from your draw pile and put it into your hand."
+    ]
+  },
+  "aimod:SglangRadix": {
+    "NAME": "SGLang RadixAttention",
+    "FLAVOR": "Prefix trees make repeated combos hit harder every time.",
+    "DESCRIPTIONS": [
+      "Playing a card already played this combat permanently increases all copies' damage or #yBlock by #b+2 this combat."
+    ]
+  },
+  "aimod:BrowserUse": {
+    "NAME": "Browser-Use Auto-Clicker",
+    "FLAVOR": "Dismisses popups, CAPTCHAs, and KYC screens effortlessly.",
+    "DESCRIPTIONS": [
+      "Automatically #yExhaust the first Status or Curse card you draw each turn."
+    ]
+  },
+  "aimod:UnslothFinetune": {
+    "NAME": "Unsloth Accelerator",
+    "FLAVOR": "2x faster fine-tuning with zero accuracy drop.",
+    "DESCRIPTIONS": [
+      "Whenever you Smith at a Rest Site, Upgrade #b1 additional random Common or Basic card."
+    ]
+  },
+  "aimod:PandasDropna": {
+    "NAME": "Pandas df.dropna()",
+    "FLAVOR": "Clean datasets make clean decks.",
+    "DESCRIPTIONS": [
+      "You can now remove cards from your deck at Rest Sites."
+    ]
+  },
+  "aimod:GitReset": {
+    "NAME": "Git Reset",
+    "FLAVOR": "git reset --hard — humanity's greatest safety net.",
+    "DESCRIPTIONS": [
+      "Upon pickup, remove #b1 card from your deck. The first time you shuffle each combat, draw #b1 card.",
+      "Choose 1 card to permanently remove (git reset)"
+    ]
+  },
+  "aimod:PyTorchAutograd": {
+    "NAME": "PyTorch Autograd",
+    "FLAVOR": "Every loss backpropagates into stronger weights.",
+    "DESCRIPTIONS": [
+      "Whenever you lose HP in combat, gain #b1 #yStrength ."
+    ]
+  },
+  "aimod:TritonKernel": {
+    "NAME": "Triton Compiler",
+    "FLAVOR": "Pythonic GPU kernels rivaling hand-tuned assembly.",
+    "DESCRIPTIONS": [
+      "The first time you play a card costing #b2 or more each turn, gain [E] ."
+    ]
+  },
   "aimod:PythonGlue": {
     "NAME": "Python",
     "FLAVOR": "import antigravity — the glue language powering the AI era.",
@@ -38,14 +221,14 @@
     "NAME": "C++",
     "FLAVOR": "Beneath every elegant abstraction lies raw C++ performance.",
     "DESCRIPTIONS": [
-      "At the start of each combat, gain #b1 #yStrength."
+      "At the start of each combat, gain #b1 #yStrength ."
     ]
   },
   "aimod:UvFastStart": {
     "NAME": "uv",
     "FLAVOR": "Resolved, installed, and running before pip even wakes up.",
     "DESCRIPTIONS": [
-      "Draw #b2 additional cards on turn 1 of each combat."
+      "Draw #b2 additional cards on turn #b1 of each combat."
     ]
   },
   "aimod:LinuxKernel": {
@@ -53,6 +236,120 @@
     "FLAVOR": "The silent open-source bedrock from laptops to 100k-GPU clusters.",
     "DESCRIPTIONS": [
       "At the end of combat, heal #b6 HP."
+    ]
+  },
+  "aimod:CudaToolkit": {
+    "NAME": "CUDA Toolkit",
+    "FLAVOR": "Twenty years of parallel compute craftsmanship.",
+    "DESCRIPTIONS": [
+      "At the start of each combat, gain #b1 #yDexterity ."
+    ]
+  },
+  "aimod:DockerBelt": {
+    "NAME": "Docker Container Belt",
+    "FLAVOR": "Works on my machine — so we shipped the whole machine.",
+    "DESCRIPTIONS": [
+      "Upon pickup, gain #b2 potion slots and #b1 random potion."
+    ]
+  },
+  "aimod:JupyterCell": {
+    "NAME": "Jupyter Notebook",
+    "FLAVOR": "Keep that variable live in memory for the next cell.",
+    "DESCRIPTIONS": [
+      "At the end of your turn, #yRetain up to #b1 card."
+    ]
+  },
+  "aimod:NumpyBroadcast": {
+    "NAME": "NumPy Broadcast",
+    "FLAVOR": "Vectorized broadcasting hits every dimension at once.",
+    "DESCRIPTIONS": [
+      "Whenever you play an Attack that targets all enemies, deal #b3 additional damage to all enemies."
+    ]
+  },
+  "aimod:QwenVlBbox": {
+    "NAME": "Qwen-VL Bounding Box",
+    "FLAVOR": "[Target Detected: 99.8%] — Visual grounding locked on.",
+    "DESCRIPTIONS": [
+      "At the start of combat, mark the highest-HP enemy: your next Attack against it deals #b+50% damage and strips its #yBlock ."
+    ]
+  },
+  "aimod:ModelScopeBadge": {
+    "NAME": "ModelScope Badge",
+    "FLAVOR": "Open weights, open future.",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose #b1 of #b3 random Upgraded colorless cards to add to your deck.",
+      "Choose 1 Upgraded colorless card"
+    ]
+  },
+  "aimod:WanDiffusion": {
+    "NAME": "Wan Diffusion Canvas",
+    "FLAVOR": "Denoising latent static step by step into a masterpiece.",
+    "DESCRIPTIONS": [
+      "At the start of combat, add #b1 #b0 -cost #yLatent #yNoise card to your hand."
+    ]
+  },
+  "aimod:OllamaLocal": {
+    "NAME": "Ollama Portable Canister",
+    "FLAVOR": "ollama run — local freedom anywhere.",
+    "DESCRIPTIONS": [
+      "On turn #b1 of each combat, set a random card in hand costing #b2 or more to #b0 cost this turn."
+    ]
+  },
+  "aimod:CursorTab": {
+    "NAME": "Cursor / Trae Tab Key",
+    "FLAVOR": "Tab -> Tab -> Tab into the optimal line of play.",
+    "DESCRIPTIONS": [
+      "At the start of combat, #yScry #b3 . The first time you #yScry each combat, draw #b1 card."
+    ]
+  },
+  "aimod:WhisperAsr": {
+    "NAME": "Whisper Live Transcriber",
+    "FLAVOR": "Every enemy taunt transcribed into a free counter.",
+    "DESCRIPTIONS": [
+      "The first time an enemy applies a Debuff to you each combat, add a #b0 -cost #yLive #yCounter card to your hand."
+    ]
+  },
+  "aimod:JensenLeatherJacket": {
+    "NAME": "Jensen's Leather Jacket",
+    "FLAVOR": "The more you buy, the more you save!",
+    "DESCRIPTIONS": [
+      "Start each combat with #b8 #yBlock . For every #b150 Gold spent in shops, permanently start combat with #b+1 #yStrength ."
+    ]
+  },
+  "aimod:OneApiGateway": {
+    "NAME": "One-API Gateway",
+    "FLAVOR": "Unified routing, unbeatable cost efficiency.",
+    "DESCRIPTIONS": [
+      "All shop items are #b20% off, and you gain #b+15 Gold after each combat."
+    ]
+  },
+  "aimod:HuggingFacePlush": {
+    "NAME": "HuggingFace Plushie",
+    "FLAVOR": "A warm hug for every lean open-source deck.",
+    "DESCRIPTIONS": [
+      "Whenever you remove a card from your master deck, heal #b6 HP and Upgrade a random card."
+    ]
+  },
+  "aimod:LmdeployInt4": {
+    "NAME": "LMDeploy INT4 Quantizer",
+    "FLAVOR": "W4A16 compression: shave cost, keep speed.",
+    "DESCRIPTIONS": [
+      "Upon pickup, choose a card costing #b2 or more: permanently reduce its cost by #b1 , and scale its base damage and #yBlock to #b80% .",
+      "Choose 1 card to INT4 quantize"
+    ]
+  },
+  "aimod:RayDistributed": {
+    "NAME": "Ray Scheduler",
+    "FLAVOR": "Scale a single combo across an entire cluster.",
+    "DESCRIPTIONS": [
+      "Every #b3 Attacks played in a turn, deal #b10 damage to a random enemy and gain #b6 #yBlock ."
+    ]
+  },
+  "aimod:SunoChorusVinyl": {
+    "NAME": "Suno Chorus Vinyl",
+    "FLAVOR": "Build the verse, drop the chorus on turn 3.",
+    "DESCRIPTIONS": [
+      "Every #b3rd turn of combat, gain #b5 temporary #yStrength and gain #b5 #yBlock whenever you play an Attack."
     ]
   }
 }

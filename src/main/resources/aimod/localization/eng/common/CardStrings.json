@@ -1,1 +1,10 @@
-{}
+{
+  "aimod:LatentNoise": {
+    "NAME": "Latent Noise",
+    "DESCRIPTION": "Retain. NL Deal !D! damage to ALL enemies. NL Each turn Retained, denoise +1 (!M!/3) for massive damage scaling. NL Exhaust."
+  },
+  "aimod:WhisperCounter": {
+    "NAME": "Live Counter",
+    "DESCRIPTION": "Gain !B! Block. NL Draw 1 card. NL Exhaust."
+  }
+}

@@ -1,13 +1,8 @@
 package aimod;
 
-import aimod.common.relics.AscendCloudMatrixRelic;
-import aimod.common.relics.CppCoreRelic;
-import aimod.common.relics.LinuxKernelRelic;
-import aimod.common.relics.MooncakeCacheRelic;
-import aimod.common.relics.PythonGlueRelic;
-import aimod.common.relics.RustBorrowCheckerRelic;
-import aimod.common.relics.UvFastStartRelic;
-import aimod.common.relics.VllmPagedAttentionRelic;
+import aimod.common.cards.LatentNoiseCard;
+import aimod.common.cards.WhisperCounterCard;
+import aimod.common.relics.*;
 import basemod.BaseMod;
 import basemod.helpers.RelicType;
 import basemod.interfaces.EditCardsSubscriber;
@@ -29,6 +24,7 @@ import com.megacrit.cardcrawl.localization.PotionStrings;
 import com.megacrit.cardcrawl.localization.PowerStrings;
 import com.megacrit.cardcrawl.localization.RelicStrings;
 import com.megacrit.cardcrawl.localization.UIStrings;
+import com.megacrit.cardcrawl.relics.AbstractRelic;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -36,7 +32,7 @@ import java.nio.charset.StandardCharsets;
 
 /**
  * AI Evolution Mod 主入口。
- * 采用按模块拆分架构：common（共用生态）+ bosses/anthropic（反派三层）+ factions/<company>（八大主角公司）。
+ * 采用按模块拆分架构：common（50 件纯血共用遗物与生态）+ bosses/anthropic（反派三层）+ factions/<company>（八大主角阵营）。
  */
 @SpireInitializer
 public class AIMod implements
@@ -50,9 +46,6 @@ public class AIMod implements
     public static final String MOD_ID = "aimod";
     public static final Logger logger = LogManager.getLogger(AIMod.class.getName());
 
-    /**
-     * 八大可玩公司阵营目录名（与 java 包、images、audio、localization、doc 镜像一致）。
-     */
     public static final String[] FACTIONS = {
             "openai",
             "deepseek",
@@ -121,8 +114,7 @@ public class AIMod implements
 
     @Override
     public void receivePostInitialize() {
-        // TODO: 注册三层 Anthropic Boss（BaseMod.addBoss）与共用 AI Native 事件/药水
-        logger.info("AI Evolution Mod 初始化完成。");
+        logger.info("AI Evolution Mod 初始化完成（已载入 50 件纯血 AI 共用遗物）。");
     }
 
     @Override
@@ -132,27 +124,79 @@ public class AIMod implements
 
     @Override
     public void receiveEditCards() {
-        // TODO: 扫描并注册 common / bosses.anthropic / factions.* 卡牌
+        // 注册共用遗物配套衍生牌
+        BaseMod.addCard(new LatentNoiseCard());
+        BaseMod.addCard(new WhisperCounterCard());
     }
 
     @Override
     public void receiveEditRelics() {
-        // 首批共用纯血 AI 遗物（全部注册进 SHARED 池）
-        BaseMod.addRelic(new AscendCloudMatrixRelic(), RelicType.SHARED);
-        BaseMod.addRelic(new VllmPagedAttentionRelic(), RelicType.SHARED);
-        BaseMod.addRelic(new MooncakeCacheRelic(), RelicType.SHARED);
-        BaseMod.addRelic(new RustBorrowCheckerRelic(), RelicType.SHARED);
-        BaseMod.addRelic(new PythonGlueRelic(), RelicType.SHARED);
-        BaseMod.addRelic(new CppCoreRelic(), RelicType.SHARED);
-        BaseMod.addRelic(new UvFastStartRelic(), RelicType.SHARED);
-        BaseMod.addRelic(new LinuxKernelRelic(), RelicType.SHARED);
+        AbstractRelic[] sharedRelics = new AbstractRelic[] {
+                // Boss (4)
+                new AscendCloudMatrixRelic(),
+                new VllmPagedAttentionRelic(),
+                new NvidiaB200Relic(),
+                new DeepEpBusRelic(),
+                // Rare (11)
+                new UnitreeG1Relic(),
+                new FlashMlaRelic(),
+                new KTransformersRelic(),
+                new VerlRlvrRelic(),
+                new DeepSeek3fsRelic(),
+                new AttentionPaperRelic(),
+                new A2aProtocolRelic(),
+                new McpBusRelic(),
+                new GenieWorldModelRelic(),
+                new KubernetesSelfHealRelic(),
+                new DeepSpeedZeroRelic(),
+                // Uncommon (15)
+                new MooncakeCacheRelic(),
+                new RustBorrowCheckerRelic(),
+                new LlamaFactoryRelic(),
+                new DifyWorkflowRelic(),
+                new KlingPhysicsRelic(),
+                new CosyVoiceCloneRelic(),
+                new SwanLabRelic(),
+                new MilvusVectorDbRelic(),
+                new SglangRadixRelic(),
+                new BrowserUseRelic(),
+                new UnslothFinetuneRelic(),
+                new PandasDropnaRelic(),
+                new GitResetRelic(),
+                new PyTorchAutogradRelic(),
+                new TritonKernelRelic(),
+                // Common (14)
+                new PythonGlueRelic(),
+                new CppCoreRelic(),
+                new UvFastStartRelic(),
+                new LinuxKernelRelic(),
+                new CudaToolkitRelic(),
+                new DockerBeltRelic(),
+                new JupyterCellRelic(),
+                new NumpyBroadcastRelic(),
+                new QwenVlBboxRelic(),
+                new ModelScopeBadgeRelic(),
+                new WanDiffusionRelic(),
+                new OllamaLocalRelic(),
+                new CursorTabRelic(),
+                new WhisperAsrRelic(),
+                // Shop (6)
+                new JensenLeatherJacketRelic(),
+                new OneApiGatewayRelic(),
+                new HuggingFacePlushRelic(),
+                new LmdeployInt4Relic(),
+                new RayDistributedRelic(),
+                new SunoChorusVinylRelic()
+        };
+        for (AbstractRelic relic : sharedRelics) {
+            BaseMod.addRelic(relic, RelicType.SHARED);
+        }
     }
 
     @Override
     public void receiveEditStrings() {
         String root = localizationRoot();
 
-        // 1. 共用 AI Native 生态文案
         String commonDir = root + "common/";
         loadStringsIfExists(CardStrings.class, commonDir + "CardStrings.json");
         loadStringsIfExists(PowerStrings.class, commonDir + "PowerStrings.json");
@@ -161,14 +205,12 @@ public class AIMod implements
         loadStringsIfExists(EventStrings.class, commonDir + "EventStrings.json");
         loadStringsIfExists(UIStrings.class, commonDir + "UIStrings.json");
 
-        // 2. 反派三层 Boss（Anthropic）文案
         String bossDir = root + "bosses/anthropic/";
         loadStringsIfExists(MonsterStrings.class, bossDir + "MonsterStrings.json");
         loadStringsIfExists(CardStrings.class, bossDir + "CardStrings.json");
         loadStringsIfExists(PowerStrings.class, bossDir + "PowerStrings.json");
         loadStringsIfExists(UIStrings.class, bossDir + "UIStrings.json");
 
-        // 3. 八大公司阵营各自独立文案（避免多人协作冲突）
         for (String faction : FACTIONS) {
             String dir = root + "factions/" + faction + "/";
             loadStringsIfExists(CardStrings.class, dir + "CardStrings.json");
