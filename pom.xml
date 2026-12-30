@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Mod 基本信息（后续定名后可统一修改） -->
+    <groupId>aimod</groupId>
+    <artifactId>AIMod</artifactId>
+    <version>0.1.0</version>
+    <packaging>jar</packaging>
+
+    <name>AI Evolution Mod</name>
+    <description>A Slay the Spire character mod themed around AI model evolution.</description>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>1.8</maven.compiler.target>
+
+        <!-- Mod 元数据属性（自动注入 ModTheSpire.json） -->
+        <ModID>aimod</ModID>
+        <ModAuthor>HangSu</ModAuthor>
+        <SlayTheSpire.version>12-18-2022</SlayTheSpire.version>
+        <ModTheSpire.version>3.30.3</ModTheSpire.version>
+        <BaseMod.version>5.56.1</BaseMod.version>
+        <StSLib.version>2.10.2</StSLib.version>
+    </properties>
+
+    <!-- 根据操作系统自动匹配默认 Steam 路径 -->
+    <profiles>
+        <profile>
+            <id>mac</id>
+            <activation>
+                <os>
+                    <family>mac</family>
+                </os>
+            </activation>
+            <properties>
+                <Steam.path>${user.home}/Library/Application Support/Steam/steamapps</Steam.path>
+                <STS.dir>${Steam.path}/common/SlayTheSpire</STS.dir>
+                <STS.jar>${STS.dir}/SlayTheSpire.app/Contents/Resources/desktop-1.0.jar</STS.jar>
+                <MTS.jar>${Steam.path}/workshop/content/646570/1605060445/ModTheSpire.jar</MTS.jar>
+                <BaseMod.jar>${Steam.path}/workshop/content/646570/1605833019/BaseMod.jar</BaseMod.jar>
+                <StSLib.jar>${Steam.path}/workshop/content/646570/1609158507/StSLib.jar</StSLib.jar>
+                <STS.mods.dir>${STS.dir}/SlayTheSpire.app/Contents/Resources/mods</STS.mods.dir>
+            </properties>
+        </profile>
+
+        <profile>
+            <id>windows</id>
+            <activation>
+                <os>
+                    <family>windows</family>
+                </os>
+            </activation>
+            <properties>
+                <Steam.path>C:/Program Files (x86)/Steam/steamapps</Steam.path>
+                <STS.dir>${Steam.path}/common/SlayTheSpire</STS.dir>
+                <STS.jar>${STS.dir}/desktop-1.0.jar</STS.jar>
+                <MTS.jar>${Steam.path}/workshop/content/646570/1605060445/ModTheSpire.jar</MTS.jar>
+                <BaseMod.jar>${Steam.path}/workshop/content/646570/1605833019/BaseMod.jar</BaseMod.jar>
+                <StSLib.jar>${Steam.path}/workshop/content/646570/1609158507/StSLib.jar</StSLib.jar>
+                <STS.mods.dir>${STS.dir}/mods</STS.mods.dir>
+            </properties>
+        </profile>
+
+        <!-- 可选：手动启用 -Plocal-libs，从项目根目录 libs/ 读取依赖 jar -->
+        <profile>
+            <id>local-libs</id>
+            <properties>
+                <STS.jar>${project.basedir}/libs/desktop-1.0.jar</STS.jar>
+                <MTS.jar>${project.basedir}/libs/ModTheSpire.jar</MTS.jar>
+                <BaseMod.jar>${project.basedir}/libs/BaseMod.jar</BaseMod.jar>
+                <StSLib.jar>${project.basedir}/libs/StSLib.jar</StSLib.jar>
+                <STS.mods.dir>${project.basedir}/target/mods</STS.mods.dir>
+            </properties>
+        </profile>
+    </profiles>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.megacrit.cardcrawl</groupId>
+            <artifactId>slaythespire</artifactId>
+            <version>${SlayTheSpire.version}</version>
+            <scope>system</scope>
+            <systemPath>${STS.jar}</systemPath>
+        </dependency>
+        <dependency>
+            <groupId>com.evacipated.cardcrawl</groupId>
+            <artifactId>modthespire</artifactId>
+            <version>${ModTheSpire.version}</version>
+            <scope>system</scope>
+            <systemPath>${MTS.jar}</systemPath>
+        </dependency>
+        <dependency>
+            <groupId>basemod</groupId>
+            <artifactId>basemod</artifactId>
+            <version>${BaseMod.version}</version>
+            <scope>system</scope>
+            <systemPath>${BaseMod.jar}</systemPath>
+        </dependency>
+        <dependency>
+            <groupId>com.evacipated.cardcrawl.mod</groupId>
+            <artifactId>stslib</artifactId>
+            <version>${StSLib.version}</version>
+            <scope>system</scope>
+            <systemPath>${StSLib.jar}</systemPath>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>${project.artifactId}</finalName>
+
+        <!-- 仅对 ModTheSpire.json 开启变量替换，避免破坏二进制图片/音频 -->
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>false</filtering>
+                <excludes>
+                    <exclude>ModTheSpire.json</exclude>
+                </excludes>
+            </resource>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+                <includes>
+                    <include>ModTheSpire.json</include>
+                </includes>
+            </resource>
+        </resources>
+
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.11.0</version>
+                <configuration>
+                    <source>1.8</source>
+                    <target>1.8</target>
+                    <encoding>UTF-8</encoding>
+                </configuration>
+            </plugin>
+
+            <!-- 打包完成后自动复制 jar 到游戏的 mods 目录 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-antrun-plugin</artifactId>
+                <version>3.1.0</version>
+                <executions>
+                    <execution>
+                        <id>copy-mod-jar</id>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>run</goal>
+                        </goals>
+                        <configuration>
+                            <target>
+                                <mkdir dir="${STS.mods.dir}"/>
+                                <copy file="${project.build.directory}/${project.build.finalName}.jar"
+                                      tofile="${STS.mods.dir}/${project.build.finalName}.jar"
+                                      overwrite="true"/>
+                            </target>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>
