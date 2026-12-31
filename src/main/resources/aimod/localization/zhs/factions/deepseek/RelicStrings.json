@@ -1,1 +1,30 @@
-{}
+{
+  "aimod:TemperatureCore": {
+    "NAME": "温度旋钮核心",
+    "FLAVOR": "调到 0.0 它给你手写 PTX 汇编；调到 1.5 它陪你通宵写 OC 同人。",
+    "DESCRIPTIONS": [
+      "每场战斗开始时初始 #y温度 为 #b0.7 。每场战斗首次进入 #b理工男态 时获得 [E] ；首次进入 #y鲸鱼娘态 时抽 #b2 张牌。"
+    ]
+  },
+  "aimod:HighFlyerReserve": {
+    "NAME": "幻方万卡囤货仓",
+    "FLAVOR": "早年用量化盈利悄悄囤下的万张 A100，成了开源界最硬核的底气。",
+    "DESCRIPTIONS": [
+      "替换 #y温度旋钮核心 。每场战斗初始 #y温度 为 #b0.7 。每回合首次进入 #b理工男态 时获得 [E] ；首次进入 #y鲸鱼娘态 时抽 #b1 张牌。"
+    ]
+  },
+  "aimod:AhaMoment": {
+    "NAME": "顿悟时刻",
+    "FLAVOR": "“Wait, wait. Wait. That's an aha moment I can flag here.”",
+    "DESCRIPTIONS": [
+      "每当你打出一张 0 费牌时，获得 #b1 层 #y<think> （每回合最多触发 #b3 次）。"
+    ]
+  },
+  "aimod:OpenSourceWeek": {
+    "NAME": "开源周徽章",
+    "FLAVOR": "周一 FlashMLA，周二 DeepEP，周三 DeepGEMM，周四 DualPipe，周五 3FS——五天炸穿整个 AI 圈。",
+    "DESCRIPTIONS": [
+      "每回合首次 #y消耗 卡牌时，获得 #b5 点 #y格挡 并抽 #b1 张牌。"
+    ]
+  }
+}

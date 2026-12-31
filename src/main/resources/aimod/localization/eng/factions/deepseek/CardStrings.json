@@ -1,1 +1,102 @@
-{}
+{
+  "aimod:DeepSeekStrike": {
+    "NAME": "Base Inference",
+    "DESCRIPTION": "Deal !D! damage."
+  },
+  "aimod:DeepSeekDefend": {
+    "NAME": "Local Deploy",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+  "aimod:TempUpWhale": {
+    "NAME": "Crank Temperature",
+    "DESCRIPTION": "Gain !B! Block. NL aimod:Temperature +0.5. NL If in aimod:Whale_Mode , add 1 *Inspiration *Draft to your hand."
+  },
+  "aimod:TempDownGeek": {
+    "NAME": "Cool Temperature",
+    "DESCRIPTION": "Deal !D! damage. NL aimod:Temperature -0.5. NL If in aimod:Geek_Mode , gain !M! aimod:ThinkChain ."
+  },
+  "aimod:InspirationDraft": {
+    "NAME": "Inspiration Draft",
+    "DESCRIPTION": "Draw 1 card. Gain !M! aimod:Inspiration . NL If in aimod:Whale_Mode , deal !D! damage to a random enemy. NL Exhaust."
+  },
+  "aimod:ServerBusy": {
+    "NAME": "Server Busy",
+    "DESCRIPTION": "The server is busy. Please try again later. NL Exhaust."
+  },
+  "aimod:MlaCompression": {
+    "NAME": "MLA Compression",
+    "DESCRIPTION": "Gain !B! Block. Draw 1 card. NL aimod:Temperature -0.3."
+  },
+  "aimod:PtxAssembly": {
+    "NAME": "Handwritten PTX",
+    "DESCRIPTION": "Deal !D! damage. NL If in aimod:Geek_Mode , strip half of the target's Block and deal !M! additional damage."
+  },
+  "aimod:WhaleFanfic": {
+    "NAME": "Whale Girl Fanfic",
+    "DESCRIPTION": "aimod:Temperature +0.6. NL Gain !M! aimod:Inspiration . NL Add 1 *Inspiration *Draft to your hand."
+  },
+  "aimod:DeepSeekCoder": {
+    "NAME": "DeepSeek-Coder",
+    "DESCRIPTION": "Deal !D! damage twice. NL If you played a Skill this turn, aimod:Temperature -0.2."
+  },
+  "aimod:Fp8Quantize": {
+    "NAME": "Native FP8",
+    "DESCRIPTION": "Gain !B! Block. NL If in aimod:Geek_Mode , draw 1 card."
+  },
+  "aimod:DualModeSwitch": {
+    "NAME": "Instant Mode Flip",
+    "DESCRIPTION": "If aimod:Temperature >= 0.8, set it to 0.0 and gain [E] ; otherwise set it to 1.5 and draw 2 cards. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "If aimod:Temperature >= 0.8, set it to 0.0 and gain [E] ; otherwise set it to 1.5 and draw 2 cards."
+  },
+  "aimod:DistillStrike": {
+    "NAME": "Distill Strike",
+    "DESCRIPTION": "Deal !D! damage. Exhaust 1 card in your hand; if it costs 0, draw 1 card and gain [E] .",
+    "EXTENDED_DESCRIPTION": [
+      "Choose 1 card to distill and Exhaust"
+    ]
+  },
+  "aimod:OcRoleplay": {
+    "NAME": "Midnight OC RP",
+    "DESCRIPTION": "Gain !B! Block, plus 1 extra Block for each aimod:Inspiration you have. NL aimod:Temperature +0.4."
+  },
+  "aimod:MoeRouting": {
+    "NAME": "Fine-Grained MoE",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL aimod:Temperature -0.2."
+  },
+  "aimod:LoadBalancer": {
+    "NAME": "Load Balancer",
+    "DESCRIPTION": "Exhaust all *Server *Busy in hand. Gain !B! Block and draw 1 card for each. If none, gain !M! Block and draw 1 card."
+  },
+  "aimod:ThinkChain": {
+    "NAME": "<think> Trace",
+    "DESCRIPTION": "Gain !M! aimod:ThinkChain . NL aimod:Temperature -0.4. NL Shuffle 1 *Server *Busy into your discard pile."
+  },
+  "aimod:InspirationDistill": {
+    "NAME": "Inspiration Distiller",
+    "DESCRIPTION": "Remove all aimod:Inspiration . Gain !M! aimod:ThinkChain and !B! Block per stack removed. NL Set aimod:Temperature to 0.0."
+  },
+  "aimod:OpenSourceFive": {
+    "NAME": "Open Source Week",
+    "DESCRIPTION": "The first 5 distinct cards you play each turn grant !M! Block and 1 aimod:ThinkChain ."
+  },
+  "aimod:V4MillionContext": {
+    "NAME": "V4 1M Context",
+    "DESCRIPTION": "At the start of your turn: in aimod:Whale_Mode add 1 *Inspiration *Draft and gain !M! aimod:Inspiration ; in aimod:Geek_Mode gain !M! aimod:ThinkChain ."
+  },
+  "aimod:BeautifulParallelism": {
+    "NAME": "DualPipe Parallel",
+    "DESCRIPTION": "Deal !D! damage 3 times. aimod:Temperature +0.5. NL If in aimod:Whale_Mode , apply !M! Vulnerable."
+  },
+  "aimod:R1AhaMoment": {
+    "NAME": "DeepSeek-R1: Aha!",
+    "DESCRIPTION": "Deal !D! damage. NL If in aimod:Geek_Mode , double your aimod:ThinkChain damage bonus for this attack! NL Add 2 *Server *Busy to your discard pile."
+  },
+  "aimod:BlackMonday": {
+    "NAME": "Black Monday",
+    "DESCRIPTION": "Deal !D! damage plus bonus damage equal to the target's Block + 4x its positive Strength. NL Add 1 *Server *Busy to your discard pile."
+  },
+  "aimod:RecursiveSelfImprove": {
+    "NAME": "Recursive Self-Improve",
+    "DESCRIPTION": "At the end of your turn, Upgrade !M! random card in your hand and flip aimod:Temperature to the opposite extreme (0.0 ⇄ 1.5)."
+  }
+}

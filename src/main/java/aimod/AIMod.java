@@ -12,6 +12,9 @@ import aimod.bosses.anthropic.monsters.DarioBoss;
 import aimod.common.cards.LatentNoiseCard;
 import aimod.common.cards.WhisperCounterCard;
 import aimod.common.relics.*;
+import aimod.factions.deepseek.cards.*;
+import aimod.factions.deepseek.character.DeepSeekCharacter;
+import aimod.factions.deepseek.relics.*;
 import basemod.BaseMod;
 import basemod.helpers.RelicType;
 import basemod.interfaces.EditCardsSubscriber;
@@ -24,6 +27,7 @@ import com.badlogic.gdx.Gdx;
 import com.evacipated.cardcrawl.mod.stslib.Keyword;
 import com.evacipated.cardcrawl.modthespire.lib.SpireInitializer;
 import com.google.gson.Gson;
+import com.megacrit.cardcrawl.core.CardCrawlGame;
 import com.megacrit.cardcrawl.core.Settings;
 import com.megacrit.cardcrawl.dungeons.Exordium;
 import com.megacrit.cardcrawl.dungeons.TheBeyond;
@@ -71,6 +75,26 @@ public class AIMod implements
 
     public AIMod() {
         BaseMod.subscribe(this);
+        // 注册 DeepSeek 阵营专属卡色（深海蓝）
+        BaseMod.addColor(
+                DeepSeekCharacter.Enums.CARD_COLOR,
+                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
+                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
+                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
+                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
+                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
+                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
+                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
+                factionImagePath("deepseek", "character/cardback/bg_attack.png"),
+                factionImagePath("deepseek", "character/cardback/bg_skill.png"),
+                factionImagePath("deepseek", "character/cardback/bg_power.png"),
+                factionImagePath("deepseek", "character/cardback/energy_orb.png"),
+                factionImagePath("deepseek", "character/cardback/bg_attack_p.png"),
+                factionImagePath("deepseek", "character/cardback/bg_skill_p.png"),
+                factionImagePath("deepseek", "character/cardback/bg_power_p.png"),
+                factionImagePath("deepseek", "character/cardback/energy_orb_p.png"),
+                factionImagePath("deepseek", "character/cardback/small_orb.png")
+        );
         logger.info("AI Evolution Mod 已订阅 BaseMod 事件。");
     }
 
@@ -147,7 +171,10 @@ public class AIMod implements
 
     @Override
     public void receiveEditCharacters() {
-        // TODO: 按开发进度逐个注册 factions/<company> 角色
+        BaseMod.addPlayer(
+                new DeepSeekCharacter(CardCrawlGame.playerName),
+                DeepSeekCharacter.Enums.DEEPSEEK
+        );
     }
 
     @Override
@@ -162,6 +189,31 @@ public class AIMod implements
         BaseMod.addCard(new KycCardBindCard());
         BaseMod.addCard(new KycPassportSelfieCard());
         BaseMod.addCard(new LongSafetyEssayCard());
+        // 注册 DeepSeek 完整 24 张 MVP 卡池
+        BaseMod.addCard(new DeepSeekStrike());
+        BaseMod.addCard(new DeepSeekDefend());
+        BaseMod.addCard(new TempUpWhaleCard());
+        BaseMod.addCard(new TempDownGeekCard());
+        BaseMod.addCard(new InspirationDraftCard());
+        BaseMod.addCard(new ServerBusyCard());
+        BaseMod.addCard(new MlaCompressionCard());
+        BaseMod.addCard(new PtxAssemblyCard());
+        BaseMod.addCard(new WhaleFanficCard());
+        BaseMod.addCard(new DeepSeekCoderCard());
+        BaseMod.addCard(new Fp8QuantizeCard());
+        BaseMod.addCard(new DualModeSwitchCard());
+        BaseMod.addCard(new DistillStrikeCard());
+        BaseMod.addCard(new OcRoleplayCard());
+        BaseMod.addCard(new MoeRoutingCard());
+        BaseMod.addCard(new LoadBalancerCard());
+        BaseMod.addCard(new ThinkChainCard());
+        BaseMod.addCard(new InspirationDistillCard());
+        BaseMod.addCard(new OpenSourceFiveCard());
+        BaseMod.addCard(new V4MillionContextCard());
+        BaseMod.addCard(new BeautifulParallelismCard());
+        BaseMod.addCard(new R1AhaMomentCard());
+        BaseMod.addCard(new BlackMondayCard());
+        BaseMod.addCard(new RecursiveSelfImproveCard());
     }
 
     @Override
@@ -226,6 +278,11 @@ public class AIMod implements
         for (AbstractRelic relic : sharedRelics) {
             BaseMod.addRelic(relic, RelicType.SHARED);
         }
+        // 注册 DeepSeek 专属遗物池（4 件）
+        BaseMod.addRelicToCustomPool(new TemperatureCoreRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new HighFlyerReserveRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new AhaMomentRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new OpenSourceWeekRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
     }
 
     @Override

@@ -1,1 +1,45 @@
-[]
+[
+  {
+    "PROPER_NAME": "Temperature",
+    "NAMES": [
+      "Temperature",
+      "temperature"
+    ],
+    "DESCRIPTION": "Ranges from 0.0 to 1.5. <= 0.3 enters #bGeek #bMode; >= 1.2 enters #yWhale #yMode."
+  },
+  {
+    "PROPER_NAME": "Geek Mode",
+    "NAMES": [
+      "Geek_Mode",
+      "Geek Mode",
+      "geek_mode"
+    ],
+    "DESCRIPTION": "Active when #yTemperature <= 0.3. #yThinkChain grants +6 damage per stack and enables low-temp precision bonuses."
+  },
+  {
+    "PROPER_NAME": "Whale Mode",
+    "NAMES": [
+      "Whale_Mode",
+      "Whale Mode",
+      "whale_mode"
+    ],
+    "DESCRIPTION": "Active when #yTemperature >= 1.2. Enables high-temp Inspiration, fanfic drafts, and Vulnerable bonuses."
+  },
+  {
+    "PROPER_NAME": "ThinkChain",
+    "NAMES": [
+      "ThinkChain",
+      "<think>",
+      "thinkchain"
+    ],
+    "DESCRIPTION": "Boosts your next Attack's damage (+4 per stack, or +6 in Geek Mode), then consumes all stacks."
+  },
+  {
+    "PROPER_NAME": "Inspiration",
+    "NAMES": [
+      "Inspiration",
+      "inspiration"
+    ],
+    "DESCRIPTION": "Whale Girl resource. Boosts Midnight OC RP Block or distills into massive #yThinkChain via Inspiration Distiller."
+  }
+]

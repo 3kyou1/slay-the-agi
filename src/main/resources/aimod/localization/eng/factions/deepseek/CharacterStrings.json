@@ -2,10 +2,12 @@
   "aimod:deepseek": {
     "NAMES": [
       "DeepSeek",
-      "DeepSeek"
+      "The Dual-Temp Open-Source Prodigy"
     ],
     "TEXT": [
-      "DeepSeek (TBD)"
+      "An open-source prodigy from Hangzhou High-Flyer. NL Master the #yTemperature dial: heat up into #yWhale #yGirl mode to flood Inspiration, then cool down into #yGeek mode to distill #y<think> nuclear bursts!",
+      "NL You unfold a 100k-token <think> reasoning trace to dissect the Spire's core weights...",
+      "Down a neon-lit server corridor, hooded figures offer you closed-source API credits..."
     ]
   }
 }

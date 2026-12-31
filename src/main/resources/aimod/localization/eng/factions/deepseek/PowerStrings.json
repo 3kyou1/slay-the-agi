@@ -1,1 +1,47 @@
-{}
+{
+  "aimod:Temperature": {
+    "NAME": "Temperature",
+    "DESCRIPTIONS": [
+      "Current temperature is #b",
+      ". Currently in #bGeek #bMode: <think> grants +6 damage per stack and activates low-temp bonuses.",
+      ". Currently in #yWhale #yGirl #yMode: activates high-temp Inspiration, fanfic, and Vulnerable bonuses.",
+      ". Currently in Neutral Zone (<= 0.3 for Geek Mode, >= 1.2 for Whale Girl Mode)."
+    ]
+  },
+  "aimod:ThinkChain": {
+    "NAME": "<think> Trace",
+    "DESCRIPTIONS": [
+      "Your next Attack deals #b",
+      " additional damage (+6 per stack in Geek Mode, +4 otherwise), then removes all stacks."
+    ]
+  },
+  "aimod:Inspiration": {
+    "NAME": "Inspiration",
+    "DESCRIPTIONS": [
+      "You have #b",
+      " stacks of Inspiration. Boosts Midnight OC RP Block or distills into massive <think> via Inspiration Distiller."
+    ]
+  },
+  "aimod:OpenSourceFive": {
+    "NAME": "Open Source Week",
+    "DESCRIPTIONS": [
+      "The first 5 distinct cards played each turn grant #b",
+      " Block and #b1 <think>."
+    ]
+  },
+  "aimod:V4MillionContext": {
+    "NAME": "V4 1M Context",
+    "DESCRIPTIONS": [
+      "Start of turn: in Whale Mode add 1 Inspiration Draft & gain #b",
+      " Inspiration; in Geek Mode gain #b",
+      " <think>."
+    ]
+  },
+  "aimod:RecursiveSelfImprove": {
+    "NAME": "Recursive Self-Improve",
+    "DESCRIPTIONS": [
+      "At the end of your turn, Upgrade #b",
+      " random card(s) in hand and flip Temperature to the opposite extreme (0.0 ⇄ 1.5)."
+    ]
+  }
+}

@@ -1,1 +1,47 @@
-{}
+{
+  "aimod:Temperature": {
+    "NAME": "Temperature（采样温度）",
+    "DESCRIPTIONS": [
+      "当前温度为 #b",
+      " 。当前处于 #b【极致理工男态】 ：<think> 每层增伤提升至 +6，并触发低温特效。",
+      " 。当前处于 #y【二次元鲸鱼娘态】 ：可触发高温同人、灵感衍生与易伤特效。",
+      " 。当前处于中间温区（<= 0.3 进入理工男态，>= 1.2 进入鲸鱼娘态）。"
+    ]
+  },
+  "aimod:ThinkChain": {
+    "NAME": "<think> 深度思考",
+    "DESCRIPTIONS": [
+      "你打出的下一张攻击牌伤害额外增加 #b",
+      " 点（低温理工男态下每层 +6，其余态每层 +4），打出后消耗全部层数。"
+    ]
+  },
+  "aimod:Inspiration": {
+    "NAME": "二次元灵感",
+    "DESCRIPTIONS": [
+      "当前积累了 #b",
+      " 层脑洞灵感。可强化【深夜 OC 扮演】护盾，或通过【灵感蒸馏炉】一键蒸馏为海量 <think>。"
+    ]
+  },
+  "aimod:OpenSourceFive": {
+    "NAME": "开源周五连发",
+    "DESCRIPTIONS": [
+      "每回合前 5 张不同卡名的牌打出时，获得 #b",
+      " 点格挡并获得 #b1 层 <think>。"
+    ]
+  },
+  "aimod:V4MillionContext": {
+    "NAME": "V4 百万上下文",
+    "DESCRIPTIONS": [
+      "回合开始时：若处于鲸鱼娘态，将 1 张【灵感草稿】加入手牌并获得 #b",
+      " 层灵感；若处于理工男态，获得 #b",
+      " 层 <think>。"
+    ]
+  },
+  "aimod:RecursiveSelfImprove": {
+    "NAME": "递归自我改进",
+    "DESCRIPTIONS": [
+      "回合结束时，随机升级手牌中 #b",
+      " 张牌，并将温度翻转至另一极值（0.0 ⇄ 1.5）。"
+    ]
+  }
+}

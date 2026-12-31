@@ -1,1 +1,30 @@
-{}
+{
+  "aimod:TemperatureCore": {
+    "NAME": "Temperature Dial Core",
+    "FLAVOR": "At 0.0 it writes raw PTX assembly; at 1.5 it roleplays OCs with you until 3 AM.",
+    "DESCRIPTIONS": [
+      "Start each combat at #b0.7 #yTemperature. The first time you enter #bGeek #bMode each combat, gain [E] ; the first time you enter #yWhale #yMode, draw #b2 cards."
+    ]
+  },
+  "aimod:HighFlyerReserve": {
+    "NAME": "High-Flyer 10k GPU Vault",
+    "FLAVOR": "Ten thousand A100s stockpiled quietly from quant profits became open-source's boldest trump card.",
+    "DESCRIPTIONS": [
+      "Replaces #yTemperature #yDial #yCore. Start each combat at #b0.7 #yTemperature. The first time each turn you enter #bGeek #bMode, gain [E] ; the first time you enter #yWhale #yMode, draw #b1 card."
+    ]
+  },
+  "aimod:AhaMoment": {
+    "NAME": "Aha Moment",
+    "FLAVOR": "\"Wait, wait. Wait. That's an aha moment I can flag here.\"",
+    "DESCRIPTIONS": [
+      "Whenever you play a 0-cost card, gain #b1 #y<think> (up to #b3 times per turn)."
+    ]
+  },
+  "aimod:OpenSourceWeek": {
+    "NAME": "Open Source Week Badge",
+    "FLAVOR": "Mon FlashMLA, Tue DeepEP, Wed DeepGEMM, Thu DualPipe, Fri 3FS — five days that shook the AI world.",
+    "DESCRIPTIONS": [
+      "The first time you #yExhaust a card each turn, gain #b5 #yBlock and draw #b1 card."
+    ]
+  }
+}

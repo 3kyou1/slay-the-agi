@@ -1,1 +1,102 @@
-{}
+{
+  "aimod:DeepSeekStrike": {
+    "NAME": "基础推理",
+    "DESCRIPTION": "造成 !D! 点伤害。"
+  },
+  "aimod:DeepSeekDefend": {
+    "NAME": "本地部署防御",
+    "DESCRIPTION": "获得 !B! 点 格挡 。"
+  },
+  "aimod:TempUpWhale": {
+    "NAME": "调高温度",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL aimod:温度 +0.5。 NL 若处于 aimod:鲸鱼娘态 ，将 1 张 *灵感草稿 加入手牌。"
+  },
+  "aimod:TempDownGeek": {
+    "NAME": "调低温度",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL aimod:温度 -0.5。 NL 若处于 aimod:理工男态 ，获得 !M! 层 aimod:深度思考 。"
+  },
+  "aimod:InspirationDraft": {
+    "NAME": "灵感草稿",
+    "DESCRIPTION": "抽 1 张牌。获得 !M! 层 aimod:灵感 。 NL 若处于 aimod:鲸鱼娘态 ，对随机敌人造成 !D! 点伤害。 NL 消耗 。"
+  },
+  "aimod:ServerBusy": {
+    "NAME": "服务器繁忙",
+    "DESCRIPTION": "服务器繁忙，请稍后再试。 NL 消耗 。"
+  },
+  "aimod:MlaCompression": {
+    "NAME": "MLA 压缩",
+    "DESCRIPTION": "获得 !B! 点 格挡 。抽 1 张牌。 NL aimod:温度 -0.3。"
+  },
+  "aimod:PtxAssembly": {
+    "NAME": "PTX 汇编手写",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 若处于 aimod:理工男态 ，先击碎目标一半 格挡 并额外造成 !M! 点伤害。"
+  },
+  "aimod:WhaleFanfic": {
+    "NAME": "鲸鱼娘写同人",
+    "DESCRIPTION": "aimod:温度 +0.6。 NL 获得 !M! 层 aimod:灵感 。 NL 将 1 张 *灵感草稿 加入手牌。"
+  },
+  "aimod:DeepSeekCoder": {
+    "NAME": "DeepSeek-Coder",
+    "DESCRIPTION": "造成 !D! 点伤害 2 次。 NL 若本回合打出过技能牌， aimod:温度 -0.2。"
+  },
+  "aimod:Fp8Quantize": {
+    "NAME": "FP8 混合精度",
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 若处于 aimod:理工男态 ，抽 1 张牌。"
+  },
+  "aimod:DualModeSwitch": {
+    "NAME": "人格一键切换",
+    "DESCRIPTION": "若当前 aimod:温度 >= 0.8，将温度直降至 0.0 并获得 [E] ；否则将温度拉满至 1.5 并抽 2 张牌。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "若当前 aimod:温度 >= 0.8，将温度直降至 0.0 并获得 [E] ；否则将温度拉满至 1.5 并抽 2 张牌。"
+  },
+  "aimod:DistillStrike": {
+    "NAME": "知识蒸馏打击",
+    "DESCRIPTION": "造成 !D! 点伤害。选择 消耗 手牌中 1 张牌；若其耗能为 0，抽 1 张牌并获得 [E] 。",
+    "EXTENDED_DESCRIPTION": [
+      "选择 1 张手牌进行蒸馏消耗"
+    ]
+  },
+  "aimod:OcRoleplay": {
+    "NAME": "深夜 OC 扮演",
+    "DESCRIPTION": "获得 !B! 点 格挡 ，你每拥有 1 层 aimod:灵感 额外获得 1 点 格挡 。 NL aimod:温度 +0.4。"
+  },
+  "aimod:MoeRouting": {
+    "NAME": "细粒度 MoE 路由",
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害。 NL aimod:温度 -0.2。"
+  },
+  "aimod:LoadBalancer": {
+    "NAME": "负载均衡集群",
+    "DESCRIPTION": "消耗 手牌中所有 *服务器繁忙 ，每消耗 1 张获得 !B! 点 格挡 并抽 1 张牌。若手中没有，改为获得 !M! 点 格挡 并抽 1 张牌。"
+  },
+  "aimod:ThinkChain": {
+    "NAME": "<think> 深度思考",
+    "DESCRIPTION": "获得 !M! 层 aimod:深度思考 。 NL aimod:温度 -0.4。 NL 将 1 张 *服务器繁忙 放入弃牌堆。"
+  },
+  "aimod:InspirationDistill": {
+    "NAME": "灵感蒸馏炉",
+    "DESCRIPTION": "移除全部 aimod:灵感 ，每移除 1 层获得 !M! 层 aimod:深度思考 与 !B! 点 格挡 。 NL 将 aimod:温度 设为 0.0。"
+  },
+  "aimod:OpenSourceFive": {
+    "NAME": "开源周五连发",
+    "DESCRIPTION": "每回合前 5 张不同卡名的牌打出时，获得 !M! 点 格挡 并获得 1 层 aimod:深度思考 。"
+  },
+  "aimod:V4MillionContext": {
+    "NAME": "V4 百万上下文",
+    "DESCRIPTION": "回合开始时：若处于 aimod:鲸鱼娘态 ，将 1 张 *灵感草稿 加入手牌并获得 !M! 层 aimod:灵感 ；若处于 aimod:理工男态 ，获得 !M! 层 aimod:深度思考 。"
+  },
+  "aimod:BeautifulParallelism": {
+    "NAME": "双流美学并行",
+    "DESCRIPTION": "造成 !D! 点伤害 3 次。 aimod:温度 +0.5。 NL 若处于 aimod:鲸鱼娘态 ，给予 !M! 层 易伤 。"
+  },
+  "aimod:R1AhaMoment": {
+    "NAME": "DeepSeek-R1：顿悟",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 若处于 aimod:理工男态 ，本次攻击的 aimod:深度思考 增伤翻倍！ NL 将 2 张 *服务器繁忙 放入弃牌堆。"
+  },
+  "aimod:BlackMonday": {
+    "NAME": "黑色星期一",
+    "DESCRIPTION": "造成 !D! 点伤害，并额外造成等同于目标当前 格挡 + 目标正 力量 ×4 的伤害。 NL 将 1 张 *服务器繁忙 放入弃牌堆。"
+  },
+  "aimod:RecursiveSelfImprove": {
+    "NAME": "递归自我改进",
+    "DESCRIPTION": "回合结束时，随机升级手牌中 !M! 张牌，并将 aimod:温度 翻转至另一极值（0.0 ⇄ 1.5）。"
+  }
+}
