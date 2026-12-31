@@ -26,7 +26,10 @@ ai mod/
 │   ├── 04-卡池与机制清单.md                # 共用卡池与机制数值工作表
 │   ├── 05-美术与资源规范.md                # 图片尺寸、命名规范与按公司路径指引
 │   ├── 06-共用遗物设计表.md                # 50 件纯血 AI 共用遗物全表（全替代原版通用遗物池）
+│   ├── 07-数值平衡理论与标尺.md            # EV 价值预算模型与三层 Boss 胜率校验标准
+│   ├── 08-数值体检报告-v1.md               # 50 件遗物审计与 6,000 局 Boss 仿真体检报告
 │   └── factions/                         # 八大阵营各自独立的详细设计文档与大事件清单
+├── tools/balance/                        # Python 自动化数值审计与蒙特卡洛战斗模拟器
 │       └── {openai,deepseek,qwen,gemini,zhipu_kimi,doubao,hunyuan,grok}/
 ├── src/
 │   ├── main/java/aimod/                  # Java 8 源代码（ModTheSpire + BaseMod + StSLib）
