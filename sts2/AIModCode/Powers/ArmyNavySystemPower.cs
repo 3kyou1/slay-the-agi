@@ -53,7 +53,7 @@ public class ArmyNavySystemPower : AIModPower
 
     private static readonly string[] ArmyOustsNavyLines =
     [
-        "你这股海军味太冲了！",
+        "又在画大模型大饼？",
         "已将对方踢出群聊！",
         "别光发论文了，KPI 呢？",
         "这就用 AI 查一下你论文！",
