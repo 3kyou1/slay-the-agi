@@ -20,7 +20,7 @@ public class SkinMonetization() : AIModCard(2, CardType.Attack, CardRarity.Uncom
 
         await DamageCmd.Attack(totalDmg)
             .FromCard(this, cardPlay)
-            .Targeting(cardPlay.Target)
+            .Targeting(cardPlay.Target!)
             .WithHitFx("vfx/vfx_attack_blunt")
             .Execute(choiceContext);
 

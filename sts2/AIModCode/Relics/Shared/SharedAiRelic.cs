@@ -20,18 +20,15 @@ public abstract class SharedAiRelic : CustomRelicModel
 }
 
 /// <summary>
-/// 纯血 AI 遗物池补丁：仅在局内抓取解锁遗物池（GetUnlockedRelics）时屏蔽原版通用遗物，
-/// 保持 AllRelics 完整不破坏百科全书「遗物收集」和先古事件的 Pool 反查！
+/// 纯血 AI 遗物池补丁：直接拦截 SharedRelicPool.GetUnlockedRelics，
+/// 局内 100% 纯血只掉落本 Mod 的 50 件 AI 共用遗物，同时保持 AllRelics 完整不破坏「遗物收集」！
 /// </summary>
-[HarmonyPatch(typeof(RelicPoolModel), nameof(RelicPoolModel.GetUnlockedRelics))]
+[HarmonyPatch(typeof(SharedRelicPool), nameof(SharedRelicPool.GetUnlockedRelics))]
 public static class PureAiSharedRelicPoolPatch
 {
     [HarmonyPostfix]
-    public static void Postfix(RelicPoolModel __instance, ref IEnumerable<RelicModel> __result)
+    public static void Postfix(ref IEnumerable<RelicModel> __result)
     {
-        if (__instance is not SharedRelicPool)
-            return;
-
         var aiOnly = __result.Where(r => r is SharedAiRelic).ToList();
         if (aiOnly.Count > 0)
         {

@@ -21,7 +21,7 @@ public class Hy4Flagship() : AIModCard(2, CardType.Attack, CardRarity.Rare, Targ
 
         await DamageCmd.Attack(totalDmg)
             .FromCard(this, cardPlay)
-            .Targeting(cardPlay.Target)
+            .Targeting(cardPlay.Target!)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
     }
