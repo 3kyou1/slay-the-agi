@@ -44,6 +44,7 @@ import com.megacrit.cardcrawl.localization.PowerStrings;
 import com.megacrit.cardcrawl.localization.RelicStrings;
 import com.megacrit.cardcrawl.localization.UIStrings;
 import com.megacrit.cardcrawl.relics.AbstractRelic;
+import com.megacrit.cardcrawl.unlock.UnlockTracker;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -247,31 +248,38 @@ public class AIMod implements
         BaseMod.addCard(new R1AhaMomentCard());
         BaseMod.addCard(new BlackMondayCard());
         BaseMod.addCard(new RecursiveSelfImproveCard());
-        // 注册 腾讯·混元（Hy）完整 24 张 MVP 卡池
-        BaseMod.addCard(new ArmyStrikeCard());
-        BaseMod.addCard(new ArmyDefendCard());
-        BaseMod.addCard(new NavyStrikeCard());
-        BaseMod.addCard(new CashCowCard());
-        BaseMod.addCard(new QingyunRecruitCard());
-        BaseMod.addCard(new MiniProgramCard());
-        BaseMod.addCard(new WeChatMoatCard());
-        BaseMod.addCard(new Hunyuan3dPrintCard());
-        BaseMod.addCard(new ArmyToNavyCard());
-        BaseMod.addCard(new NPlusOneOptCard());
-        BaseMod.addCard(new AngryYuanbaoCard());
-        BaseMod.addCard(new Hy41FlashCard());
-        BaseMod.addCard(new GameCashflowCard());
-        BaseMod.addCard(new HunyuanVideoCard());
-        BaseMod.addCard(new TrafficForTimeCard());
-        BaseMod.addCard(new MaimaiAuditCard());
-        BaseMod.addCard(new HorseRaceRallyCard());
-        BaseMod.addCard(new Commercial3dEngineCard());
-        BaseMod.addCard(new TokenHubRebirthCard());
-        BaseMod.addCard(new Hunyuan3dWorldCard());
-        BaseMod.addCard(new PrClarificationCard());
-        BaseMod.addCard(new BreakWallsReorgCard());
-        BaseMod.addCard(new Hy4FlagshipCard());
-        BaseMod.addCard(new WeChatAutoModeCard());
+        // 注册 腾讯·混元（Hy）完整 24 张 MVP 卡池（并自动解锁百科全书预览，避免新存档显示 ???）
+        com.megacrit.cardcrawl.cards.AbstractCard[] hunyuanCards = new com.megacrit.cardcrawl.cards.AbstractCard[] {
+                new ArmyStrikeCard(),
+                new ArmyDefendCard(),
+                new NavyStrikeCard(),
+                new CashCowCard(),
+                new QingyunRecruitCard(),
+                new MiniProgramCard(),
+                new WeChatMoatCard(),
+                new Hunyuan3dPrintCard(),
+                new ArmyToNavyCard(),
+                new NPlusOneOptCard(),
+                new AngryYuanbaoCard(),
+                new Hy41FlashCard(),
+                new GameCashflowCard(),
+                new HunyuanVideoCard(),
+                new TrafficForTimeCard(),
+                new MaimaiAuditCard(),
+                new HorseRaceRallyCard(),
+                new Commercial3dEngineCard(),
+                new TokenHubRebirthCard(),
+                new Hunyuan3dWorldCard(),
+                new PrClarificationCard(),
+                new BreakWallsReorgCard(),
+                new Hy4FlagshipCard(),
+                new WeChatAutoModeCard()
+        };
+        for (com.megacrit.cardcrawl.cards.AbstractCard c : hunyuanCards) {
+            BaseMod.addCard(c);
+            UnlockTracker.unlockCard(c.cardID);
+            UnlockTracker.markCardAsSeen(c.cardID);
+        }
     }
 
     @Override

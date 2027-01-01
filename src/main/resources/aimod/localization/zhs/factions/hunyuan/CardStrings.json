@@ -29,7 +29,7 @@
   },
   "aimod:Hunyuan3dPrint": {
     "NAME": "混元 3D 打印",
-    "DESCRIPTION": "aimod:海军 。 NL 获得 !B! 点 格挡 与 !M! 层 aimod:混元3D构筑 。 NL aimod:被排挤 时：获得 !M! 层 aimod:混元3D构筑 。"
+    "DESCRIPTION": "aimod:海军 。 NL 获得 !B! 点 格挡 与 !M! 层 aimod:三维构筑 。 NL aimod:被排挤 时：获得 !M! 层 aimod:三维构筑 。"
   },
   "aimod:ArmyToNavy": {
     "NAME": "陆军上船转海军",
@@ -75,15 +75,15 @@
   },
   "aimod:Commercial3dEngine": {
     "NAME": "3D 商业引擎变现",
-    "DESCRIPTION": "aimod:海军 。 NL 造成 !D! 点伤害（每层 aimod:混元3D构筑 额外 +!M! 伤并赚取 5 金币，最多 25 金）。"
+    "DESCRIPTION": "aimod:海军 。 NL 造成 !D! 点伤害（每层 aimod:三维构筑 额外 +!M! 伤并赚取 5 金币，最多 25 金）。"
   },
   "aimod:TokenHubRebirth": {
     "NAME": "TokenHub 涅槃",
-    "DESCRIPTION": "aimod:海军 。 NL 抽 !M! 张牌，获得 1 层 aimod:混元3D构筑 。 NL aimod:被排挤 时：获得 [E] 与 1 层 aimod:混元3D构筑 。"
+    "DESCRIPTION": "aimod:海军 。 NL 抽 !M! 张牌，获得 1 层 aimod:三维构筑 。 NL aimod:被排挤 时：获得 [E] 与 1 层 aimod:三维构筑 。"
   },
   "aimod:Hunyuan3dWorld": {
     "NAME": "混元 3D 世界",
-    "DESCRIPTION": "aimod:海军 。 NL 立即获得 !M! 层 aimod:混元3D构筑 ；此后每回合开始自动获得 1 层 aimod:混元3D构筑 。"
+    "DESCRIPTION": "aimod:海军 。 NL 立即获得 !M! 层 aimod:三维构筑 ；此后每回合开始自动获得 1 层 aimod:三维构筑 。"
   },
   "aimod:PrClarification": {
     "NAME": "官方公关辟谣",
