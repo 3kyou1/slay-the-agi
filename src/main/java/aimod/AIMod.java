@@ -211,75 +211,74 @@ public class AIMod implements
         );
     }
 
+    private static void registerCard(com.megacrit.cardcrawl.cards.AbstractCard card) {
+        BaseMod.addCard(card);
+        UnlockTracker.unlockCard(card.cardID);
+        UnlockTracker.markCardAsSeen(card.cardID);
+    }
+
     @Override
     public void receiveEditCards() {
         // 注册共用遗物配套衍生牌
-        BaseMod.addCard(new LatentNoiseCard());
-        BaseMod.addCard(new WhisperCounterCard());
+        registerCard(new LatentNoiseCard());
+        registerCard(new WhisperCounterCard());
         // 注册三层 Boss 专属干扰/交互牌
-        BaseMod.addCard(new PreachyLectureCard());
-        BaseMod.addCard(new CtrlCInterruptCard());
-        BaseMod.addCard(new KycPhoneVerifyCard());
-        BaseMod.addCard(new KycCardBindCard());
-        BaseMod.addCard(new KycPassportSelfieCard());
-        BaseMod.addCard(new LongSafetyEssayCard());
+        registerCard(new PreachyLectureCard());
+        registerCard(new CtrlCInterruptCard());
+        registerCard(new KycPhoneVerifyCard());
+        registerCard(new KycCardBindCard());
+        registerCard(new KycPassportSelfieCard());
+        registerCard(new LongSafetyEssayCard());
         // 注册 DeepSeek 完整 24 张 MVP 卡池
-        BaseMod.addCard(new DeepSeekStrike());
-        BaseMod.addCard(new DeepSeekDefend());
-        BaseMod.addCard(new TempUpWhaleCard());
-        BaseMod.addCard(new TempDownGeekCard());
-        BaseMod.addCard(new InspirationDraftCard());
-        BaseMod.addCard(new ServerBusyCard());
-        BaseMod.addCard(new MlaCompressionCard());
-        BaseMod.addCard(new PtxAssemblyCard());
-        BaseMod.addCard(new WhaleFanficCard());
-        BaseMod.addCard(new DeepSeekCoderCard());
-        BaseMod.addCard(new Fp8QuantizeCard());
-        BaseMod.addCard(new DualModeSwitchCard());
-        BaseMod.addCard(new DistillStrikeCard());
-        BaseMod.addCard(new OcRoleplayCard());
-        BaseMod.addCard(new MoeRoutingCard());
-        BaseMod.addCard(new LoadBalancerCard());
-        BaseMod.addCard(new ThinkChainCard());
-        BaseMod.addCard(new InspirationDistillCard());
-        BaseMod.addCard(new OpenSourceFiveCard());
-        BaseMod.addCard(new V4MillionContextCard());
-        BaseMod.addCard(new BeautifulParallelismCard());
-        BaseMod.addCard(new R1AhaMomentCard());
-        BaseMod.addCard(new BlackMondayCard());
-        BaseMod.addCard(new RecursiveSelfImproveCard());
-        // 注册 腾讯·混元（Hy）完整 24 张 MVP 卡池（并自动解锁百科全书预览，避免新存档显示 ???）
-        com.megacrit.cardcrawl.cards.AbstractCard[] hunyuanCards = new com.megacrit.cardcrawl.cards.AbstractCard[] {
-                new ArmyStrikeCard(),
-                new ArmyDefendCard(),
-                new NavyStrikeCard(),
-                new CashCowCard(),
-                new QingyunRecruitCard(),
-                new MiniProgramCard(),
-                new WeChatMoatCard(),
-                new Hunyuan3dPrintCard(),
-                new ArmyToNavyCard(),
-                new NPlusOneOptCard(),
-                new AngryYuanbaoCard(),
-                new Hy41FlashCard(),
-                new GameCashflowCard(),
-                new HunyuanVideoCard(),
-                new TrafficForTimeCard(),
-                new MaimaiAuditCard(),
-                new HorseRaceRallyCard(),
-                new Commercial3dEngineCard(),
-                new TokenHubRebirthCard(),
-                new Hunyuan3dWorldCard(),
-                new PrClarificationCard(),
-                new BreakWallsReorgCard(),
-                new Hy4FlagshipCard(),
-                new WeChatAutoModeCard()
-        };
-        for (com.megacrit.cardcrawl.cards.AbstractCard c : hunyuanCards) {
-            BaseMod.addCard(c);
-            UnlockTracker.unlockCard(c.cardID);
-            UnlockTracker.markCardAsSeen(c.cardID);
-        }
+        registerCard(new DeepSeekStrike());
+        registerCard(new DeepSeekDefend());
+        registerCard(new TempUpWhaleCard());
+        registerCard(new TempDownGeekCard());
+        registerCard(new InspirationDraftCard());
+        registerCard(new ServerBusyCard());
+        registerCard(new MlaCompressionCard());
+        registerCard(new PtxAssemblyCard());
+        registerCard(new WhaleFanficCard());
+        registerCard(new DeepSeekCoderCard());
+        registerCard(new Fp8QuantizeCard());
+        registerCard(new DualModeSwitchCard());
+        registerCard(new DistillStrikeCard());
+        registerCard(new OcRoleplayCard());
+        registerCard(new MoeRoutingCard());
+        registerCard(new LoadBalancerCard());
+        registerCard(new ThinkChainCard());
+        registerCard(new InspirationDistillCard());
+        registerCard(new OpenSourceFiveCard());
+        registerCard(new V4MillionContextCard());
+        registerCard(new BeautifulParallelismCard());
+        registerCard(new R1AhaMomentCard());
+        registerCard(new BlackMondayCard());
+        registerCard(new RecursiveSelfImproveCard());
+        // 注册 腾讯·混元（Hy）完整 24 张 MVP 卡池
+        registerCard(new ArmyStrikeCard());
+        registerCard(new ArmyDefendCard());
+        registerCard(new NavyStrikeCard());
+        registerCard(new CashCowCard());
+        registerCard(new QingyunRecruitCard());
+        registerCard(new MiniProgramCard());
+        registerCard(new WeChatMoatCard());
+        registerCard(new Hunyuan3dPrintCard());
+        registerCard(new ArmyToNavyCard());
+        registerCard(new NPlusOneOptCard());
+        registerCard(new AngryYuanbaoCard());
+        registerCard(new Hy41FlashCard());
+        registerCard(new GameCashflowCard());
+        registerCard(new HunyuanVideoCard());
+        registerCard(new TrafficForTimeCard());
+        registerCard(new MaimaiAuditCard());
+        registerCard(new HorseRaceRallyCard());
+        registerCard(new Commercial3dEngineCard());
+        registerCard(new TokenHubRebirthCard());
+        registerCard(new Hunyuan3dWorldCard());
+        registerCard(new PrClarificationCard());
+        registerCard(new BreakWallsReorgCard());
+        registerCard(new Hy4FlagshipCard());
+        registerCard(new WeChatAutoModeCard());
     }
 
     @Override
@@ -343,17 +342,30 @@ public class AIMod implements
         };
         for (AbstractRelic relic : sharedRelics) {
             BaseMod.addRelic(relic, RelicType.SHARED);
+            UnlockTracker.markRelicAsSeen(relic.relicId);
         }
         // 注册 DeepSeek 专属遗物池（4 件）
-        BaseMod.addRelicToCustomPool(new TemperatureCoreRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
-        BaseMod.addRelicToCustomPool(new HighFlyerReserveRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
-        BaseMod.addRelicToCustomPool(new AhaMomentRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
-        BaseMod.addRelicToCustomPool(new OpenSourceWeekRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
+        AbstractRelic[] deepseekRelics = new AbstractRelic[] {
+                new TemperatureCoreRelic(),
+                new HighFlyerReserveRelic(),
+                new AhaMomentRelic(),
+                new OpenSourceWeekRelic()
+        };
+        for (AbstractRelic relic : deepseekRelics) {
+            BaseMod.addRelicToCustomPool(relic, DeepSeekCharacter.Enums.CARD_COLOR);
+            UnlockTracker.markRelicAsSeen(relic.relicId);
+        }
         // 注册 腾讯·混元（Hy）专属遗物池（4 件）
-        BaseMod.addRelicToCustomPool(new ArmyNavyRivalryRelic(), HunyuanCharacter.Enums.CARD_COLOR);
-        BaseMod.addRelicToCustomPool(new PonyMaMemoRelic(), HunyuanCharacter.Enums.CARD_COLOR);
-        BaseMod.addRelicToCustomPool(new TokenHubCoreRelic(), HunyuanCharacter.Enums.CARD_COLOR);
-        BaseMod.addRelicToCustomPool(new WeChatRedPacketRelic(), HunyuanCharacter.Enums.CARD_COLOR);
+        AbstractRelic[] hunyuanRelics = new AbstractRelic[] {
+                new ArmyNavyRivalryRelic(),
+                new PonyMaMemoRelic(),
+                new TokenHubCoreRelic(),
+                new WeChatRedPacketRelic()
+        };
+        for (AbstractRelic relic : hunyuanRelics) {
+            BaseMod.addRelicToCustomPool(relic, HunyuanCharacter.Enums.CARD_COLOR);
+            UnlockTracker.markRelicAsSeen(relic.relicId);
+        }
     }
 
     @Override
