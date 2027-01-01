@@ -6,6 +6,7 @@ using AIMod.AIModCode.Relics;
 using Godot;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Nodes.Combat;
 
 namespace AIMod.AIModCode.Character;
 
@@ -55,6 +56,9 @@ public class AIMod : PlaceholderCharacterModel
             return icon;
         }
     }
+
+    public override NCreatureVisuals? CreateCustomVisuals()
+        => NodeFactory<NCreatureVisuals>.CreateFromResource("hunyuan_combat_sprite.png".CharacterUiPath());
 
     public override string CustomIconTexturePath => "character_icon_char_name.png".CharacterUiPath();
     public override string CustomCharacterSelectIconPath => "char_select_char_name.png".CharacterUiPath();
