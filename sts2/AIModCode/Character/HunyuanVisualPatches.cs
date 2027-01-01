@@ -20,7 +20,7 @@ public static class HunyuanSelectBgPatch
     {
         bool isHunyuan = characterModel is AIMod;
 
-        // 找到选人界面中的背景容器节点（若找不到则回退到界面根节点）
+        // 定位选人界面的背景容器节点（BGContainer / BackgroundContainer）
         Node bgParent = __instance;
         foreach (var child in __instance.GetChildren())
         {
@@ -29,6 +29,18 @@ public static class HunyuanSelectBgPatch
             {
                 bgParent = child;
                 break;
+            }
+        }
+
+        // 选中混元时隐藏原版战士背景节点；切回其他角色时恢复显示
+        if (bgParent != __instance)
+        {
+            foreach (var child in bgParent.GetChildren())
+            {
+                if (child.Name != BgNodeName && child is CanvasItem ci)
+                {
+                    ci.Visible = !isHunyuan;
+                }
             }
         }
 
@@ -42,7 +54,7 @@ public static class HunyuanSelectBgPatch
         if (existing == null)
         {
             var texPath = "char_select_bg_hunyuan.png".CharacterUiPath();
-            var tex = PreloadManager.Cache.GetTexture2D(texPath);
+            var tex = PreloadManager.Cache.GetTexture2D(texPath) ?? ResourceLoader.Load<Texture2D>(texPath);
             if (tex == null) return;
 
             existing = new TextureRect
@@ -51,13 +63,19 @@ public static class HunyuanSelectBgPatch
                 Texture = tex,
                 ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
                 StretchMode = TextureRect.StretchModeEnum.KeepAspectCovered,
-                MouseFilter = Control.MouseFilterEnum.Ignore
+                MouseFilter = Control.MouseFilterEnum.Ignore,
+                CustomMinimumSize = new Vector2(1920, 1080),
+                Size = new Vector2(1920, 1080)
             };
             existing.SetAnchorsAndOffsetsPreset(Control.LayoutPreset.FullRect);
             bgParent.AddChild(existing);
             if (bgParent == __instance)
             {
-                bgParent.MoveChild(existing, 1);
+                bgParent.MoveChild(existing, 0);
+            }
+            else
+            {
+                bgParent.MoveChild(existing, bgParent.GetChildCount() - 1);
             }
         }
         existing.Visible = true;

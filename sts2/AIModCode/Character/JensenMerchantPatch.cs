@@ -30,7 +30,8 @@ public static class JensenMerchantPatch
     [HarmonyPostfix]
     public static void Postfix(NMerchantRoom __instance)
     {
-        var tex = PreloadManager.Cache.GetTexture2D("jensen_merchant.png".CharacterUiPath());
+        var texPath = "jensen_merchant.png".CharacterUiPath();
+        var tex = PreloadManager.Cache.GetTexture2D(texPath) ?? ResourceLoader.Load<Texture2D>(texPath);
         if (tex == null) return;
 
         // 定位商店里的商人按钮节点（NMerchantButton）
