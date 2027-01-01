@@ -24,18 +24,9 @@ public class CursorTabRelic extends BaseRelic {
 
     @Override
     public void atBattleStart() {
-        drewOnScry = false;
         flash();
         addToBot(new RelicAboveCreatureAction(AbstractDungeon.player, this));
         addToBot(new ScryAction(3));
-    }
-
-    @Override
-    public void onScry() {
-        if (!drewOnScry) {
-            drewOnScry = true;
-            flash();
-            addToBot(new DrawCardAction(AbstractDungeon.player, 1));
-        }
+        addToBot(new DrawCardAction(AbstractDungeon.player, 1));
     }
 }

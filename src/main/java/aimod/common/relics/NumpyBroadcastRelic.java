@@ -25,7 +25,8 @@ public class NumpyBroadcastRelic extends BaseRelic {
     @Override
     public void onUseCard(AbstractCard targetCard, UseCardAction useCardAction) {
         if (targetCard.type == AbstractCard.CardType.ATTACK
-                && (targetCard.target == AbstractCard.CardTarget.ALL_ENEMY || targetCard.isMultiDamage)) {
+                && (targetCard.target == AbstractCard.CardTarget.ALL_ENEMY
+                    || targetCard.target == AbstractCard.CardTarget.ALL)) {
             flash();
             addToBot(new DamageAllEnemiesAction(
                     AbstractDungeon.player,

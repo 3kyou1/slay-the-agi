@@ -194,12 +194,16 @@ public class AIMod implements
 
     @Override
     public void receiveEditCharacters() {
-        BaseMod.addPlayer(
+        BaseMod.addCharacter(
                 new DeepSeekCharacter(CardCrawlGame.playerName),
+                DeepSeekCharacter.SELECT_BUTTON,
+                DeepSeekCharacter.SELECT_PORTRAIT,
                 DeepSeekCharacter.Enums.DEEPSEEK
         );
-        BaseMod.addPlayer(
+        BaseMod.addCharacter(
                 new HunyuanCharacter(CardCrawlGame.playerName),
+                HunyuanCharacter.SELECT_BUTTON,
+                HunyuanCharacter.SELECT_PORTRAIT,
                 HunyuanCharacter.Enums.HUNYUAN
         );
     }

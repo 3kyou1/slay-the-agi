@@ -34,7 +34,7 @@ import java.util.ArrayList;
 public class HunyuanCharacter extends CustomPlayer {
 
     public static final String ID = AIMod.makeID("hunyuan");
-    private static final CharacterStrings charStrings = CardCrawlGame.languagePack.getCharacterStrings(ID);
+    private static final CharacterStrings charStrings = CardCrawlGame.languagePack.getCharacterString(ID);
 
     public static final Color HUNYUAN_COLOR = new Color(0.08f, 0.72f, 0.65f, 1.0f);
 

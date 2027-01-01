@@ -30,7 +30,7 @@ import java.util.ArrayList;
 public class DeepSeekCharacter extends CustomPlayer {
 
     public static final String ID = AIMod.makeID("deepseek");
-    private static final CharacterStrings charStrings = CardCrawlGame.languagePack.getCharacterStrings(ID);
+    private static final CharacterStrings charStrings = CardCrawlGame.languagePack.getCharacterString(ID);
 
     public static final Color DEEPSEEK_COLOR = new Color(0.24f, 0.56f, 0.96f, 1.0f);
 

@@ -28,10 +28,7 @@ public class ModelScopeBadgeRelic extends BaseRelic {
     public void onEquip() {
         CardGroup group = new CardGroup(CardGroup.CardGroupType.UNSPECIFIED);
         for (int i = 0; i < 3; i++) {
-            AbstractCard c = AbstractDungeon.returnTrulyRandomColorlessCardFromAvailable(
-                    AbstractDungeon.returnTrulyRandomColorlessCard(AbstractDungeon.cardRandomRng).cardID,
-                    AbstractDungeon.cardRandomRng
-            ).makeCopy();
+            AbstractCard c = AbstractDungeon.returnColorlessCard().makeCopy();
             if (c.canUpgrade()) {
                 c.upgrade();
             }
