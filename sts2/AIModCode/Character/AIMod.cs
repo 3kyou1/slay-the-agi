@@ -60,9 +60,8 @@ public class AIMod : PlaceholderCharacterModel
     public override NCreatureVisuals? CreateCustomVisuals()
         => NodeFactory<NCreatureVisuals>.CreateFromResource("hunyuan_combat_sprite.png".CharacterUiPath());
 
-    public override string CustomCharacterSelectBg => "res://AIMod/scenes/screens/char_select/char_select_bg_hunyuan.tscn";
-    public override string CustomMerchantAnimPath => "res://AIMod/scenes/merchant/hunyuan_merchant.tscn";
-    public override string CustomRestSiteAnimPath => "res://AIMod/scenes/rest_site/hunyuan_rest_site.tscn";
+    public override string CustomMerchantAnimPath => "hunyuan_combat_sprite.png".CharacterUiPath();
+    public override string CustomRestSiteAnimPath => "hunyuan_combat_sprite.png".CharacterUiPath();
 
     public override string CustomIconTexturePath => "character_icon_char_name.png".CharacterUiPath();
     public override string CustomCharacterSelectIconPath => "char_select_char_name.png".CharacterUiPath();
