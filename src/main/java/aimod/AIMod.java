@@ -64,6 +64,8 @@ public class AIMod implements
 
     public static final String MOD_ID = "aimod";
     public static final Logger logger = LogManager.getLogger(AIMod.class.getName());
+    public static final com.badlogic.gdx.graphics.Color DEEPSEEK_COLOR = new com.badlogic.gdx.graphics.Color(0.24f, 0.56f, 0.96f, 1.0f);
+    public static final com.badlogic.gdx.graphics.Color HUNYUAN_COLOR = new com.badlogic.gdx.graphics.Color(0.08f, 0.72f, 0.65f, 1.0f);
 
     public static final String[] FACTIONS = {
             "openai",
@@ -78,16 +80,16 @@ public class AIMod implements
 
     public AIMod() {
         BaseMod.subscribe(this);
-        // 注册 DeepSeek 阵营专属卡色（深海蓝）
+        // 注册 DeepSeek 阵营专属卡色（深海蓝）— 注意不要在构造函数中引用 CustomPlayer 子类常量，避免提前触发 AbstractCreature.<clinit>
         BaseMod.addColor(
                 DeepSeekCharacter.Enums.CARD_COLOR,
-                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
-                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
-                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
-                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
-                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
-                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
-                DeepSeekCharacter.DEEPSEEK_COLOR.cpy(),
+                DEEPSEEK_COLOR.cpy(),
+                DEEPSEEK_COLOR.cpy(),
+                DEEPSEEK_COLOR.cpy(),
+                DEEPSEEK_COLOR.cpy(),
+                DEEPSEEK_COLOR.cpy(),
+                DEEPSEEK_COLOR.cpy(),
+                DEEPSEEK_COLOR.cpy(),
                 factionImagePath("deepseek", "character/cardback/bg_attack.png"),
                 factionImagePath("deepseek", "character/cardback/bg_skill.png"),
                 factionImagePath("deepseek", "character/cardback/bg_power.png"),
@@ -101,13 +103,13 @@ public class AIMod implements
         // 注册 腾讯·混元（Hy）阵营专属卡色（微信/混元翡翠青）
         BaseMod.addColor(
                 HunyuanCharacter.Enums.CARD_COLOR,
-                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
-                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
-                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
-                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
-                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
-                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
-                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
+                HUNYUAN_COLOR.cpy(),
+                HUNYUAN_COLOR.cpy(),
+                HUNYUAN_COLOR.cpy(),
+                HUNYUAN_COLOR.cpy(),
+                HUNYUAN_COLOR.cpy(),
+                HUNYUAN_COLOR.cpy(),
+                HUNYUAN_COLOR.cpy(),
                 factionImagePath("hunyuan", "character/cardback/bg_attack.png"),
                 factionImagePath("hunyuan", "character/cardback/bg_skill.png"),
                 factionImagePath("hunyuan", "character/cardback/bg_power.png"),

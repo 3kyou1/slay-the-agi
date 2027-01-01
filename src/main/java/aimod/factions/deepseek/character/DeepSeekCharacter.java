@@ -30,7 +30,10 @@ import java.util.ArrayList;
 public class DeepSeekCharacter extends CustomPlayer {
 
     public static final String ID = AIMod.makeID("deepseek");
-    private static final CharacterStrings charStrings = CardCrawlGame.languagePack.getCharacterString(ID);
+
+    private static CharacterStrings getCharStrings() {
+        return CardCrawlGame.languagePack.getCharacterString(ID);
+    }
 
     public static final Color DEEPSEEK_COLOR = new Color(0.24f, 0.56f, 0.96f, 1.0f);
 
@@ -113,9 +116,10 @@ public class DeepSeekCharacter extends CustomPlayer {
 
     @Override
     public CharSelectInfo getLoadout() {
+        CharacterStrings cs = getCharStrings();
         return new CharSelectInfo(
-                charStrings.NAMES[0],
-                charStrings.TEXT[0],
+                cs.NAMES[0],
+                cs.TEXT[0],
                 STARTING_HP,
                 MAX_HP,
                 ORB_SLOTS,
@@ -130,7 +134,7 @@ public class DeepSeekCharacter extends CustomPlayer {
 
     @Override
     public String getTitle(PlayerClass playerClass) {
-        return charStrings.NAMES[1];
+        return getCharStrings().NAMES[1];
     }
 
     @Override
@@ -176,7 +180,7 @@ public class DeepSeekCharacter extends CustomPlayer {
 
     @Override
     public String getLocalizedCharacterName() {
-        return charStrings.NAMES[0];
+        return getCharStrings().NAMES[0];
     }
 
     @Override
@@ -186,7 +190,8 @@ public class DeepSeekCharacter extends CustomPlayer {
 
     @Override
     public String getSpireHeartText() {
-        return charStrings.TEXT.length > 1 ? charStrings.TEXT[1] : charStrings.TEXT[0];
+        CharacterStrings cs = getCharStrings();
+        return cs.TEXT.length > 1 ? cs.TEXT[1] : cs.TEXT[0];
     }
 
     @Override
@@ -205,6 +210,7 @@ public class DeepSeekCharacter extends CustomPlayer {
 
     @Override
     public String getVampireText() {
-        return charStrings.TEXT.length > 2 ? charStrings.TEXT[2] : charStrings.TEXT[0];
+        CharacterStrings cs = getCharStrings();
+        return cs.TEXT.length > 2 ? cs.TEXT[2] : cs.TEXT[0];
     }
 }
