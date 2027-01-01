@@ -15,6 +15,7 @@ public class AngryYuanbao() : AIModCard(0, CardType.Attack, CardRarity.Common, T
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        SayBubble(Owner.Creature, "自己不会调吗？滚！");
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)

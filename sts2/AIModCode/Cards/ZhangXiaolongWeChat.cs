@@ -13,6 +13,7 @@ public class ZhangXiaolongWeChat() : AIModCard(3, CardType.Power, CardRarity.Rar
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        SayBubble(Owner.Creature, "用完即走，启动自动模式！", 2.4);
         await PowerCmd.Apply<WeChatAutoModePower>(
             choiceContext, Owner.Creature, DynamicVars.Cards.BaseValue, Owner.Creature, this);
     }

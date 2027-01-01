@@ -13,6 +13,7 @@ public class YaoShunyuAlign() : AIModCard(1, CardType.Skill, CardRarity.Uncommon
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        SayBubble(Owner.Creature, "先拉通底层架构，别内耗了！");
         await CardPileCmd.Draw(choiceContext, DynamicVars.Cards.BaseValue, Owner);
         var hand = PileType.Hand.GetPile(Owner).Cards.OfType<AIModCard>().ToList();
         bool hasArmy = hand.Any(c => c.Division == HunyuanDivision.Army);

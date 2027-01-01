@@ -14,6 +14,7 @@ public class CashCow() : AIModCard(1, CardType.Skill, CardRarity.Basic, TargetTy
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        SayBubble(Owner.Creature, "充钱就能变强！");
         await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, cardPlay);
         await PlayerCmd.GainGold(DynamicVars.Gold.BaseValue, Owner);
     }

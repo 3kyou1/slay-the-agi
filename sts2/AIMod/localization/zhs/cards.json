@@ -1,75 +1,75 @@
 {
-  "AIMOD-TIMI_STRIKE.title": "天美搬砖打击",
-  "AIMOD-TIMI_STRIKE.description": "[gold]陆军[/gold]。\n天美基本盘稳健输出，造成{Damage:diff()}点伤害。",
+  "AIMOD-TIMI_STRIKE.title": "天美打击",
+  "AIMOD-TIMI_STRIKE.description": "[gold]陆军[/gold]。\n造成{Damage:diff()}点伤害。",
 
   "AIMOD-QQ_LEGACY.title": "QQ 老业务",
-  "AIMOD-QQ_LEGACY.description": "[gold]陆军[/gold]。\n靠一代人的青春稳住阵脚，获得{Block:diff()}点[gold]格挡[/gold]。",
+  "AIMOD-QQ_LEGACY.description": "[gold]陆军[/gold]。\n获得{Block:diff()}点[gold]格挡[/gold]。",
 
-  "AIMOD-NAVY_CHARGE.title": "海军盲冲",
-  "AIMOD-NAVY_CHARGE.description": "[blue]海军[/blue]。\n不顾后勤闷头冲锋，造成{Damage:diff()}点伤害。",
+  "AIMOD-NAVY_CHARGE.title": "海军突击",
+  "AIMOD-NAVY_CHARGE.description": "[blue]海军[/blue]。\n造成{Damage:diff()}点伤害。",
 
   "AIMOD-CASH_COW.title": "王者荣耀现金牛",
-  "AIMOD-CASH_COW.description": "[gold]陆军[/gold]。\n“充钱就能变强！”获得{Block:diff()}点[gold]格挡[/gold]并赚取{Gold}金币。",
+  "AIMOD-CASH_COW.description": "[gold]陆军[/gold]。\n获得{Block:diff()}点[gold]格挡[/gold]，获得{Gold}金币。",
 
   "AIMOD-QINGYUN_RISING_STAR.title": "青云新星",
-  "AIMOD-QINGYUN_RISING_STAR.description": "[blue]海军[/blue]。造成{Damage:diff()}点伤害。\n[gold]被踢出群聊时[/gold]：实力证明自己——对随机敌人造成{Damage:diff()}点伤害并获得{StrengthPower}点[gold]力量[/gold]！",
+  "AIMOD-QINGYUN_RISING_STAR.description": "[blue]海军[/blue]。造成{Damage:diff()}点伤害。\n[gold]被排挤时[/gold]：对随机敌人造成{Damage:diff()}点伤害并获得{StrengthPower}点[gold]力量[/gold]。",
 
   "AIMOD-MINI_PROGRAM.title": "微信小程序",
-  "AIMOD-MINI_PROGRAM.description": "[gold]陆军[/gold]。\n用完即走！获得{Block:diff()}点[gold]格挡[/gold]，抽{Cards}张牌。",
+  "AIMOD-MINI_PROGRAM.description": "[gold]陆军[/gold]。\n获得{Block:diff()}点[gold]格挡[/gold]，抽{Cards}张牌。",
 
   "AIMOD-WE_CHAT_MOAT.title": "微信护城河",
-  "AIMOD-WE_CHAT_MOAT.description": "[gold]陆军[/gold]。\n十亿日活的底气，获得{Block:diff()}点[gold]格挡[/gold]。",
+  "AIMOD-WE_CHAT_MOAT.description": "[gold]陆军[/gold]。\n获得{Block:diff()}点[gold]格挡[/gold]。",
 
-  "AIMOD-HOK_DESIGNER_SCAPEGOAT.title": "王者策划背锅侠",
-  "AIMOD-HOK_DESIGNER_SCAPEGOAT.description": "[gold]陆军[/gold]。先滑跪稳住！获得{Block:diff()}点[gold]格挡[/gold]。\n[gold]被踢出群聊时[/gold]：连夜发补偿皮肤——获得{OustBlock}点[gold]格挡[/gold]并抽{Cards}张牌！",
+  "AIMOD-HOK_DESIGNER_SCAPEGOAT.title": "王者策划补偿",
+  "AIMOD-HOK_DESIGNER_SCAPEGOAT.description": "[gold]陆军[/gold]。获得{Block:diff()}点[gold]格挡[/gold]。\n[gold]被排挤时[/gold]：获得{OustBlock}点[gold]格挡[/gold]并抽{Cards}张牌。",
 
   "AIMOD-HUNYUAN3D_MODELING.title": "混元 3D 建模",
-  "AIMOD-HUNYUAN3D_MODELING.description": "[blue]海军[/blue]。\n开源 Hunyuan3D 秒出模型，获得{HunyuanConstructPower}层[gold]混元造物[/gold]。",
+  "AIMOD-HUNYUAN3D_MODELING.description": "[blue]海军[/blue]。\n获得{HunyuanConstructPower}层[gold]混元造物[/gold]。",
 
   "AIMOD-INTERNAL_TRANSFER.title": "活水转岗",
-  "AIMOD-INTERNAL_TRANSFER.description": "统合。[gold]消耗[/gold]1张手牌；若优化的是[gold]陆军[/gold]牌，立即空降1张0费随机[blue]海军[/blue]牌并获得{Energy:energyIcons()}。",
+  "AIMOD-INTERNAL_TRANSFER.description": "统合。[gold]消耗[/gold]1张手牌；若为[gold]陆军[/gold]牌，将1张0费随机[blue]海军[/blue]牌加入手牌并获得{Energy:energyIcons()}。",
   "AIMOD-INTERNAL_TRANSFER.selectionScreenPrompt": "选择 1 张手牌进行活水转岗",
 
   "AIMOD-N_PLUS_ONE_PACKAGE.title": "N+1 大礼包",
-  "AIMOD-N_PLUS_ONE_PACKAGE.description": "统合。“毕业快乐，体面分手。”\n[gold]消耗[/gold]1张手牌，获得{Block:diff()}点[gold]格挡[/gold]与{Gold}金币。",
+  "AIMOD-N_PLUS_ONE_PACKAGE.description": "统合。[gold]消耗[/gold]1张手牌，获得{Block:diff()}点[gold]格挡[/gold]与{Gold}金币。",
   "AIMOD-N_PLUS_ONE_PACKAGE.selectionScreenPrompt": "选择 1 张手牌发放 N+1 大礼包",
 
   "AIMOD-ANGRY_YUANBAO.title": "自己不会调吗？",
-  "AIMOD-ANGRY_YUANBAO.description": "[blue]海军[/blue]。\n元宝被改需求逼疯了！造成{Damage:diff()}点伤害，给予{VulnerablePower}层[gold]易伤[/gold]。",
+  "AIMOD-ANGRY_YUANBAO.description": "[blue]海军[/blue]。\n造成{Damage:diff()}点伤害，给予{VulnerablePower}层[gold]易伤[/gold]。",
 
   "AIMOD-HY41_FLASH.title": "Hy4.1 Flash",
-  "AIMOD-HY41_FLASH.description": "[blue]海军[/blue]。\n平安夜 12B 激活闪电突袭！造成{Damage:diff()}点伤害并抽{Cards}张牌。",
+  "AIMOD-HY41_FLASH.description": "[blue]海军[/blue]。\n造成{Damage:diff()}点伤害，抽{Cards}张牌。",
 
   "AIMOD-YUANBAO_DEEP_SEEK.title": "元宝接入 DeepSeek",
-  "AIMOD-YUANBAO_DEEP_SEEK.description": "[gold]陆军[/gold]。“打不过就先接入！”\n获得{Block:diff()}点[gold]格挡[/gold]，借调1张0费强攻外援牌（消耗）加入手牌。",
+  "AIMOD-YUANBAO_DEEP_SEEK.description": "[gold]陆军[/gold]。获得{Block:diff()}点[gold]格挡[/gold]，将1张0费强攻外援牌（消耗）加入手牌。",
 
   "AIMOD-HUNYUAN_VIDEO_GEN.title": "混元视频生成",
-  "AIMOD-HUNYUAN_VIDEO_GEN.description": "[blue]海军[/blue]。\n全屏高帧率输出，对所有敌人造成{Damage:diff()}点伤害。",
+  "AIMOD-HUNYUAN_VIDEO_GEN.description": "[blue]海军[/blue]。\n对所有敌人造成{Damage:diff()}点伤害。",
 
   "AIMOD-MAIMAI_LEAK.title": "脉脉匿名爆料",
-  "AIMOD-MAIMAI_LEAK.description": "[blue]海军[/blue]。吃瓜集合！抽{Cards}张牌。\n[gold]被踢出群聊时[/gold]：直接冲上热搜——对所有敌人造成{Damage:diff()}点伤害并给予{VulnerablePower}层[gold]易伤[/gold]！",
+  "AIMOD-MAIMAI_LEAK.description": "[blue]海军[/blue]。抽{Cards}张牌。\n[gold]被排挤时[/gold]：对所有敌人造成{Damage:diff()}点伤害并给予{VulnerablePower}层[gold]易伤[/gold]。",
 
   "AIMOD-PR_FIREFIGHT.title": "公关连夜救火",
-  "AIMOD-PR_FIREFIGHT.description": "[gold]陆军[/gold]。“系正常架构调整，切勿传谣。”\n获得{Block:diff()}点[gold]格挡[/gold]与{ArtifactPower}层[gold]人工制品[/gold]。\n[gold]被踢出群聊时[/gold]：强行稳盘——获得{Block:diff()}点[gold]格挡[/gold]！",
+  "AIMOD-PR_FIREFIGHT.description": "[gold]陆军[/gold]。获得{Block:diff()}点[gold]格挡[/gold]与{ArtifactPower}层[gold]人工制品[/gold]。\n[gold]被排挤时[/gold]：获得{Block:diff()}点[gold]格挡[/gold]。",
 
   "AIMOD-FIRE_AT_NAVY_PAPERS.title": "向海军论文开炮",
-  "AIMOD-FIRE_AT_NAVY_PAPERS.description": "统合。发动高烈度内斗：主动将手牌中最多各1张[gold]陆军[/gold]与[blue]海军[/blue]踢出群聊；每踢出1张，获得{Energy:energyIcons()}并抽{Cards}张牌！",
+  "AIMOD-FIRE_AT_NAVY_PAPERS.description": "统合。主动排挤手牌中最多各1张[gold]陆军[/gold]与[blue]海军[/blue]牌；每排挤1张，获得{Energy:energyIcons()}并抽{Cards}张牌。",
 
   "AIMOD-YAO_SHUNYU_ALIGN.title": "姚顺雨：架构拉通",
-  "AIMOD-YAO_SHUNYU_ALIGN.description": "统合。“先拉通底层架构，别内耗了。”\n抽{Cards}张牌；若手牌同时存在[gold]陆军[/gold]与[blue]海军[/blue]，下一次打牌不会触发排挤！",
+  "AIMOD-YAO_SHUNYU_ALIGN.description": "统合。抽{Cards}张牌；若手牌同时存在[gold]陆军[/gold]与[blue]海军[/blue]牌，下一次打牌不触发排挤。",
 
   "AIMOD-SKIN_MONETIZATION.title": "卖皮肤变现",
-  "AIMOD-SKIN_MONETIZATION.description": "[blue]海军[/blue]。把3D模型做成传说皮肤卖爆！\n造成{Damage:diff()}点伤害，每层[gold]混元造物[/gold]额外+{PerConstruct}伤并赚5金币（上限25金）。",
+  "AIMOD-SKIN_MONETIZATION.description": "[blue]海军[/blue]。造成{Damage:diff()}点伤害，每层[gold]混元造物[/gold]额外+{PerConstruct}伤并获得5金币（上限25金）。",
 
   "AIMOD-HUNYUAN3D_WORLD.title": "混元 3D 世界",
-  "AIMOD-HUNYUAN3D_WORLD.description": "[blue]海军[/blue]。展开 HY-World 2.0 领域：\n立刻获得{HunyuanConstructPower}层[gold]混元造物[/gold]，此后每回合开始自动+1层。",
+  "AIMOD-HUNYUAN3D_WORLD.description": "[blue]海军[/blue]。获得{HunyuanConstructPower}层[gold]混元造物[/gold]，此后每回合开始获得1层。",
 
   "AIMOD-PONY_MA_BREAK_WALLS.title": "马化腾：拆墙整编",
-  "AIMOD-PONY_MA_BREAK_WALLS.description": "统合。老板亲自拍板合并基础模型部！\n陆海排挤不再弃置你的手牌（反击牌仍可触发），且每次触发额外获得{BreakWallsPower}点[gold]格挡[/gold]！",
+  "AIMOD-PONY_MA_BREAK_WALLS.description": "统合。陆海排挤不再弃置手牌（反击牌仍触发），每次触发额外获得{BreakWallsPower}点[gold]格挡[/gold]。",
 
   "AIMOD-HY4_FLAGSHIP.title": "Hy4 百万上下文",
-  "AIMOD-HY4_FLAGSHIP.description": "[blue]海军[/blue]。全能海军旗舰终结技！\n造成{Damage:diff()}点伤害；本场战斗每发生1次排挤或消耗1张牌，伤害额外+{Bonus}！",
+  "AIMOD-HY4_FLAGSHIP.description": "[blue]海军[/blue]。造成{Damage:diff()}点伤害，本战每排挤或消耗1张牌额外+{Bonus}伤。",
 
   "AIMOD-ZHANG_XIAOLONG_WE_CHAT.title": "张小龙：微信十亿入口",
-  "AIMOD-ZHANG_XIAOLONG_WE_CHAT.description": "[gold]陆军[/gold]。微信之父亮出 Automatic Mode 国民级王牌！\n每回合开始自动向手牌加入{Cards}张0费[gold]微信小程序[/gold]。"
+  "AIMOD-ZHANG_XIAOLONG_WE_CHAT.description": "[gold]陆军[/gold]。每回合开始将{Cards}张0费[gold]微信小程序[/gold]加入手牌。"
 }

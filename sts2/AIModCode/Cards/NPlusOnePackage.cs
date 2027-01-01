@@ -16,6 +16,7 @@ public class NPlusOnePackage() : AIModCard(1, CardType.Skill, CardRarity.Common,
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        SayBubble(Owner.Creature, "毕业快乐，体面分手！");
         var prefs = new CardSelectorPrefs(SelectionScreenPrompt, 1);
         var selected = await CardSelectCmd.FromHand(choiceContext, Owner, prefs, c => c != this, this);
         var target = selected.FirstOrDefault();

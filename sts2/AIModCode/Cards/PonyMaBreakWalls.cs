@@ -13,6 +13,7 @@ public class PonyMaBreakWalls() : AIModCard(2, CardType.Power, CardRarity.Rare, 
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        SayBubble(Owner.Creature, "合并基础模型部，陆海合一！", 2.4);
         await PowerCmd.Apply<BreakWallsPower>(
             choiceContext, Owner.Creature, DynamicVars["BreakWallsPower"].BaseValue, Owner.Creature, this);
     }

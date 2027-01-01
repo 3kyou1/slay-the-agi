@@ -73,10 +73,12 @@ public class ArmyNavySystemPower : AIModPower
         if (breakWalls != null && breakWalls.Amount > 0)
         {
             breakWalls.Flash();
+            AIModCard.SayBubble(player.Creature, "拆墙拉通，陆海协作！", 1.8);
             await CreatureCmd.GainBlock(player.Creature, breakWalls.Amount, ValueProp.Unpowered, null);
         }
         else
         {
+            AIModCard.SayBubble(player.Creature, "已将对方踢出群聊！", 1.8);
             await CardCmd.Discard(choiceContext, chosen);
         }
 

@@ -15,6 +15,7 @@ public class YuanbaoDeepSeek() : AIModCard(1, CardType.Skill, CardRarity.Common,
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        SayBubble(Owner.Creature, "打不过就先接入 DeepSeek！");
         await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, cardPlay);
         if (Owner.Creature.CombatState != null)
         {
