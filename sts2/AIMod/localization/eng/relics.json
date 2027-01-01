@@ -2,16 +2,25 @@
   "AIMOD-ARMY_NAVY_RIVALRY_RELIC.title": "Army-Navy Order",
   "AIMOD-ARMY_NAVY_RIVALRY_RELIC.description": "Each turn you play both an [gold]Army[/gold] and a [blue]Navy[/blue] card, gain [blue]6[/blue] [gold]Block[/gold] and draw [blue]1[/blue] extra card next turn.",
   "AIMOD-ARMY_NAVY_RIVALRY_RELIC.flavor": "\"Half defend the core like an Army; half sail out as a Navy for the AI-Native frontier!\"",
-
   "AIMOD-PONY_MA_MEMO_RELIC.title": "28th Anniversary Memo",
   "AIMOD-PONY_MA_MEMO_RELIC.description": "Each turn you play both an [gold]Army[/gold] and a [blue]Navy[/blue] card, gain [blue]8[/blue] [gold]Block[/gold], [blue]1[/blue] Energy, and draw [blue]1[/blue] extra card next turn.",
   "AIMOD-PONY_MA_MEMO_RELIC.flavor": "1998-2026: Turning internal horse-racing into real combat power.",
-
   "AIMOD-HUNYUAN_OPEN_SOURCE_RELIC.title": "Hunyuan Open-Source Hub",
   "AIMOD-HUNYUAN_OPEN_SOURCE_RELIC.description": "Every [blue]4[/blue] [blue]Navy[/blue] cards you play, gain [blue]1[/blue] [gold]Hunyuan Construct[/gold] and draw [blue]1[/blue] card.",
   "AIMOD-HUNYUAN_OPEN_SOURCE_RELIC.flavor": "Hunyuan3D, HunyuanVideo, Hy4 — earning respect through open weights.",
-
   "AIMOD-BINHAI_RED_PACKET_RELIC.title": "Binhai Red Packet",
   "AIMOD-BINHAI_RED_PACKET_RELIC.description": "Whenever you [gold]Exhaust[/gold] a card, gain [blue]5[/blue] [gold]Block[/gold] and [blue]8[/blue] Gold (max 32 Gold per combat).",
-  "AIMOD-BINHAI_RED_PACKET_RELIC.flavor": "Long queues outside Binhai Tower — even transfers come with generous severance!"
+  "AIMOD-BINHAI_RED_PACKET_RELIC.flavor": "Long queues outside Binhai Tower — even transfers come with generous severance!",
+  "AIMOD-PENGUIN_ECOSYSTEM_HUB_RELIC.title": "Penguin Hub",
+  "AIMOD-PENGUIN_ECOSYSTEM_HUB_RELIC.description": "Start each turn with +1 Energy. Lose 2 Block on oust.",
+  "AIMOD-PENGUIN_ECOSYSTEM_HUB_RELIC.flavor": "Massive ecosystem power comes with internal friction.",
+  "AIMOD-TENCENT_BADGE_RELIC.title": "Tencent HQ Badge",
+  "AIMOD-TENCENT_BADGE_RELIC.description": "First oust each combat doesn't discard and reduces cost by 1.",
+  "AIMOD-TENCENT_BADGE_RELIC.flavor": "All-access badge for Binhai Tower.",
+  "AIMOD-QQ_VIP_MEDAL_RELIC.title": "QQ SVIP Medal",
+  "AIMOD-QQ_VIP_MEDAL_RELIC.description": "Start combat with +15 Gold (+1 Strength if >= 200 Gold).",
+  "AIMOD-QQ_VIP_MEDAL_RELIC.flavor": "Red-name VIP privilege since 2005.",
+  "AIMOD-HOK_VIP_TEN_RELIC.title": "HoK VIP 10 Emblem",
+  "AIMOD-HOK_VIP_TEN_RELIC.description": "Gold-spending cards cost half Gold and grant +5 Block.",
+  "AIMOD-HOK_VIP_TEN_RELIC.flavor": "Shared legend skins for the whole lobby."
 }

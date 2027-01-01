@@ -1,6 +1,9 @@
 using AIMod.AIModCode.Cards;
+using AIMod.AIModCode.Relics;
+using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -11,10 +14,7 @@ namespace AIMod.AIModCode.Powers;
 
 /// <summary>
 /// 腾讯·混元核心机制能力：陆海排挤（互相踢出群聊）。
-/// - 打出【陆军】牌时，若手里有【海军】牌，随机踢出 1 张海军牌（弃置）；
-/// - 打出【海军】牌时，若手里有【陆军】牌，随机踢出 1 张陆军牌（弃置）；
-/// - 若拥有【拉通对齐会议】，消耗 1 层免除本次排挤；
-/// - 若拥有【姚顺雨：拆墙整编】，不再弃牌，仍触发对方手牌的反击特效并额外获得格挡！
+/// 支持分方向随机互喷台词、本回合排挤追踪、架构拉通免排挤、马化腾拆墙整编、腾讯总部工牌与企鹅中枢联动。
 /// </summary>
 public class ArmyNavySystemPower : AIModPower
 {
@@ -22,34 +22,11 @@ public class ArmyNavySystemPower : AIModPower
     public override PowerStackType StackType => PowerStackType.Single;
 
     public static int OustedCountThisCombat { get; set; }
-
-    public override Task BeforeCombatStart()
-    {
-        OustedCountThisCombat = 0;
-        return Task.CompletedTask;
-    }
-
-    public override async Task AfterCardPlayed(PlayerChoiceContext choiceContext, CardPlay cardPlay)
-    {
-        if (Owner.Player == null || cardPlay.Card.Owner != Owner.Player)
-            return;
-
-        if (cardPlay.Card is not AIModCard played || played.Division == HunyuanDivision.Unified)
-            return;
-
-        var align = Owner.GetPower<AlignMeetingPower>();
-        if (align != null && align.Amount > 0)
-        {
-            await PowerCmd.Decrement(align);
-            return;
-        }
-
-        var opposite = played.Division == HunyuanDivision.Army
-            ? HunyuanDivision.Navy
-            : HunyuanDivision.Army;
-
-        await TriggerOust(choiceContext, Owner.Player, opposite, cardPlay.Card);
-    }
+    public static int OustedCountThisTurn { get; set; }
+    public static bool PlayedArmyThisTurn { get; set; }
+    public static bool PlayedNavyThisTurn { get; set; }
+    public static bool TempNoDiscardThisTurn { get; set; }
+    public static bool FirstOustSavedThisCombat { get; set; }
 
     private static readonly string[] ArmyOustsNavyLines =
     [
@@ -78,35 +55,118 @@ public class ArmyNavySystemPower : AIModPower
         "别内耗了，合力干对面！"
     ];
 
+    public override Task BeforeCombatStart()
+    {
+        OustedCountThisCombat = 0;
+        OustedCountThisTurn = 0;
+        PlayedArmyThisTurn = false;
+        PlayedNavyThisTurn = false;
+        TempNoDiscardThisTurn = false;
+        FirstOustSavedThisCombat = false;
+        return Task.CompletedTask;
+    }
+
+    public override Task BeforeSideTurnStart(
+        PlayerChoiceContext choiceContext,
+        CombatSide side,
+        IReadOnlyList<Creature> creatures,
+        ICombatState combatState)
+    {
+        if (side == Owner.Side)
+        {
+            OustedCountThisTurn = 0;
+            PlayedArmyThisTurn = false;
+            PlayedNavyThisTurn = false;
+            TempNoDiscardThisTurn = false;
+        }
+        return Task.CompletedTask;
+    }
+
+    public override async Task AfterCardPlayed(PlayerChoiceContext choiceContext, CardPlay cardPlay)
+    {
+        if (Owner.Player == null || cardPlay.Card.Owner != Owner.Player)
+            return;
+
+        if (cardPlay.Card is not AIModCard played)
+            return;
+
+        if (played.Division == HunyuanDivision.Army) PlayedArmyThisTurn = true;
+        if (played.Division == HunyuanDivision.Navy) PlayedNavyThisTurn = true;
+
+        if (played.Division == HunyuanDivision.Unified)
+            return;
+
+        var align = Owner.GetPower<AlignMeetingPower>();
+        if (align != null && align.Amount > 0)
+        {
+            await PowerCmd.Decrement(align);
+            return;
+        }
+
+        var opposite = played.Division == HunyuanDivision.Army
+            ? HunyuanDivision.Navy
+            : HunyuanDivision.Army;
+
+        await TriggerOust(choiceContext, Owner.Player, opposite, cardPlay.Card);
+    }
+
     public static async Task<bool> TriggerOust(
         PlayerChoiceContext choiceContext,
         Player player,
         HunyuanDivision targetDivision,
-        CardModel? excludeCard = null)
+        CardModel? excludeCard = null,
+        AIModCard? specificCard = null)
     {
-        var handPile = PileType.Hand.GetPile(player);
-        var candidates = handPile.Cards
-            .OfType<AIModCard>()
-            .Where(c => c != excludeCard && c.Division == targetDivision)
-            .ToList();
+        AIModCard? chosen = specificCard;
+        if (chosen == null)
+        {
+            var handPile = PileType.Hand.GetPile(player);
+            var candidates = handPile.Cards
+                .OfType<AIModCard>()
+                .Where(c => c != excludeCard && c.Division == targetDivision)
+                .ToList();
 
-        if (candidates.Count == 0)
-            return false;
+            if (candidates.Count == 0)
+                return false;
+
+            chosen = player.RunState.Rng.CombatCardSelection.NextItem(candidates)!;
+        }
 
         var rng = player.RunState.Rng.CombatCardSelection;
-        var chosen = rng.NextItem(candidates)!;
         OustedCountThisCombat += 1;
+        OustedCountThisTurn += 1;
+
+        // 企鹅全生态中枢 Boss 遗物代价：每次排挤损失 2 点格挡（无盾不扣血）
+        if (player.Relics.OfType<PenguinEcosystemHubRelic>().Any() && player.Creature.Block > 0)
+        {
+            await CreatureCmd.LoseBlock(choiceContext, player.Creature, Math.Min(2, player.Creature.Block), player.Creature);
+        }
+
+        // 腾讯总部工牌：每场战斗首次排挤不弃牌且本回合 -1 费
+        var badge = player.Relics.OfType<TencentBadgeRelic>().FirstOrDefault();
+        if (badge != null && !FirstOustSavedThisCombat)
+        {
+            FirstOustSavedThisCombat = true;
+            badge.Flash();
+            chosen.EnergyCost.AddThisTurn(-1);
+            AIModCard.SayBubble(player.Creature, "刷总部工牌，免踢并减费！", 2.0);
+            await chosen.OnOusted(choiceContext, player);
+            return true;
+        }
 
         var breakWalls = player.Creature.GetPower<BreakWallsPower>();
-        if (breakWalls != null && breakWalls.Amount > 0)
+        if ((breakWalls != null && breakWalls.Amount > 0) || TempNoDiscardThisTurn)
         {
-            breakWalls.Flash();
+            breakWalls?.Flash();
             AIModCard.SayBubble(player.Creature, rng.NextItem(BreakWallsLines)!, 2.0);
-            await CreatureCmd.GainBlock(player.Creature, breakWalls.Amount, ValueProp.Unpowered, null);
+            if (breakWalls != null && breakWalls.Amount > 0)
+            {
+                await CreatureCmd.GainBlock(player.Creature, breakWalls.Amount, ValueProp.Unpowered, null);
+            }
         }
         else
         {
-            var pool = targetDivision == HunyuanDivision.Navy ? ArmyOustsNavyLines : NavyOustsArmyLines;
+            var pool = chosen.Division == HunyuanDivision.Navy ? ArmyOustsNavyLines : NavyOustsArmyLines;
             AIModCard.SayBubble(player.Creature, rng.NextItem(pool)!, 2.2);
             await CardCmd.Discard(choiceContext, chosen);
         }

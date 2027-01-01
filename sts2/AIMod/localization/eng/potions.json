@@ -1,0 +1,8 @@
+{
+  "AIMOD-MUTE_DND_POTION.title": "Do-Not-Disturb Potion",
+  "AIMOD-MUTE_DND_POTION.description": "Ousting won't discard cards this turn. Draw [blue]2[/blue] cards.",
+  "AIMOD-AUTO_PLAY_BOOST_POTION.title": "Auto-Play Overdrive",
+  "AIMOD-AUTO_PLAY_BOOST_POTION.description": "Gain [blue]3[/blue] [gold]Auto-Play[/gold] and trigger it once immediately.",
+  "AIMOD-TOP_UP_VAULT_POTION.title": "648 Emergency Vault",
+  "AIMOD-TOP_UP_VAULT_POTION.description": "Gain [blue]50[/blue] Gold and add a random 0-cost Rare [blue]Navy[/blue] card to hand."
+}

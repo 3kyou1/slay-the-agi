@@ -1,0 +1,8 @@
+{
+  "AIMOD-MUTE_DND_POTION.title": "静音免打扰药水",
+  "AIMOD-MUTE_DND_POTION.description": "本回合内你的所有打牌都不会触发陆海排挤，并抽[blue]2[/blue]张牌。",
+  "AIMOD-AUTO_PLAY_BOOST_POTION.title": "自动代打外挂液",
+  "AIMOD-AUTO_PLAY_BOOST_POTION.description": "立刻获得[blue]3[/blue]层[gold]自动代打[/gold]，并立即触发1次回合末齐射。",
+  "AIMOD-TOP_UP_VAULT_POTION.title": "648 救急金库",
+  "AIMOD-TOP_UP_VAULT_POTION.description": "立刻获得[blue]50[/blue]金币，并随机将1张0费稀有[blue]海军[/blue]牌加入手牌。"
+}
