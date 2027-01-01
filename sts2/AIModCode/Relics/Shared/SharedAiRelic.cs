@@ -20,9 +20,10 @@ public abstract class SharedAiRelic : CustomRelicModel
 }
 
 /// <summary>
-/// 纯血 AI 遗物池补丁：屏蔽原版通用遗物，让共用遗物池 100% 只刷本 Mod 的 50 件 AI 共用遗物！
+/// 纯血 AI 遗物池补丁：仅在局内抓取解锁遗物池（GetUnlockedRelics）时屏蔽原版通用遗物，
+/// 保持 AllRelics 完整不破坏百科全书「遗物收集」和先古事件的 Pool 反查！
 /// </summary>
-[HarmonyPatch(typeof(RelicPoolModel), nameof(RelicPoolModel.AllRelics), MethodType.Getter)]
+[HarmonyPatch(typeof(RelicPoolModel), nameof(RelicPoolModel.GetUnlockedRelics))]
 public static class PureAiSharedRelicPoolPatch
 {
     [HarmonyPostfix]
