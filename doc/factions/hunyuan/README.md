@@ -57,7 +57,47 @@
 - 中文文案：`src/main/resources/aimod/localization/zhs/factions/hunyuan/`
 - 英文文案：`src/main/resources/aimod/localization/eng/factions/hunyuan/`
 
-## 五、下一步设计清单
-- [ ] 敲定初始血量、初始牌组（陆军/海军配比）与初始遗物（「陆海赛马令」）
-- [ ] 设计完整 24–25 张 MVP 卡池（覆盖互排反击 / 降本转岗 / 3D 造物 / 拆墙统合）
-- [ ] 编写腾讯混元（Hy）Java 机制代码与中英双语文案
+## 五、已实装 MVP 清单（24 张卡牌 · 6 能力 · 4 遗物 · 24 张网上真实卡面）
+
+> **卡面素材说明**：全部 24 张卡牌卡面均采用**网上真实照片与官方 Logo**（Wikimedia Commons 实拍图 + 腾讯/混元/DeepSeek 官方 Logo + 马化腾/姚顺雨公开照片，**零 AI 生成图**），完整来源清单见 `assets_raw/factions/hunyuan/cards_real/sources_manifest.json`；角色立绘/卡背/遗物图标暂留待美术线补齐。
+
+### 基础面板
+- **生命值**：`78 / 78`（高进阶 `-4`）｜**初始能量**：`3`｜**抽牌**：`5`
+- **初始牌组（10 张）**：`3×陆军基本盘打击` + `3×陆军基本盘防御` + `2×海军出海突袭` + `1×王者荣耀现金牛` + `1×青云计划研究员`
+- **初始遗物**：`ArmyNavyRivalryRelic`（陆海赛马令：每回合首次触发陆海排挤获得 `4` 格挡并抽 `1` 牌）
+
+### 4 件专属遗物
+| 稀有度 | 类名 | 中文名 | 效果 |
+|---|---|---|---|
+| Starter | `ArmyNavyRivalryRelic` | 陆海赛马令 | 每回合首次触发陆海排挤时，获得 `4` 格挡并抽 `1` 牌 |
+| Boss | `PonyMaMemoRelic` | 28 周年司庆内部信 | 替换初始遗物；每回合前 2 次触发排挤各得 `4` 盾+抽 `1`，第 1 次额外 `+1` 能量 |
+| Rare | `TokenHubCoreRelic` | TokenHub 重构底座 | 每累计打出或被排挤 4 张海军牌，获得 `1` 层【混元 3D 构筑】并 `+1` 能量 |
+| Uncommon | `WeChatRedPacketRelic` | 微信开工利是 | 每消耗 1 张牌获得 `4` 格挡与 `5` 金币（每战上限 30 金） |
+
+### 24 张完整 MVP 卡池
+| 稀有度 | 兵种 | 类名 | 中文名 | 费 | 类型 | 核心机制 |
+|---|---|---|---|---:|---|---|
+| Basic | 陆军 | `ArmyStrikeCard` | 陆军基本盘打击 | 1 | 攻击 | `6(9)` 伤 |
+| Basic | 陆军 | `ArmyDefendCard` | 陆军基本盘防御 | 1 | 技能 | `5(8)` 格挡 |
+| Basic | 海军 | `NavyStrikeCard` | 海军出海突袭 | 1 | 攻击 | `7(10)` 伤；**被排挤**：随机 `5(8)` 伤 |
+| Basic | 陆军 | `CashCowCard` | 王者荣耀现金牛 | 1 | 技能 | `6(9)` 格挡；**被排挤**：`7(10)` 格挡 + `6` 金币 |
+| Basic | 海军 | `QingyunRecruitCard` | 青云计划研究员 | 1 | 攻击 | `8(11)` 伤；**被排挤**：随机 `8(11)` 伤 + `1` 力量 |
+| Special | 陆军 | `MiniProgramCard` | 微信小程序 | 0 | 技能 | `4(6)` 盾 + 随机 `4(6)` 伤 + 抽 1（消耗） |
+| Common | 陆军 | `WeChatMoatCard` | 微信护城河 | 1 | 技能 | `8(11)` 格挡；**被排挤**：抽 `2` 张牌 |
+| Common | 海军 | `Hunyuan3dPrintCard` | 混元 3D 打印 | 1 | 技能 | `4(6)` 盾 + `1(2)` 层 3D 构筑；**被排挤**：`1(2)` 层 3D 构筑 |
+| Common | 统合 | `ArmyToNavyCard` | 陆军上船转海军 | 1(0) | 技能 | 消耗 1 手牌；若为陆军则塞 1 张 0 费随机海军牌并 `+1E` |
+| Common | 统合 | `NPlusOneOptCard` | N+1 降本增效 | 1 | 技能 | 消耗 1 手牌，得 `8(11)` 盾 + `10(15)` 金币（消耗） |
+| Common | 海军 | `AngryYuanbaoCard` | 自己不会 Debug 吗？ | 0 | 攻击 | `5(8)` 伤 + `2` 层易伤 |
+| Common | 海军 | `Hy41FlashCard` | Hy4.1 闪电轻骑 | 0 | 技能 | 抽 `1(2)` + `3(5)` 盾；**被排挤**：`+1E` |
+| Common | 陆军 | `GameCashflowCard` | 游戏基本盘重击 | 1 | 攻击 | `8(11)` 伤；手牌有海军时额外 `5(8)` 格挡 |
+| Common | 海军 | `HunyuanVideoCard` | 混元 Video 动效 | 1 | 攻击 | 全场 `6(9)` 伤；**被排挤**：全场 `6(9)` 伤 |
+| Common | 陆军 | `TrafficForTimeCard` | 以流量换时间 | 1 | 技能 | `5(8)` 盾，随机借调 1 张 0 费 DeepSeek 招牌牌（消耗） |
+| Uncommon | 统合 | `MaimaiAuditCard` | 脉脉查论文 | 1 | 技能 | 本回合所有「被排挤」额外触发 `1(2)` 次，并立即双向排挤各 1 次 |
+| Uncommon | 统合 | `HorseRaceRallyCard` | 内部赛马激励 | 1 | 技能 | 抽 `2(3)`；若同时持有陆军与海军牌，获得 `+1E` |
+| Uncommon | 海军 | `Commercial3dEngineCard` | 3D 商业引擎变现 | 2 | 攻击 | `12(16)` 伤 + 每层 3D 构筑 `+6(8)` 伤与 `5` 金币（上限 25 金） |
+| Uncommon | 海军 | `TokenHubRebirthCard` | TokenHub 涅槃 | 1 | 技能 | 抽 `2(3)` + `1` 层 3D 构筑；**被排挤**：`+1E` + `1` 层 3D 构筑 |
+| Uncommon | 海军 | `Hunyuan3dWorldCard` | 混元 3D 世界 | 2 | 能力 | 立刻 `1(2)` 层 3D 构筑，此后每回合开始自动 `+1` 层 |
+| Uncommon | 陆军 | `PrClarificationCard` | 官方公关辟谣 | 1 | 技能 | `10(14)` 盾 + `1` 人工制品；**被排挤**：`10(14)` 盾 |
+| Rare | 统合 | `BreakWallsReorgCard` | 姚顺雨：拆墙整编 | 2(1) | 能力 | 陆海排挤不再弃牌仍触发反击，且每次触发 `+3` 格挡 |
+| Rare | 海军 | `Hy4FlagshipCard` | Hy4 百万上下文旗舰 | 2 | 攻击 | `16(22)` 伤 + 本战每次排挤/消耗额外 `+4(5)` 伤 |
+| Rare | 陆军 | `WeChatAutoModeCard` | 微信十亿入口 | 3(2) | 能力 | 每回合开始自动向手牌加入 `2` 张 0 费【微信小程序】 |

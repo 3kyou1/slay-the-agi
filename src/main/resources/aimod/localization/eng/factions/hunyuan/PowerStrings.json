@@ -1,1 +1,44 @@
-{}
+{
+  "aimod:ArmyNavySystem": {
+    "NAME": "Army vs Navy Rivalry",
+    "DESCRIPTIONS": [
+      "Playing an #yArmy card ousts (discards) 1 random #bNavy card in hand; playing a #bNavy card ousts 1 random #yArmy card, triggering its [Ousted] effect!"
+    ]
+  },
+  "aimod:Hunyuan3dConstruct": {
+    "NAME": "Hunyuan 3D Construct",
+    "DESCRIPTIONS": [
+      "At the end of your turn, deal #b",
+      " damage to a random enemy and gain #b",
+      " Block."
+    ]
+  },
+  "aimod:MaimaiAudit": {
+    "NAME": "Maimai Paper Audit",
+    "DESCRIPTIONS": [
+      "This turn, all [Ousted] effects trigger #b",
+      " additional time(s)."
+    ]
+  },
+  "aimod:BreakWalls": {
+    "NAME": "Break Walls Reorg",
+    "DESCRIPTIONS": [
+      "Army/Navy ousting no longer discards your hand, still triggers [Ousted] effects, and grants #b",
+      " Block each time."
+    ]
+  },
+  "aimod:Hunyuan3dWorld": {
+    "NAME": "Hunyuan3D World",
+    "DESCRIPTIONS": [
+      "At the start of each turn, gain #b",
+      " [Hunyuan 3D Construct]."
+    ]
+  },
+  "aimod:WeChatAutoMode": {
+    "NAME": "WeChat Auto Mode",
+    "DESCRIPTIONS": [
+      "At the start of each turn, add #b",
+      " 0-cost [WeChat Mini-Program] to your hand."
+    ]
+  }
+}

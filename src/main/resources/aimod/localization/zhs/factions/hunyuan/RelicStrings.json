@@ -1,1 +1,30 @@
-{}
+{
+  "aimod:ArmyNavyRivalry": {
+    "NAME": "陆海赛马令",
+    "FLAVOR": "“一半人像陆军一样守住基本盘，另一半人像海军一样出海打 AI Native 新战役！”",
+    "DESCRIPTIONS": [
+      "每回合首次触发 #y陆海排挤 时，获得 #b4 点 #y格挡 并抽 #b1 张牌。"
+    ]
+  },
+  "aimod:PonyMaMemo": {
+    "NAME": "28 周年司庆内部信",
+    "FLAVOR": "把赛马卷出战斗力，才是大厂最真实的底层逻辑。",
+    "DESCRIPTIONS": [
+      "替换 #y陆海赛马令 。每回合前 #b2 次触发 #y陆海排挤 时，获得 #b4 点 #y格挡 并抽 #b1 张牌；第 1 次额外获得 [E] 。"
+    ]
+  },
+  "aimod:TokenHubCore": {
+    "NAME": "TokenHub 重构底座",
+    "FLAVOR": "推倒重来的基础设施，让 Hy3/Hy4 海军彻底摆脱早期慢热。",
+    "DESCRIPTIONS": [
+      "每累计打出或被排挤 #b4 张 #b海军 牌，获得 #b1 层 #y混元3D构筑 并获得 [E] 。"
+    ]
+  },
+  "aimod:WeChatRedPacket": {
+    "NAME": "微信开工利是",
+    "FLAVOR": "滨海大厦楼下排长队领的红包，转岗优化也要体面发 N+1！",
+    "DESCRIPTIONS": [
+      "每当你 #y消耗 1 张牌时，获得 #b4 点 #y格挡 并获得 #b5 金币（每场战斗最多 30 金）。"
+    ]
+  }
+}

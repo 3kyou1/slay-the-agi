@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "PROPER_NAME": "Army",
+    "NAMES": [
+      "Army",
+      "army"
+    ],
+    "DESCRIPTION": "Core business division (WeChat / Gaming). Playing an Army card ousts 1 random #bNavy card in hand."
+  },
+  {
+    "PROPER_NAME": "Navy",
+    "NAMES": [
+      "Navy",
+      "navy"
+    ],
+    "DESCRIPTION": "AI-Native division (Hy4 / 3D / Qingyun). Playing a Navy card ousts 1 random #yArmy card in hand."
+  },
+  {
+    "PROPER_NAME": "Ousted",
+    "NAMES": [
+      "Ousted",
+      "ousted"
+    ],
+    "DESCRIPTION": "Triggers when the opposite division kicks this card out of hand (discards it). With Break Walls, triggers without discarding!"
+  },
+  {
+    "PROPER_NAME": "3D Construct",
+    "NAMES": [
+      "3D_Construct",
+      "3D Construct",
+      "3d_construct"
+    ],
+    "DESCRIPTION": "At the end of your turn, deals #b3 damage to a random enemy and grants #b2 Block per stack."
+  }
+]

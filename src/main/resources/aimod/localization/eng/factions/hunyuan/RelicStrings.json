@@ -1,1 +1,30 @@
-{}
+{
+  "aimod:ArmyNavyRivalry": {
+    "NAME": "Army-Navy Horse-Race Order",
+    "FLAVOR": "\"Half defend the core like an Army; half sail out as a Navy for the AI-Native frontier!\"",
+    "DESCRIPTIONS": [
+      "The first time each turn an #yArmy or #bNavy card is ousted, gain #b4 #yBlock and draw #b1 card."
+    ]
+  },
+  "aimod:PonyMaMemo": {
+    "NAME": "28th Anniversary Memo",
+    "FLAVOR": "Turning internal horse-racing into sheer combat output is Big Tech's ultimate secret.",
+    "DESCRIPTIONS": [
+      "Replaces #yArmy-Navy #yOrder. The first #b2 times each turn an ousting triggers, gain #b4 #yBlock and draw #b1 card; the first time also grants [E] ."
+    ]
+  },
+  "aimod:TokenHubCore": {
+    "NAME": "TokenHub Core",
+    "FLAVOR": "Rebuilding infra from scratch turned Hy3/Hy4 into a true AI-Native Navy.",
+    "DESCRIPTIONS": [
+      "Every #b4 times a #bNavy card is played or ousted, gain #b1 #y3D #yConstruct and [E] ."
+    ]
+  },
+  "aimod:WeChatRedPacket": {
+    "NAME": "WeChat Red Packet",
+    "FLAVOR": "Long queues outside Binhai Tower — even transfers come with generous severance!",
+    "DESCRIPTIONS": [
+      "Whenever you #yExhaust a card, gain #b4 #yBlock and #b5 Gold (up to 30 Gold per combat)."
+    ]
+  }
+}

@@ -1,1 +1,44 @@
-{}
+{
+  "aimod:ArmyNavySystem": {
+    "NAME": "陆海对打（互相踢出群聊）",
+    "DESCRIPTIONS": [
+      "打出 #y陆军 牌时随机排挤弃置手牌 1 张 #b海军 牌；打出 #b海军 牌时随机排挤弃置手牌 1 张 #y陆军 牌，并触发其【被排挤时】特效！"
+    ]
+  },
+  "aimod:Hunyuan3dConstruct": {
+    "NAME": "混元 3D 构筑",
+    "DESCRIPTIONS": [
+      "每回合结束时，自动对随机敌人造成 #b",
+      " 点炮台伤害，并为你提供 #b",
+      " 点格挡。"
+    ]
+  },
+  "aimod:MaimaiAudit": {
+    "NAME": "脉脉查论文",
+    "DESCRIPTIONS": [
+      "本回合所有【被排挤时】特效额外触发 #b",
+      " 次。"
+    ]
+  },
+  "aimod:BreakWalls": {
+    "NAME": "姚顺雨：拆墙整编",
+    "DESCRIPTIONS": [
+      "陆海排挤不再弃掉手牌，但依然触发【被排挤时】特效，且每次触发额外获得 #b",
+      " 点格挡。"
+    ]
+  },
+  "aimod:Hunyuan3dWorld": {
+    "NAME": "混元 3D 世界",
+    "DESCRIPTIONS": [
+      "每回合开始时，自动打印 #b",
+      " 层【混元 3D 构筑】。"
+    ]
+  },
+  "aimod:WeChatAutoMode": {
+    "NAME": "微信自动模式",
+    "DESCRIPTIONS": [
+      "每回合开始时，自动将 #b",
+      " 张 0 费【微信小程序】加入手牌。"
+    ]
+  }
+}

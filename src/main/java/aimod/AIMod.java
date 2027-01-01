@@ -15,6 +15,9 @@ import aimod.common.relics.*;
 import aimod.factions.deepseek.cards.*;
 import aimod.factions.deepseek.character.DeepSeekCharacter;
 import aimod.factions.deepseek.relics.*;
+import aimod.factions.hunyuan.cards.*;
+import aimod.factions.hunyuan.character.HunyuanCharacter;
+import aimod.factions.hunyuan.relics.*;
 import basemod.BaseMod;
 import basemod.helpers.RelicType;
 import basemod.interfaces.EditCardsSubscriber;
@@ -94,6 +97,26 @@ public class AIMod implements
                 factionImagePath("deepseek", "character/cardback/bg_power_p.png"),
                 factionImagePath("deepseek", "character/cardback/energy_orb_p.png"),
                 factionImagePath("deepseek", "character/cardback/small_orb.png")
+        );
+        // 注册 腾讯·混元（Hy）阵营专属卡色（微信/混元翡翠青）
+        BaseMod.addColor(
+                HunyuanCharacter.Enums.CARD_COLOR,
+                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
+                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
+                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
+                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
+                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
+                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
+                HunyuanCharacter.HUNYUAN_COLOR.cpy(),
+                factionImagePath("hunyuan", "character/cardback/bg_attack.png"),
+                factionImagePath("hunyuan", "character/cardback/bg_skill.png"),
+                factionImagePath("hunyuan", "character/cardback/bg_power.png"),
+                factionImagePath("hunyuan", "character/cardback/energy_orb.png"),
+                factionImagePath("hunyuan", "character/cardback/bg_attack_p.png"),
+                factionImagePath("hunyuan", "character/cardback/bg_skill_p.png"),
+                factionImagePath("hunyuan", "character/cardback/bg_power_p.png"),
+                factionImagePath("hunyuan", "character/cardback/energy_orb_p.png"),
+                factionImagePath("hunyuan", "character/cardback/small_orb.png")
         );
         logger.info("AI Evolution Mod 已订阅 BaseMod 事件。");
     }
@@ -175,6 +198,10 @@ public class AIMod implements
                 new DeepSeekCharacter(CardCrawlGame.playerName),
                 DeepSeekCharacter.Enums.DEEPSEEK
         );
+        BaseMod.addPlayer(
+                new HunyuanCharacter(CardCrawlGame.playerName),
+                HunyuanCharacter.Enums.HUNYUAN
+        );
     }
 
     @Override
@@ -214,6 +241,31 @@ public class AIMod implements
         BaseMod.addCard(new R1AhaMomentCard());
         BaseMod.addCard(new BlackMondayCard());
         BaseMod.addCard(new RecursiveSelfImproveCard());
+        // 注册 腾讯·混元（Hy）完整 24 张 MVP 卡池
+        BaseMod.addCard(new ArmyStrikeCard());
+        BaseMod.addCard(new ArmyDefendCard());
+        BaseMod.addCard(new NavyStrikeCard());
+        BaseMod.addCard(new CashCowCard());
+        BaseMod.addCard(new QingyunRecruitCard());
+        BaseMod.addCard(new MiniProgramCard());
+        BaseMod.addCard(new WeChatMoatCard());
+        BaseMod.addCard(new Hunyuan3dPrintCard());
+        BaseMod.addCard(new ArmyToNavyCard());
+        BaseMod.addCard(new NPlusOneOptCard());
+        BaseMod.addCard(new AngryYuanbaoCard());
+        BaseMod.addCard(new Hy41FlashCard());
+        BaseMod.addCard(new GameCashflowCard());
+        BaseMod.addCard(new HunyuanVideoCard());
+        BaseMod.addCard(new TrafficForTimeCard());
+        BaseMod.addCard(new MaimaiAuditCard());
+        BaseMod.addCard(new HorseRaceRallyCard());
+        BaseMod.addCard(new Commercial3dEngineCard());
+        BaseMod.addCard(new TokenHubRebirthCard());
+        BaseMod.addCard(new Hunyuan3dWorldCard());
+        BaseMod.addCard(new PrClarificationCard());
+        BaseMod.addCard(new BreakWallsReorgCard());
+        BaseMod.addCard(new Hy4FlagshipCard());
+        BaseMod.addCard(new WeChatAutoModeCard());
     }
 
     @Override
@@ -283,6 +335,11 @@ public class AIMod implements
         BaseMod.addRelicToCustomPool(new HighFlyerReserveRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
         BaseMod.addRelicToCustomPool(new AhaMomentRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
         BaseMod.addRelicToCustomPool(new OpenSourceWeekRelic(), DeepSeekCharacter.Enums.CARD_COLOR);
+        // 注册 腾讯·混元（Hy）专属遗物池（4 件）
+        BaseMod.addRelicToCustomPool(new ArmyNavyRivalryRelic(), HunyuanCharacter.Enums.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new PonyMaMemoRelic(), HunyuanCharacter.Enums.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new TokenHubCoreRelic(), HunyuanCharacter.Enums.CARD_COLOR);
+        BaseMod.addRelicToCustomPool(new WeChatRedPacketRelic(), HunyuanCharacter.Enums.CARD_COLOR);
     }
 
     @Override

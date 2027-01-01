@@ -1,1 +1,104 @@
-{}
+{
+  "aimod:ArmyStrike": {
+    "NAME": "Army Strike",
+    "DESCRIPTION": "aimod:Army . NL Deal !D! damage."
+  },
+  "aimod:ArmyDefend": {
+    "NAME": "Army Defend",
+    "DESCRIPTION": "aimod:Army . NL Gain !B! Block."
+  },
+  "aimod:NavyStrike": {
+    "NAME": "Navy Raid",
+    "DESCRIPTION": "aimod:Navy . NL Deal !D! damage. NL When aimod:Ousted : deal !M! damage to a random enemy."
+  },
+  "aimod:CashCow": {
+    "NAME": "Gaming Cash Cow",
+    "DESCRIPTION": "aimod:Army . NL Gain !B! Block. NL When aimod:Ousted : gain !M! Block and 6 Gold."
+  },
+  "aimod:QingyunRecruit": {
+    "NAME": "Qingyun Researcher",
+    "DESCRIPTION": "aimod:Navy . NL Deal !D! damage. NL When aimod:Ousted : deal !D! damage to a random enemy and gain !M! Strength."
+  },
+  "aimod:MiniProgram": {
+    "NAME": "WeChat Mini-Program",
+    "DESCRIPTION": "aimod:Army . NL Gain !B! Block, deal !D! damage to a random enemy, draw 1 card. NL Exhaust."
+  },
+  "aimod:WeChatMoat": {
+    "NAME": "WeChat Moat",
+    "DESCRIPTION": "aimod:Army . NL Gain !B! Block. NL When aimod:Ousted : draw !M! cards."
+  },
+  "aimod:Hunyuan3dPrint": {
+    "NAME": "Hunyuan3D Print",
+    "DESCRIPTION": "aimod:Navy . NL Gain !B! Block and !M! aimod:3D_Construct . NL When aimod:Ousted : gain !M! aimod:3D_Construct ."
+  },
+  "aimod:ArmyToNavy": {
+    "NAME": "Army to Navy Transfer",
+    "DESCRIPTION": "Exhaust 1 card in hand. If it is an aimod:Army card, add a random 0-cost aimod:Navy card to hand and gain [E] .",
+    "EXTENDED_DESCRIPTION": [
+      "Choose 1 card to transfer and Exhaust"
+    ]
+  },
+  "aimod:NPlusOneOpt": {
+    "NAME": "N+1 Severance",
+    "DESCRIPTION": "Exhaust 1 card in hand. Gain !B! Block and !M! Gold. NL Exhaust.",
+    "EXTENDED_DESCRIPTION": [
+      "Choose 1 card to optimize and Exhaust"
+    ]
+  },
+  "aimod:AngryYuanbao": {
+    "NAME": "Debug It Yourself!",
+    "DESCRIPTION": "aimod:Navy . NL Deal !D! damage. Apply !M! Vulnerable."
+  },
+  "aimod:Hy41Flash": {
+    "NAME": "Hy4.1 Flash",
+    "DESCRIPTION": "aimod:Navy . NL Draw !M! card(s) and gain !B! Block. NL When aimod:Ousted : gain [E] ."
+  },
+  "aimod:GameCashflow": {
+    "NAME": "Gaming Core Bash",
+    "DESCRIPTION": "aimod:Army . NL Deal !D! damage. NL If you hold a aimod:Navy card, gain !B! Block."
+  },
+  "aimod:HunyuanVideo": {
+    "NAME": "HunyuanVideo",
+    "DESCRIPTION": "aimod:Navy . NL Deal !D! damage to ALL enemies. NL When aimod:Ousted : deal !D! damage to ALL enemies."
+  },
+  "aimod:TrafficForTime": {
+    "NAME": "Traffic For Time",
+    "DESCRIPTION": "aimod:Army . NL Gain !B! Block. Borrow 1 random 0-cost DeepSeek card (Exhaust) into your hand. NL Exhaust."
+  },
+  "aimod:MaimaiAudit": {
+    "NAME": "Maimai Paper Audit",
+    "DESCRIPTION": "This turn, all aimod:Ousted effects trigger !M! extra time(s). Immediately trigger 1 aimod:Army and 1 aimod:Navy oust!"
+  },
+  "aimod:HorseRaceRally": {
+    "NAME": "Internal Horse-Race",
+    "DESCRIPTION": "Draw !M! cards. NL If your hand contains both aimod:Army and aimod:Navy cards, gain [E] ."
+  },
+  "aimod:Commercial3dEngine": {
+    "NAME": "3D Commercial Engine",
+    "DESCRIPTION": "aimod:Navy . NL Deal !D! damage (+!M! damage and +5 Gold per aimod:3D_Construct , up to 25 Gold)."
+  },
+  "aimod:TokenHubRebirth": {
+    "NAME": "TokenHub Rebirth",
+    "DESCRIPTION": "aimod:Navy . NL Draw !M! cards and gain 1 aimod:3D_Construct . NL When aimod:Ousted : gain [E] and 1 aimod:3D_Construct ."
+  },
+  "aimod:Hunyuan3dWorld": {
+    "NAME": "Hunyuan3D World",
+    "DESCRIPTION": "aimod:Navy . NL Gain !M! aimod:3D_Construct . At the start of each turn, gain 1 aimod:3D_Construct ."
+  },
+  "aimod:PrClarification": {
+    "NAME": "Official PR Statement",
+    "DESCRIPTION": "aimod:Army . NL Gain !B! Block and 1 Artifact. NL When aimod:Ousted : gain !B! Block."
+  },
+  "aimod:BreakWallsReorg": {
+    "NAME": "Yao Shunyu: Break Walls",
+    "DESCRIPTION": "Army/Navy ousting no longer discards your hand, still triggers aimod:Ousted effects, and grants !M! Block each time."
+  },
+  "aimod:Hy4Flagship": {
+    "NAME": "Hy4 1M Flagship",
+    "DESCRIPTION": "aimod:Navy . NL Deal !D! damage (+!M! for every card ousted or Exhausted this combat)."
+  },
+  "aimod:WeChatAutoMode": {
+    "NAME": "WeChat Automatic Mode",
+    "DESCRIPTION": "aimod:Army . NL At the start of each turn, add !M! 0-cost *WeChat *Mini-Program to your hand."
+  }
+}

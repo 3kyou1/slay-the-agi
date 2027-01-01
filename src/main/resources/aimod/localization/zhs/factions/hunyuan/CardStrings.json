@@ -1,1 +1,104 @@
-{}
+{
+  "aimod:ArmyStrike": {
+    "NAME": "陆军基本盘打击",
+    "DESCRIPTION": "aimod:陆军 。 NL 造成 !D! 点伤害。"
+  },
+  "aimod:ArmyDefend": {
+    "NAME": "陆军基本盘防御",
+    "DESCRIPTION": "aimod:陆军 。 NL 获得 !B! 点 格挡 。"
+  },
+  "aimod:NavyStrike": {
+    "NAME": "海军出海突袭",
+    "DESCRIPTION": "aimod:海军 。 NL 造成 !D! 点伤害。 NL aimod:被排挤 时：对随机敌人造成 !M! 点伤害。"
+  },
+  "aimod:CashCow": {
+    "NAME": "王者荣耀现金牛",
+    "DESCRIPTION": "aimod:陆军 。 NL 获得 !B! 点 格挡 。 NL aimod:被排挤 时：获得 !M! 点 格挡 并获得 6 金币。"
+  },
+  "aimod:QingyunRecruit": {
+    "NAME": "青云计划研究员",
+    "DESCRIPTION": "aimod:海军 。 NL 造成 !D! 点伤害。 NL aimod:被排挤 时：对随机敌人造成 !D! 点伤害并获得 !M! 点 力量 。"
+  },
+  "aimod:MiniProgram": {
+    "NAME": "微信小程序",
+    "DESCRIPTION": "aimod:陆军 。 NL 获得 !B! 点 格挡 ，对随机敌人造成 !D! 点伤害，抽 1 张牌。 NL 消耗 。"
+  },
+  "aimod:WeChatMoat": {
+    "NAME": "微信护城河",
+    "DESCRIPTION": "aimod:陆军 。 NL 获得 !B! 点 格挡 。 NL aimod:被排挤 时：抽 !M! 张牌。"
+  },
+  "aimod:Hunyuan3dPrint": {
+    "NAME": "混元 3D 打印",
+    "DESCRIPTION": "aimod:海军 。 NL 获得 !B! 点 格挡 与 !M! 层 aimod:混元3D构筑 。 NL aimod:被排挤 时：获得 !M! 层 aimod:混元3D构筑 。"
+  },
+  "aimod:ArmyToNavy": {
+    "NAME": "陆军上船转海军",
+    "DESCRIPTION": "选择 消耗 手牌中 1 张牌；若为 aimod:陆军 牌，将 1 张随机 0 费 aimod:海军 牌加入手牌并获得 [E] 。",
+    "EXTENDED_DESCRIPTION": [
+      "选择 1 张手牌转岗消耗"
+    ]
+  },
+  "aimod:NPlusOneOpt": {
+    "NAME": "N+1 降本增效",
+    "DESCRIPTION": "选择 消耗 手牌中 1 张牌，获得 !B! 点 格挡 并获得 !M! 金币。 NL 消耗 。",
+    "EXTENDED_DESCRIPTION": [
+      "选择 1 张手牌进行 N+1 优化消耗"
+    ]
+  },
+  "aimod:AngryYuanbao": {
+    "NAME": "自己不会 Debug 吗？",
+    "DESCRIPTION": "aimod:海军 。 NL 造成 !D! 点伤害，给予 !M! 层 易伤 。"
+  },
+  "aimod:Hy41Flash": {
+    "NAME": "Hy4.1 闪电轻骑",
+    "DESCRIPTION": "aimod:海军 。 NL 抽 !M! 张牌，获得 !B! 点 格挡 。 NL aimod:被排挤 时：获得 [E] 。"
+  },
+  "aimod:GameCashflow": {
+    "NAME": "游戏基本盘重击",
+    "DESCRIPTION": "aimod:陆军 。 NL 造成 !D! 点伤害。 NL 若手牌中有 aimod:海军 牌，获得 !B! 点 格挡 。"
+  },
+  "aimod:HunyuanVideo": {
+    "NAME": "混元 Video 动效",
+    "DESCRIPTION": "aimod:海军 。 NL 对所有敌人造成 !D! 点伤害。 NL aimod:被排挤 时：对所有敌人造成 !D! 点伤害。"
+  },
+  "aimod:TrafficForTime": {
+    "NAME": "以流量换时间",
+    "DESCRIPTION": "aimod:陆军 。 NL 获得 !B! 点 格挡 ，随机从 DeepSeek 招牌池借调 1 张 0 费外援牌（消耗）加入手牌。 NL 消耗 。"
+  },
+  "aimod:MaimaiAudit": {
+    "NAME": "脉脉查论文",
+    "DESCRIPTION": "本回合所有 aimod:被排挤 特效额外触发 !M! 次；立即对手牌中的 aimod:陆军 与 aimod:海军 各触发 1 次排挤！"
+  },
+  "aimod:HorseRaceRally": {
+    "NAME": "内部赛马激励",
+    "DESCRIPTION": "抽 !M! 张牌。 NL 若手牌中同时存在 aimod:陆军 与 aimod:海军 牌，获得 [E] 。"
+  },
+  "aimod:Commercial3dEngine": {
+    "NAME": "3D 商业引擎变现",
+    "DESCRIPTION": "aimod:海军 。 NL 造成 !D! 点伤害（每层 aimod:混元3D构筑 额外 +!M! 伤并赚取 5 金币，最多 25 金）。"
+  },
+  "aimod:TokenHubRebirth": {
+    "NAME": "TokenHub 涅槃",
+    "DESCRIPTION": "aimod:海军 。 NL 抽 !M! 张牌，获得 1 层 aimod:混元3D构筑 。 NL aimod:被排挤 时：获得 [E] 与 1 层 aimod:混元3D构筑 。"
+  },
+  "aimod:Hunyuan3dWorld": {
+    "NAME": "混元 3D 世界",
+    "DESCRIPTION": "aimod:海军 。 NL 立即获得 !M! 层 aimod:混元3D构筑 ；此后每回合开始自动获得 1 层 aimod:混元3D构筑 。"
+  },
+  "aimod:PrClarification": {
+    "NAME": "官方公关辟谣",
+    "DESCRIPTION": "aimod:陆军 。 NL 获得 !B! 点 格挡 与 1 层 人工制品 。 NL aimod:被排挤 时：获得 !B! 点 格挡 。"
+  },
+  "aimod:BreakWallsReorg": {
+    "NAME": "姚顺雨：拆墙整编",
+    "DESCRIPTION": "陆海排挤升级为跨部门协作：不再弃掉手牌，依然触发 aimod:被排挤 特效，且每次触发额外获得 !M! 点 格挡 。"
+  },
+  "aimod:Hy4Flagship": {
+    "NAME": "Hy4 百万上下文旗舰",
+    "DESCRIPTION": "aimod:海军 。 NL 造成 !D! 点伤害；本场战斗每触发过 1 次排挤或 消耗 1 张牌，伤害额外 +!M! 。"
+  },
+  "aimod:WeChatAutoMode": {
+    "NAME": "微信十亿入口",
+    "DESCRIPTION": "aimod:陆军 。 NL 每回合开始时，将 !M! 张 0 费 *微信小程序 加入手牌。"
+  }
+}
