@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Nodes.Screens.CharacterSelect;
 namespace AIMod.AIModCode.Character;
 
 /// <summary>
-/// 纯 C# 替换选人界面背景为「混元徽章 + 陆海对打壁纸」，无需 .tscn 即可被 PckPacker 一键打包！
+/// 纯 C# 替换选人界面背景（直连 NCharacterSelectScreen._bgContainer）为「混元徽章 + 陆海对打壁纸」！
 /// </summary>
 [HarmonyPatch(typeof(NCharacterSelectScreen), nameof(NCharacterSelectScreen.SelectCharacter))]
 public static class HunyuanSelectBgPatch
@@ -20,31 +20,19 @@ public static class HunyuanSelectBgPatch
     {
         bool isHunyuan = characterModel is AIMod;
 
-        // 定位选人界面的背景容器节点（BGContainer / BackgroundContainer）
-        Node bgParent = __instance;
-        foreach (var child in __instance.GetChildren())
+        var bgContainer = AccessTools.Field(typeof(NCharacterSelectScreen), "_bgContainer")?.GetValue(__instance) as Control;
+        if (bgContainer == null) return;
+
+        // 选中混元时隐藏 _bgContainer 里的原版战士背景节点；切回其他角色时恢复
+        foreach (var child in bgContainer.GetChildren())
         {
-            var n = child.Name.ToString();
-            if (n.Contains("Bg", StringComparison.OrdinalIgnoreCase) || n.Contains("Background", StringComparison.OrdinalIgnoreCase))
+            if (child.Name != BgNodeName && child is CanvasItem ci)
             {
-                bgParent = child;
-                break;
+                ci.Visible = !isHunyuan;
             }
         }
 
-        // 选中混元时隐藏原版战士背景节点；切回其他角色时恢复显示
-        if (bgParent != __instance)
-        {
-            foreach (var child in bgParent.GetChildren())
-            {
-                if (child.Name != BgNodeName && child is CanvasItem ci)
-                {
-                    ci.Visible = !isHunyuan;
-                }
-            }
-        }
-
-        var existing = bgParent.GetNodeOrNull<TextureRect>(BgNodeName);
+        var existing = bgContainer.GetNodeOrNull<TextureRect>(BgNodeName);
         if (!isHunyuan)
         {
             if (existing != null) existing.Visible = false;
@@ -63,21 +51,12 @@ public static class HunyuanSelectBgPatch
                 Texture = tex,
                 ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
                 StretchMode = TextureRect.StretchModeEnum.KeepAspectCovered,
-                MouseFilter = Control.MouseFilterEnum.Ignore,
-                CustomMinimumSize = new Vector2(1920, 1080),
-                Size = new Vector2(1920, 1080)
+                MouseFilter = Control.MouseFilterEnum.Ignore
             };
             existing.SetAnchorsAndOffsetsPreset(Control.LayoutPreset.FullRect);
-            bgParent.AddChild(existing);
-            if (bgParent == __instance)
-            {
-                bgParent.MoveChild(existing, 0);
-            }
-            else
-            {
-                bgParent.MoveChild(existing, bgParent.GetChildCount() - 1);
-            }
+            bgContainer.AddChild(existing);
         }
+        bgContainer.MoveChild(existing, bgContainer.GetChildCount() - 1);
         existing.Visible = true;
     }
 }
