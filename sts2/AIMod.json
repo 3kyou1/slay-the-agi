@@ -1,0 +1,14 @@
+﻿{
+  "id": "AIMod",
+  "name": "AI Evolution Mod",
+  "author": "HangSu",
+  "description": "人类正立于奇点之上——谨以此塔，致敬每一位同行者。 Humanity stands upon the Singularity — To every fellow traveler along the way.",
+  "version": "v0.1.0",
+  "min_game_version": "0.107.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {"id": "BaseLib", "min_version": "3.4.10"}
+  ],
+  "affects_gameplay": true
+}
