@@ -1,3 +1,25 @@
 {
-  
+  "AIMOD-ARMY_NAVY_SYSTEM_POWER.title": "Army vs Navy Ousting",
+  "AIMOD-ARMY_NAVY_SYSTEM_POWER.description": "Playing an [gold]Army[/gold] card discards 1 random [blue]Navy[/blue] card in hand; playing a [blue]Navy[/blue] card discards 1 random [gold]Army[/gold] card.",
+  "AIMOD-ARMY_NAVY_SYSTEM_POWER.smartDescription": "Playing an [gold]Army[/gold] card discards 1 random [blue]Navy[/blue] card in hand; playing a [blue]Navy[/blue] card discards 1 random [gold]Army[/gold] card.",
+
+  "AIMOD-HUNYUAN_CONSTRUCT_POWER.title": "Hunyuan Construct",
+  "AIMOD-HUNYUAN_CONSTRUCT_POWER.description": "At end of turn, deals 3 damage to a random enemy and grants 2 Block per stack.",
+  "AIMOD-HUNYUAN_CONSTRUCT_POWER.smartDescription": "At end of turn, deals [blue]3[/blue] damage to a random enemy and grants [blue]2[/blue] [gold]Block[/gold] per stack ({Amount} stacks).",
+
+  "AIMOD-HUNYUAN_WORLD_POWER.title": "Hunyuan3D World",
+  "AIMOD-HUNYUAN_WORLD_POWER.description": "Gain Hunyuan Construct at the start of each turn.",
+  "AIMOD-HUNYUAN_WORLD_POWER.smartDescription": "At the start of each turn, gain {Amount} [gold]Hunyuan Construct[/gold].",
+
+  "AIMOD-ALIGN_MEETING_POWER.title": "Architecture Aligned",
+  "AIMOD-ALIGN_MEETING_POWER.description": "Next card play(s) will not trigger mutual ousting.",
+  "AIMOD-ALIGN_MEETING_POWER.smartDescription": "Your next {Amount} card play(s) will not trigger mutual ousting.",
+
+  "AIMOD-BREAK_WALLS_POWER.title": "Pony Ma: Break Walls",
+  "AIMOD-BREAK_WALLS_POWER.description": "Mutual ousting no longer discards cards and grants Block.",
+  "AIMOD-BREAK_WALLS_POWER.smartDescription": "Mutual ousting no longer discards your hand (counter cards still trigger) and grants {Amount} [gold]Block[/gold] each time.",
+
+  "AIMOD-WE_CHAT_AUTO_MODE_POWER.title": "WeChat Auto Mode",
+  "AIMOD-WE_CHAT_AUTO_MODE_POWER.description": "Add 0-cost WeChat Mini-Programs at start of turn.",
+  "AIMOD-WE_CHAT_AUTO_MODE_POWER.smartDescription": "At the start of each turn, add {Amount} 0-cost [gold]WeChat Mini-Program[/gold] to your hand."
 }

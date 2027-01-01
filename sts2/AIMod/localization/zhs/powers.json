@@ -1,0 +1,25 @@
+{
+  "AIMOD-ARMY_NAVY_SYSTEM_POWER.title": "陆海排挤（互相踢出群聊）",
+  "AIMOD-ARMY_NAVY_SYSTEM_POWER.description": "打出[gold]陆军[/gold]牌会随机将手里1张[blue]海军[/blue]牌踢出群聊（弃置）；打出[blue]海军[/blue]牌会随机踢出1张[gold]陆军[/gold]牌。仅少数反击牌被踢时会反咬！",
+  "AIMOD-ARMY_NAVY_SYSTEM_POWER.smartDescription": "打出[gold]陆军[/gold]牌会随机将手里1张[blue]海军[/blue]牌踢出群聊（弃置）；打出[blue]海军[/blue]牌会随机踢出1张[gold]陆军[/gold]牌。",
+
+  "AIMOD-HUNYUAN_CONSTRUCT_POWER.title": "混元造物",
+  "AIMOD-HUNYUAN_CONSTRUCT_POWER.description": "回合结束时，每层自动对随机敌人造成3点伤害并提供2点格挡。",
+  "AIMOD-HUNYUAN_CONSTRUCT_POWER.smartDescription": "回合结束时，每层自动对随机敌人造成[blue]3[/blue]点伤害并提供[blue]2[/blue]点[gold]格挡[/gold]（当前{Amount}层）。",
+
+  "AIMOD-HUNYUAN_WORLD_POWER.title": "混元 3D 世界",
+  "AIMOD-HUNYUAN_WORLD_POWER.description": "每回合开始自动生成混元造物。",
+  "AIMOD-HUNYUAN_WORLD_POWER.smartDescription": "每回合开始自动获得{Amount}层[gold]混元造物[/gold]。",
+
+  "AIMOD-ALIGN_MEETING_POWER.title": "架构拉通",
+  "AIMOD-ALIGN_MEETING_POWER.description": "接下来的打牌不会触发陆海排挤。",
+  "AIMOD-ALIGN_MEETING_POWER.smartDescription": "接下来{Amount}次打牌不会触发陆海排挤。",
+
+  "AIMOD-BREAK_WALLS_POWER.title": "马化腾：拆墙整编",
+  "AIMOD-BREAK_WALLS_POWER.description": "陆海排挤不再弃牌，仍触发反击并额外获得格挡。",
+  "AIMOD-BREAK_WALLS_POWER.smartDescription": "陆海排挤不再弃置手牌（反击牌仍可触发），且每次触发额外获得{Amount}点[gold]格挡[/gold]。",
+
+  "AIMOD-WE_CHAT_AUTO_MODE_POWER.title": "微信十亿入口",
+  "AIMOD-WE_CHAT_AUTO_MODE_POWER.description": "每回合开始自动向手牌加入0费微信小程序。",
+  "AIMOD-WE_CHAT_AUTO_MODE_POWER.smartDescription": "每回合开始自动向手牌加入{Amount}张0费[gold]微信小程序[/gold]。"
+}

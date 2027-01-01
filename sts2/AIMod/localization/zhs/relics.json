@@ -1,0 +1,17 @@
+{
+  "AIMOD-ARMY_NAVY_RIVALRY_RELIC.title": "陆海赛马令",
+  "AIMOD-ARMY_NAVY_RIVALRY_RELIC.description": "每回合当你同时打出过至少1张[gold]陆军[/gold]牌和1张[blue]海军[/blue]牌时，获得[blue]6[/blue]点[gold]格挡[/gold]并使下回合多抽[blue]1[/blue]张牌。",
+  "AIMOD-ARMY_NAVY_RIVALRY_RELIC.flavor": "“一半人像陆军一样守住基本盘，另一半人像海军一样出海打 AI Native 新战役！”",
+
+  "AIMOD-PONY_MA_MEMO_RELIC.title": "28 周年司庆内部信",
+  "AIMOD-PONY_MA_MEMO_RELIC.description": "每回合同时打出过[gold]陆军[/gold]与[blue]海军[/blue]牌时，获得[blue]8[/blue]点[gold]格挡[/gold]、[blue]1[/blue]点能量，且下回合多抽[blue]1[/blue]张牌。",
+  "AIMOD-PONY_MA_MEMO_RELIC.flavor": "1998—2026，把赛马卷出战斗力才是大厂最真实的底层逻辑。",
+
+  "AIMOD-HUNYUAN_OPEN_SOURCE_RELIC.title": "混元开源仓",
+  "AIMOD-HUNYUAN_OPEN_SOURCE_RELIC.description": "每累计打出[blue]4[/blue]张[blue]海军[/blue]牌，自动获得[blue]1[/blue]层[gold]混元造物[/gold]并抽[blue]1[/blue]张牌。",
+  "AIMOD-HUNYUAN_OPEN_SOURCE_RELIC.flavor": "Hunyuan3D、HunyuanVideo、Hy4——用开源赢得全球开发者尊重。",
+
+  "AIMOD-BINHAI_RED_PACKET_RELIC.title": "滨海大厦开工利是",
+  "AIMOD-BINHAI_RED_PACKET_RELIC.description": "每当你[gold]消耗[/gold]1张牌时，获得[blue]5[/blue]点[gold]格挡[/gold]与[blue]8[/blue]金币（每场战斗上限32金）。",
+  "AIMOD-BINHAI_RED_PACKET_RELIC.flavor": "初八滨海大厦楼下排长队逗利是，活水转岗也要体面发 N+1！"
+}
