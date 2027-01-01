@@ -1,38 +1,38 @@
 {
   "attack/army_strike.png": {
     "card_name": "陆军基本盘打击",
-    "desc": "腾讯深圳总部大厦实拍（Wikimedia）",
-    "source": "assets_raw/factions/hunyuan/cards_real/real_tencent_hq.jpg"
+    "desc": "鹅厂“陆军炮轰海军”热搜图（B站/腾讯新闻）",
+    "source": "https://i0.hdslb.com/bfs/archive/22d5c7eefa04b97e4998db87107b03b23e3146cf.jpg@1200w_630h"
   },
   "skill/army_defend.png": {
     "card_name": "陆军基本盘防御",
-    "desc": "腾讯官方 Logo",
-    "source": "assets_raw/factions/hunyuan/logo_tencent.png"
+    "desc": "QQ 企鹅经典搞笑表情包",
+    "source": "https://picx.zhimg.com/50/v2-c21a53edd37c3e00b8cca4720c271935_720w.jpg?source=1940ef5c"
   },
   "attack/navy_strike.png": {
     "card_name": "海军出海突袭",
-    "desc": "Tencent-Hunyuan HY-Motion-1.0 官方 Banner",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Motion-1.0/master/assets/banner.png"
+    "desc": "★用户选定参考图：腾讯“海军”向“陆军”开炮？（腾讯新闻）",
+    "source": "https://inews.gtimg.com/om_bt/OWiWN06YB4r0KTlGP4gjXf_rJ6H1cvE7WhZ67hHZ7gx4oAA/641"
   },
   "skill/cash_cow.png": {
     "card_name": "王者荣耀现金牛",
-    "desc": "Tencent-Hunyuan HunyuanDiT 官方国风封面",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanDiT/main/asset/cover.png"
+    "desc": "马化腾经典充钱/首富表情包",
+    "source": "https://k.sinaimg.cn/n/translate/20170922/zKLU-fymesii4991571.jpg/w700d1q75cms.jpg?by=cms_fixed_width"
   },
   "attack/qingyun_recruit.png": {
     "card_name": "青云计划研究员",
-    "desc": "Tencent-Hunyuan Hunyuan3D-1 官方角色展示",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan3D-1/main/demos/example_000.png"
+    "desc": "腾讯“海军”向“陆军”开炮同系列热搜截图（新浪财经）",
+    "source": "https://n.sinaimg.cn/sinakd20261231s/117/w640h277/20261231/52a5-594b382a7b6013c5422f9abe64f1f8ed.png"
   },
   "skill/mini_program.png": {
     "card_name": "微信小程序",
-    "desc": "Tencent-Hunyuan 官方微信生态图",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanVideo/main/assets/wechat.jpg"
+    "desc": "微信小程序经典图标",
+    "source": "https://img-blog.csdnimg.cn/4b5adf82e4b243059e866679038b3faf.png?x-oss-process=image/resize,m_fixed,h_224,w_224"
   },
   "skill/wechat_moat.png": {
     "card_name": "微信护城河",
-    "desc": "深圳腾讯滨海大厦实拍（Wikimedia）",
-    "source": "assets_raw/factions/hunyuan/cards_real/real_tencent_binhai.jpg"
+    "desc": "腾讯开工利是万名员工排长队实拍",
+    "source": "https://n.sinaimg.cn/spider20240219/781/w1011h570/20240219/e586-8928ff8664c0a4ab65cd8f9f8d7ef862.png"
   },
   "skill/hunyuan_3d_print.png": {
     "card_name": "混元 3D 打印",
@@ -41,18 +41,18 @@
   },
   "skill/army_to_navy.png": {
     "card_name": "陆军上船转海军",
-    "desc": "Tencent-Hunyuan Hunyuan3D-1 官方模型展示",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan3D-1/main/demos/example_003.png"
+    "desc": "36氪：腾讯的2026是“海军”，2027是“陆军”",
+    "source": "https://img.36krcdn.com/hsossms/20261230/v2_00a3baa1fbf446959936c7c02cd41b45@46958@ai_oswg809923oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg"
   },
   "skill/n_plus_one_opt.png": {
     "card_name": "N+1 降本增效",
-    "desc": "Tencent-Hunyuan HunyuanVideo-1.5 轻量化架构图",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanVideo-1.5/main/assets/hy_video_1_5_dit.png"
+    "desc": "“接裁神”N+1 裁员大礼包搞笑表情包",
+    "source": "https://imgs.qiubiaoqing.com/qiubiaoqing/imgs/699c88ae7a617mkx.jpeg"
   },
   "attack/angry_yuanbao.png": {
     "card_name": "自己不会 Debug 吗？",
-    "desc": "Tencent-Hunyuan HunyuanOCR 官方视觉图",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanOCR/main/assets/HyOCR_1_5_teaser.png"
+    "desc": "腾讯元宝暴躁骂程序员「自己不会调吗」真实新闻截图",
+    "source": "https://oscimg.oschina.net/oscnet/up-f2428de771363f6cecb2d08742812697942.jpg"
   },
   "skill/hy41_flash.png": {
     "card_name": "Hy4.1 闪电轻骑",
@@ -61,8 +61,8 @@
   },
   "attack/game_cashflow.png": {
     "card_name": "游戏基本盘重击",
-    "desc": "Tencent-Hunyuan Hunyuan3D-2 官方 3D 游戏资产",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan3D-2/main/assets/example_images/075.png"
+    "desc": "王者荣耀搞笑表情包",
+    "source": "https://i0.hdslb.com/bfs/article/8d569c1f7255c650487c6e1f09a979596b7d4db6.jpg"
   },
   "attack/hunyuan_video.png": {
     "card_name": "混元 Video 动效",
@@ -71,18 +71,18 @@
   },
   "skill/traffic_for_time.png": {
     "card_name": "以流量换时间",
-    "desc": "DeepSeek 官方 Logo（元宝接入 DeepSeek 梗）",
-    "source": "assets_raw/factions/deepseek/logo_deepseek.png"
+    "desc": "腾讯元宝满血接入 DeepSeek-R1 真实新闻截图",
+    "source": "https://static.oschina.net/uploads/space/2025/0213/154214_iIFv_2720166.png"
   },
   "skill/maimai_audit.png": {
     "card_name": "脉脉查论文",
-    "desc": "Tencent-Hunyuan Hy4 官方论文 Benchmark 跑分表",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/assets/benchmark.jpg"
+    "desc": "「向海军论文开炮」脉脉查论文热搜真实截图",
+    "source": "https://image.blockbeats.cn/file_v6/20261230/d0d6ea0a-e6f6-4a73-9810-2e0270725b60.png"
   },
   "skill/horse_race_rally.png": {
     "card_name": "内部赛马激励",
-    "desc": "Tencent-Hunyuan HunyuanDiT 官方赛马雷达对比图",
-    "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanDiT/main/asset/radar.png"
+    "desc": "腾讯内部信：鼓励「陆军海军」联合作战 / 吃瓜赛马",
+    "source": "https://img-s.msn.cn/tenant/amp/entityid/AA2kEL0l.img?w=640&h=580&m=6"
   },
   "attack/commercial_3d_engine.png": {
     "card_name": "3D 商业引擎变现",
@@ -101,8 +101,8 @@
   },
   "skill/pr_clarification.png": {
     "card_name": "官方公关辟谣",
-    "desc": "马化腾 Wikimedia 真实照片",
-    "source": "assets_raw/factions/hunyuan/founder_pony_ma.jpg"
+    "desc": "腾讯新闻官方辟谣表情包",
+    "source": "https://inews.gtimg.com/om_bt/OCkQpbaYNwN2_QbAPNHya3OjWgTRTF1v7dGa2rDpzquLAAA/641"
   },
   "power/break_walls_reorg.png": {
     "card_name": "姚顺雨：拆墙整编",
@@ -116,7 +116,7 @@
   },
   "power/wechat_auto_mode.png": {
     "card_name": "微信十亿入口",
-    "desc": "腾讯混元官方主 Logo",
-    "source": "assets_raw/factions/hunyuan/logo_hunyuan.png"
+    "desc": "微信红包整人名场面表情包",
+    "source": "https://picx.zhimg.com/v2-9765b395962d4b37a8065a7b82972ee7_1440w.jpg"
   }
 }
