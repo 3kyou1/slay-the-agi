@@ -3,17 +3,20 @@ using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Assets;
 using MegaCrit.Sts2.Core.Helpers;
+using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
+using MegaCrit.Sts2.Core.Nodes.Screens.Shops;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.Nodes.Vfx.Utilities;
 
 namespace AIMod.AIModCode.Character;
 
 /// <summary>
-/// 老黄（黄仁勋）GPU 黑市商店老板替换补丁：
-/// 进入商店房间时，将原版蓝衣商人替换为老黄黑皮衣立绘，并弹出 GPU 溢价经典吐槽气泡！
+/// 商店房间视觉补丁（挂载 NMerchantRoom.AfterRoomIsLoaded）：
+/// 1. 彻底隐藏原版蓝衣商人的 Spine 骨骼，换上穿黑皮衣的老黄（黄仁勋）立绘并冒 GPU 溢价气泡；
+/// 2. 确保玩家侧（混元角色）在商店里的混元徽章清晰居中可见！
 /// </summary>
-[HarmonyPatch(typeof(NMerchantRoom), "_Ready")]
+[HarmonyPatch(typeof(NMerchantRoom), "AfterRoomIsLoaded")]
 public static class JensenMerchantPatch
 {
     private static readonly string[] JensenLines =
@@ -30,54 +33,123 @@ public static class JensenMerchantPatch
     [HarmonyPostfix]
     public static void Postfix(NMerchantRoom __instance)
     {
+        ReplaceShopkeeperWithJensen(__instance);
+        EnsureHunyuanPlayerVisibleInShop(__instance);
+    }
+
+    private static void ReplaceShopkeeperWithJensen(NMerchantRoom room)
+    {
+        var merchantBtn = room.MerchantButton;
+        if (merchantBtn == null) return;
+
         var texPath = "jensen_merchant.png".CharacterUiPath();
         var tex = PreloadManager.Cache.GetTexture2D(texPath) ?? ResourceLoader.Load<Texture2D>(texPath);
         if (tex == null) return;
 
-        // 定位商店里的商人按钮节点（NMerchantButton）
-        NMerchantButton? merchantBtn = FindMerchantButton(__instance);
-        if (merchantBtn != null)
+        // 递归隐藏原版蓝衣商人的所有视觉节点（保留选择高亮框 NSelectionReticle 与老黄节点）
+        HideVanillaMerchantVisuals(merchantBtn);
+
+        var jensen = merchantBtn.GetNodeOrNull<Sprite2D>("JensenSprite");
+        if (jensen == null)
         {
-            // 隐藏原版蓝衣商人的 Spine/Sprite 子节点
-            foreach (var child in merchantBtn.GetChildren())
-            {
-                if (child is CanvasItem ci && child.Name != "JensenSprite")
-                {
-                    ci.Visible = false;
-                }
-            }
+            var center = merchantBtn.Size.LengthSquared() > 1f
+                ? merchantBtn.Size * 0.5f
+                : new Vector2(0, -160);
 
-            if (merchantBtn.GetNodeOrNull<Sprite2D>("JensenSprite") == null)
+            jensen = new Sprite2D
             {
-                var jensen = new Sprite2D
-                {
-                    Name = "JensenSprite",
-                    Texture = tex,
-                    Position = new Vector2(0, -160),
-                    Scale = new Vector2(0.85f, 0.85f)
-                };
-                merchantBtn.AddChild(jensen);
-            }
+                Name = "JensenSprite",
+                Texture = tex,
+                Position = center,
+                Scale = new Vector2(0.85f, 0.85f),
+                ZIndex = 2
+            };
+            merchantBtn.AddChild(jensen);
+        }
+        jensen.Visible = true;
 
-            // 弹出老黄经典台词气泡
-            var line = JensenLines[Rng.Next(JensenLines.Length)];
-            var bubblePos = merchantBtn.GlobalPosition + new Vector2(-120, -320);
-            var bubble = NSpeechBubbleVfx.Create(line, DialogueSide.Right, bubblePos, 3.2, VfxColor.Gold);
-            if (bubble != null)
+        // 弹出老黄 GPU 黑市经典吐槽气泡
+        var line = JensenLines[Rng.Next(JensenLines.Length)];
+        var bubblePos = merchantBtn.GlobalPosition + new Vector2(0, -140);
+        var bubble = NSpeechBubbleVfx.Create(line, DialogueSide.Right, bubblePos, 3.5, VfxColor.Gold);
+        if (bubble != null)
+        {
+            room.AddChildSafely(bubble);
+        }
+    }
+
+    private static void HideVanillaMerchantVisuals(Node node)
+    {
+        foreach (var child in node.GetChildren())
+        {
+            var name = child.Name.ToString();
+            if (name == "JensenSprite" || child is NSelectionReticle)
+                continue;
+
+            if (child is Node2D n2d)
             {
-                __instance.AddChildSafely(bubble);
+                n2d.Visible = false;
+            }
+            else if (child is TextureRect tr)
+            {
+                tr.Visible = false;
+            }
+            else
+            {
+                HideVanillaMerchantVisuals(child);
             }
         }
     }
 
-    private static NMerchantButton? FindMerchantButton(Node root)
+    private static void EnsureHunyuanPlayerVisibleInShop(NMerchantRoom room)
     {
-        foreach (var child in root.GetChildren())
+        var hyTexPath = "hunyuan_merchant.png".CharacterUiPath();
+        var hyTex = PreloadManager.Cache.GetTexture2D(hyTexPath) ?? ResourceLoader.Load<Texture2D>(hyTexPath);
+        if (hyTex == null) return;
+
+        // 确保每个混元 NMerchantCharacter 内的混元立绘可见且比例/位置正常
+        bool foundAnyVisual = false;
+        if (room.PlayerVisuals != null)
         {
-            if (child is NMerchantButton btn) return btn;
-            var found = FindMerchantButton(child);
-            if (found != null) return found;
+            foreach (var pv in room.PlayerVisuals)
+            {
+                if (pv == null) continue;
+                foundAnyVisual = true;
+                var vis = pv.GetNodeOrNull<Sprite2D>("Visuals");
+                if (vis != null)
+                {
+                    vis.Texture = hyTex;
+                    vis.Visible = true;
+                    vis.Scale = new Vector2(0.85f, 0.85f);
+                    vis.Position = new Vector2(0, -160);
+                    vis.ZIndex = 2;
+                }
+                else if (pv.GetNodeOrNull<Sprite2D>("HunyuanShopPlayer") == null)
+                {
+                    pv.AddChild(new Sprite2D
+                    {
+                        Name = "HunyuanShopPlayer",
+                        Texture = hyTex,
+                        Position = new Vector2(0, -160),
+                        Scale = new Vector2(0.85f, 0.85f),
+                        ZIndex = 2
+                    });
+                }
+            }
         }
-        return null;
+
+        // 若 _characterContainer 里没有有效玩家立绘，兜底在左侧站位补上混元立绘
+        var charContainer = AccessTools.Field(typeof(NMerchantRoom), "_characterContainer")?.GetValue(room) as Control;
+        if (!foundAnyVisual && charContainer != null && charContainer.GetNodeOrNull<Sprite2D>("HunyuanShopFallback") == null)
+        {
+            charContainer.AddChild(new Sprite2D
+            {
+                Name = "HunyuanShopFallback",
+                Texture = hyTex,
+                Position = new Vector2(180, -160),
+                Scale = new Vector2(0.85f, 0.85f),
+                ZIndex = 2
+            });
+        }
     }
 }
